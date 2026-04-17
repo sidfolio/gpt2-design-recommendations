@@ -1,0 +1,2951 @@
+The  book  discusses  how  to  include  artiﬁcial  intelligence  (AI)  sy-
+stems  in  the  early  stages  of  the  design  process.  Today  designers
+need new tools capable of supporting them in dealing with the in-
+creasing project’s complexity and empowering their performances
+and  capabilities.  AI  systems  appear  to  be  powerful  means  to
+enhance  designers’  creativity.  This  assumption  was  tested  in  a
+workshop where sixteen participants collaborated with three AI sy-
+stems  throughout  the  creative  phases  of  research,  sketching,  and
+color selection. Results show that designers can access a broader
+level of variance and inspiration while reducing the risk of fossiliza-
+tion by triggering lateral thinking through AI-generated data. The-
+refore, AI could signiﬁcantly impact the creative phases of the desi-
+gn  process  if  applied  consciously.  Being  AI  systems  intelligent
+agents, the book treats the Human-AI collaboration as a collabora-
+tion between human agents, proposing a set of guidelines helpful to
+achieving an efﬁcient partnership with the machine.
+Fabio Antonio Figoli, Master’s degree in Design & Engineering, is a
+research and teaching assistant at Politecnico di Milano. His research
+interests focus on the design process and aim to improve the develop-
+ment of industrial products for a complex society.
+Francesca Mattioli, Ph.D., is a research fellow and teaching assistant
+at Politecnico di Milano. Her research aims at studying design learning
+and teaching practices through collaborative projects in academic con-
+texts characterised by cultural plurality.
+Lucia  Rampino,  Ph.D.,  Full  Professor  at  Politecnico  di  Milano.  Her
+core ﬁeld of research is product design, with a focus on theories of de-
+sign  and  the  nature  of  design  processes.  She  is  currently  leading  the
+Doctoral Programme in Design at Politecnico di Milano.
+1
+0
+0
+8
+5
+.
+9
+R
+.
+D
+E
+P
+A
+O
+L
+I
+S
+F
+o
+n
+d
+a
+m
+e
+n
+t
+i
+d
+e
+l
+p
+r
+o
+g
+e
+t
+t
+o
+e
+p
+r
+o
+c
+e
+s
+s
+i
+d
+i
+m
+o
+r
+f
+o
+g
+e
+n
+e
+s
+i
+FrancoAngeli
+La passione per le conoscenze
+€ 41,00 (edizione fuori commercio)
+Serie di architettura e design
+FRANCOANGELI
+Il presente volume è pubblicato in open access, ossia il file dell’intero lavoro è
+liberamente scaricabile dalla piattaforma FrancoAngeli Open Access
+(http://bit.ly/francoangeli-oa).
+FrancoAngeli Open Access è la piattaforma per pubblicare articoli e mono-
+grafie, rispettando gli standard etici e qualitativi e la messa a disposizione dei
+contenuti ad accesso aperto. Oltre a garantire il deposito nei maggiori archivi
+e repository internazionali OA, la sua integrazione con tutto il ricco catalogo
+di riviste e collane FrancoAngeli massimizza la visibilità, favorisce facilità di
+ricerca per l’utente e possibilità di impatto per l’autore.
+Per saperne di più:
+http://www.francoangeli.it/come_pubblicare/pubblicare_19.asp
+I lettori che desiderano informarsi sui libri e le riviste da noi pubblicati
+possono consultare il nostro sito Internet: www.francoangeli.it e iscriversi nella home page
+al servizio “Informatemi” per ricevere via e-mail le segnalazioni delle novità.
+10085.9_85.97  11/03/22  13:25  Pagina 2
+Fabio Antonio Figoli, Francesca Mattioli,
+Lucia Rampino
+Artiﬁcial intelligence
+in the design process
+The Impact on Creativity
+and Team Collaboration
+Serie di architettura e design
+FRANCOANGELI
+Isbn 9788835134640
+Copyright © 2022 by FrancoAngeli s.r.l., Milano, Italy.
+Pubblicato con licenza Creative Commons Attribuzione-Non Commerciale-Non opere derivate
+4.0 Internazionale (CC-BY-NC-ND 4.0)
+L’opera, comprese tutte le sue parti, è tutelata dalla legge sul diritto d’autore. L’Utente nel mo-
+mento in cui effettua il download dell’opera accetta tutte le condizioni della licenza d’uso
+dell’opera previste e comunicate sul sito
+https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it
+Contents
+Introduction
+pag.
+9
+1.  Why Design and Artificial Intelligence
+should join Forces
+1.  The Increasing Complexity of Wicked
+Problems
+2.  Design Collaborations under Different
+Perspectives
+2.1.  Collaborations under the Technical
+Perspective
+2.2.  Collaborations under the Human
+Perspective
+2.3.  Collaborations under the Digital
+Perspective
+2.4.  Collaborations under the Social
+Perspective
+3.  The Near Future: Collaborations Beyond
+Humans
+4.  Our Focus
+2.  What is Artificial Intelligence
+1.  An Overall View
+2.  Machine Learning
+3.  AI Applications
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+11
+11
+13
+14
+15
+16
+17
+18
+19
+22
+22
+23
+26
+5
+3.  A Role for Artificial Intelligence in the
+Design Process
+1.  Collaborative Intelligence
+2.  AI as a Creativity Enhancement
+3.  AI in the Idea Development Phases
+pag.
+»
+»
+»
+4.  Artificial Intelligence in the Research
+Phase
+1.  New Research Methods
+2.  Data Mining Applications
+3.  AI Applications
+4.  Google AI
+5.  Artificial Intelligence in the Concept
+Phase
+1.  The Concept Phase
+2.  Image Generator
+3.  Sketching Assistant
+4.  Model Generator and Modifier
+5.  Facilitator
+6.  Concept Evaluator
+6.  The Collaboration between Humans and
+Artificial Intelligence
+1.  New Team Dynamics
+2.  The Impact on Design Teams
+3.  The Need for Proper Training
+4.  Critical Issues in Human-AI Collaboration
+4.1.  Predisposition Criticalities
+4.2.  Perception Criticalities
+4.3.  Communication Criticalities
+5.  An Updated Role for Designers
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+28
+28
+29
+33
+36
+36
+37
+39
+42
+44
+44
+45
+55
+57
+59
+61
+63
+63
+64
+68
+68
+70
+71
+71
+73
+6
+7.  Testing Artificial Intelligence in the
+Design Process Early Stages
+1.  Three Questions to Ask
+2.  The Design Workshop
+3.  The Selected AI Tools
+4.  The Results of the Workshop
+4.1.  Participants’ Attitude Towards AI
+4.2.  Research Phase
+4.3.  Sketching Phase
+4.4.  Colour Selection Phase
+8.  The Effects of Artificial Intelligence on
+Creativity and Teams’ Dynamics
+1.  An Uncertain Relationship
+2.  AI as Supporting System
+3.  Human-AI collaboration in Simultaneous
+Groups
+4.  Human-AI Collaboration in Delayed Groups
+5.  Three Guidelines on the AI Role
+6.  A Corollary: Trust in Human-AI
+Collaboration
+7.  The Answers to Our Questions
+8.  The Limits of Our Experiment
+9.  Final Remarks
+References
+pag.
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+»
+76
+76
+76
+78
+79
+80
+80
+83
+87
+90
+90
+90
+91
+91
+92
+93
+95
+96
+97
+99
+7
+8
+Introduction
+This book intends to generate curiosity, stimulate debate, and pro-
+vide a starting point or valuable progress for the studies around artifi-
+cial intelligence concerning design. It is based on the degree thesis of
+Fabio  Figoli,  discussed  in  December 2021 at  Politecnico di  Milano,
+Master of Science in Design & Engineering. Lucia Rampino was the
+thesis supervisor, and Francesca Mattioli was the co-supervisor.
+A triple focus conveys the research: the two-way relationship be-
+tween artificial intelligence and design, the recognition of artificial in-
+telligence as an emerging tool in the design process, and considering
+the idea development activities rather than the executive ones.
+The main aim of Figoli’s thesis was to clarify how artificial intelli-
+gence can be implemented in practice in the design process, exploiting
+its potential and helping designers understand how to cooperate effi-
+ciently with it. To this end, first, an extensive literature review on the
+new human-machine relationship was performed. Then, a workshop
+was organized, where sixteen participants were asked to design a sim-
+ple object with the support of different tools based on artificial intelli-
+gence.
+The book describes the results of this research activity. Firstly, it
+outlines the state-of-the-art of design, with a focus on collaboration,
+and describes artificial intelligence’s main features. Then, it illustrates
+how this technology can impact the design process, particularly in the
+early stages. Finally, it focuses on the consequences of introducing ar-
+tificial intelligence within human design teams, especially for human
+trust and creativity.
+9
+10
+1. Why Design and Artificial Intelligence should
+join Forces
+1. The Increasing Complexity of Wicked Problems
+Design  and  artificial  intelligence  (AI)  may  seem  like  two  distant
+fields, with the former focusing on the designer’s creativity and sensi-
+tivity, and the latter on the rigorous calculation of the machine. There-
+fore, these two fields are often perceived as opposite: either human or
+machine, while the possibility of a human and machine collaboration
+is overlooked.
+In order to understand why design and AI should join forces, it is
+essential  to  take  a  step  back  and  recall  the  nature  of  the  discipline.
+Since its conception  as  an  academic subject, design  has always had
+difficulties to find a common and shared definition. After over one-
+hundred  years,  scholars and practitioners still  debate its nature. Alt-
+hough it may appear as a purely theoretical issue, this dispute brings
+several consequences for the entire discipline.
+First of all, the absence of well-defined disciplinary boundaries sets
+the figure of the designer as a dynamic one, with a natural predisposi-
+tion for change, adaptation, and flexibility. Such propensity allows the
+designer to address different problems and find a coherent and creative
+solution. A designer is trained to broaden the scope of her activity and
+cross the boundaries of other disciplines and research fields, making
+interdisciplinarity one of the profession’s critical assets. Indeed, an ex-
+perienced  designer  should  assimilate  knowledge  from  any  valuable
+source, extracting it from its original context and employing it indi-
+rectly (e.g., for inspiration) or directly (e.g., for the shape definition)
+into her project.
+This  manner  of  addressing  problems  is  at  the  base  of  the  lateral
+thinking  approach  defined  by  De  Bono  (1967).  In  opposition  to  the
+predictable step-by-step vertical thinking, lateral thinking enables the
+11
+designer to observe any problem from different perspectives, leading
+to creative, original, and out-of-the-box solutions (fig. 1).
+As  said,  design  often  expands  beyond  its  boundaries  and  draws
+knowledge and expertise from adjacent fields. Consequently, design
+thrives on contaminations, which may come from other disciplines to-
+wards design, but may also go from design towards other disciplines.
+Fig. 1 - The image of the labyrinth is often used to visualise lateral thinking: a cognitive
+process guided by lateral thinking allows the designer to have a broader and external
+perspective, which is not constrained by the labyrinth’s rules.
+An example of design influencing other fields is design thinking,
+the  design  process  heavily  based  on  lateral  thinking  and  brought  to
+success  by  the  U.S.  design  company  IDEO  (Brown,  2009). Design
+thinking encompasses several practises, which are often grouped into
+the  five  phases  of  empathising,  defining,  ideating,  prototyping,  and
+testing  (Plattner  et  al.,  2011).  It  helps  to  analyse  any  problem  from
+different  perspectives  and  develop  a  creative  and  effective  solution
+(fig. 2).
+12
+Today, design thinking is regularly employed by professionals out-
+side the design field to solve issues of diverse nature such as engineer-
+ing, health, economics, and management.
+Fig. 2 - Design thinking. Adapted from Plattner et al. (2011).
+What also makes design unique is the kind of problems faced by
+designers, defined as wicked problems, and described by Rittel as:
+a class of social system problems which are ill-formulated, where the information
+is confusing, where there are many clients and decision makers with conflicting
+values, and where the ramifications in the whole system are thoroughly confus-
+ing (Churchman, 1967, p. B-141).
+In other words, a wicked problem is made up of countless relevant
+and  heterogeneous  factors,  which  make  its  definitive  resolution  im-
+possible. Similarly, many possible variables influence the designer’s
+work heavily and directly. Moreover, the characteristics of the wicked
+problems  designers  must  face considerably  evolved  from  the Indus-
+trial Revolution, acknowledged as the birth of the discipline of indus-
+trial design, to nowadays.
+2. Design Collaborations under Different Perspectives
+To understand the evolution of the nature of wicked problems ad-
+dressed by industrial design, Rampino (2018) described contemporary
+design practice as a combination of four perspectives that evolved ac-
+socio-economic  and
+cording
+socio-cultural,
+the  diverse
+to
+13
+technological developments: the technical, the human, the digital, and
+the  social  perspectives.  The  conceptualisation  provides  a  practical
+framework  for  summarising  the  design  discipline’s  evolution  and
+highlighting the increasing complexity designers deal with in contem-
+porary practice. Indeed, Rampino proposes that the perspectives do not
+substitute each other but instead sum to the previous perspective, cre-
+ating  a  multifaceted  perspective  that  is  the  current  design  practice
+(Rampino, 2018). As society evolved becoming increasingly complex,
+also design had to deal with an increasingly complex wicked problem.
+However, from the technical to the social perspective, the lowest com-
+mon denominators unite all four perspectives: designers must collab-
+orate in plural groups in order to solve wicked problems. This plurality
+ranges from the disciplinary plurality yet present in the technical per-
+spective until the wide variety of plural social actors to be included in
+the design process under the social perspective, as it seeks to address
+global challenges. In the following sections, the four perspectives are
+briefly presented with regard to collaborations as a strategic asset for
+designers to face the specific challenges that each perspective entails.
+2.1. Collaborations under the Technical Perspective
+The technical perspective on industrial design is intertwined with
+the  idea  that  artefacts  development  aims  to  respond  to  the  need  for
+mass production, typical of the industrial economy (Brand & Rocchi,
+2011).  Under  this  perspective,  the  modern  idea  of  industrial  design
+was  initially  conceived  since  industrial  manufacturing  and  design
+were no longer done by the same person (Bürdek, 2015), distinguish-
+ing design from craftmanship. Therefore, design is primarily oriented
+toward standardisation, the paramount requirement to conceive arte-
+fact fast and profitable to be produced on a mass-scale. From the tech-
+nical perspective, designers’ work must rationally and efficiently pro-
+vide a profitable solution within the new product development process
+undertaken by manufacturing companies (Rampino, 2018). To this ex-
+tent, the designer focuses on the artefact itself and its physical charac-
+teristics, which are seen as the main feature to create value by ration-
+alising the design manufacturing choices and minimising the cost-to-
+income ratio.
+14
+Industrial design is a process of creation, invention and definition separated
+from the means of production, involving an eventual synthesis of contributory
+and often conflicting factors into a concept of three-dimensional form, and its
+material  reality,  capable  of  multiple  reproductions  by  mechanical  means
+(Heskett, 1980, p. 10).
+Conceiving  industrial  design  as  the  science  of  artificial  (Simon,
+2019), industrial designers are those professionals who take part in the
+new product development process with other specialists (e.g., manag-
+ers, engineers, technicians) and can rationally synthesise multiple fac-
+tors in one single concept that can be manufactured and produced. In
+terms of attitudes, skills and knowledge, the designer must be open to
+other approaches to new product development that emerge in the mul-
+tifunctional team, be skilful in collaborating with multiple profession-
+als,  be  flexible  and  creative,  and  combine  all  the  above  with  sound
+technical knowledge.  In the technical perspective the design profes-
+sion is already conceptualised at the intersection of various knowledge
+domains, creating the opportunity (and the necessity) for designers to
+interact with different worldviews and synthesise them into one single
+artefact.
+2.2. Collaborations under the Human Perspective
+The human perspective is connected to the advent of the experience
+economy  (Brand &  Rocchi,  2011). By the  ’80s, since markets  were
+saturated  with  identical  mass-produced  goods,  industrial  design  be-
+came more oriented toward developing artefacts that respond to indi-
+viduals’ desires. Therefore, stakeholders were also included in the fo-
+cus of the industrial design that expands from merely physical attrib-
+utes  to  the meaning  that  those  physical  attributes  convey  to  various
+stakeholders (Krippendorff, 2006).
+If design used to be a matter of physical form, its subject the material object,
+it now increasingly seems to be about the user and her experiences  (Redström,
+2006, p. 127).
+This change in focus is connected to a shift in design culture from
+a positivistic to a pragmatic paradigm: the designer is not a «scientist
+15
+of  the  artificial»  anymore,  but  rather  a  «reflective  practitioner»
+(Schön, 1983). Therefore, industrial design is no more conceived as a
+scientific procedure to apply, but rather a knowledge creation process
+associated with specific thinking models (Oxman, 2006). In fact, un-
+der the human perspective, the design discipline witnessed the devel-
+opment of the academic discourse around designerly ways of thinking
+and  the  associated  managerial  trend  of  design  thinking  (Johansson-
+Sköldberg et al., 2013) as a profitable approach to new product devel-
+opment, which effectively creates value for stakeholders.
+Based on Rampino (2018), industrial designers in the human per-
+spective are hence the professionals who, through their ways of think-
+ing and doing, can create artefacts by considering the perspectives of
+multiple  stakeholders.  The  designers’  attitude  is  to  understand  how
+other people assign meaning to artefacts; they are skilful in creating
+meaningful artefacts and know how to embed products’ immaterial at-
+tributes into the material ones. Since different stakeholders assign dif-
+ferent meanings to the artefact, products differentiation becomes pos-
+sible  for  designers  by  understanding  stakeholders’  expectations  and
+behaviours (Krippendorff, 2006). Designers develop this understand-
+ing  by  considering  and  involving  different  stakeholders  in  various
+stages of the design process. The designer becomes the expert in un-
+derstanding how people assign meaning to artefacts and a professional
+able to relate with different people.
+2.3. Collaborations under the Digital Perspective
+The  digital  perspective  is  related  to  industrial  design  in  the
+knowledge economy (Brand & Rocchi, 2011), characterised by the ad-
+vent  of  the  internet  and  digital  technologies  that  profoundly  trans-
+formed the economy and society. These technologies fostered an in-
+creasing shift from analogical to digital and from material to demate-
+rialised artefacts (Findeli, 2001; Tessier, 2021). With specific regard
+to products, they increasingly contain sensors, electronics, and intelli-
+gent materials, becoming more complex, dynamic and interconnected
+(Rampino, 2018).
+16
+[…] a domain which was once considered pure industrial design is faced with
+many interaction design challenges (Djajadiningrat et al., 2004, p. 294).
+The traditional knowledge of manufacturing processes and technol-
+ogies  was  also  innovated  by  introducing  digital  fabrication,  which
+opened the way to new geometries, design principles and possibilities.
+Moreover, the easiness to connect globally provided the possibility to
+relate  with  stakeholders  in  a  worldwide  network.  In  the  digital  per-
+spective, the focus of industrial design becomes even more compre-
+hensive, as it must consider a global interconnected network of arte-
+facts  and  stakeholders.  Under  the  digital  perspective,  industrial  de-
+signers effectively navigate this complex worldwide network and en-
+vision new artefacts that dynamically exist within it. Also, digital tech-
+nologies opened new possibilities for collaborations because it became
+possible to be connected and collaborate remotely on a global scale in
+a  brief  period.  Designing  became  possible  also  with  and  for  people
+very  distant  from  each  other.  Communities  of  designers  and  other
+stakeholders  started  to  gather  in  global  communities,  collaborating
+with a broader and complex network. Highly contextualised in the dig-
+ital perspective, Fab Labs are a clear example of how the digital revo-
+lution created the opportunity to establish a worldwide community of
+situated maker spaces that, despite the distance, are strongly connected
+by  the  material  attributes  of  products  manufactured  through  digital
+technologies.
+2.4. Collaborations under the Social Perspective
+The  social  perspective  is  related  to  the  transformation  economy
+(Brand & Rocchi, 2011), in which the downsides of previous econo-
+mies entered the focus: environmental decline, social inequality, and
+economic disparity start to be seen as systemic issues. A renewed in-
+terest  and  attention  toward  global  issues  influenced  the  economy
+(Brand & Rocchi, 2011) and industrial design, one of the disciplines
+that had to reconsider its impact on society. For this reason, the design
+focus expanded to include a systemic view of society.
+17
+Designers no longer can hide behind the needs and wishes of the consumer;
+instead, they have to take responsibility as ‘shapers’ of society. Doing so entails
+a shift from a user-centred approach to a society-centred one (Tromp et al., 2011,
+p. 19).
+Under the social perspective, industrial designers are aware of so-
+cial actors, that through a critical understanding of society, can envi-
+sion artefacts that address global challenges and contribute to systemic
+well-being.  Raising  awareness  around  the  themes  related  to  human
+rights, labour conditions, and environmental issues pushed designers
+to start collaborating with minorities and unprivileged groups and con-
+sider the planet, moving beyond human centeredness.
+3. The Near Future: Collaborations Beyond Humans
+To better understand the situation in which designers operate today,
+we must consider how the advent of the digital age caused significant
+social  and  cultural  changes  in  short  periods.  Society  is  increasingly
+fragmented;  minorities  fight  for  their  rights  and  demand  protection;
+heterogeneous  individuals  replace  homogeneous  and  well-defined
+groups. In short, wicked problems are becoming more and more com-
+plex.
+Using  a  metaphor,  we  can  affirm  that  in  the  first  half  of  the  last
+century the designer had to deal with wicked problems that could be
+either dark or light grey. Today, the level of complexity has risen to
+the point they can be any colour of the spectrum, blend and change
+abruptly.
+Designers  have  always  tried  to  adapt  to  change  and  have  been
+pushed to renew their modus operandi several times. Many are indeed
+the issues that have called for the reassessment of the project’s priori-
+ties: the skills required and the designer’s role within the new product
+development team, the teams’ composition, the teamwork dynamics,
+the users’ and companies’ needs, the individual’s awareness, to men-
+tion the most relevant.
+In addition to all this, we must also consider the fast technological
+changes of Industry 4.0: products integrate material and digital com-
+ponents in an increasingly inseparable manner; available materials are
+growing in numbers, and if treated properly, they can become smart,
+18
+capable of receiving inputs, reacting and transforming them into out-
+puts; manufacturing processes enable the production of shapes previ-
+ously unfeasible, and so on.
+Today’s exceptionally dynamic and diverse society and fast tech-
+nological  advancement  represent  a  challenge  for  design.  The  disci-
+pline appears to struggle to keep the pace, and designers seem over-
+whelmed by large amounts of information and expertise, making every
+project more demanding. Design’s methodological tools and compe-
+tencies run the risk of being insufficient to adequately reach the scope
+of new projects, consequently designing products that are misaligned
+with the user’s needs.
+It is here argued that we are approaching another moment of revo-
+lution in the design profession: designers need to engage in collabora-
+tions with more than human intelligence to support their work at every
+stage  of  a  project.  To  address  this  challenge,  Artificial  Intelligence
+(AI), which is included among the so-called disruptive technologies,
+appears an intriguing future collaborator, able to provide many poten-
+tialities during the steps of the design process. Additionally, designers
+could adopt AI in their work relatively quickly, as AI is already well
+established in many other working sectors from which much can be
+learned.
+For these reasons, the topic of AI has obtained an increasing interest
+from researchers and practitioners in the design community, as demon-
+strated by the numerous recent academic papers and conferences on
+the subject (see the reference list).
+4. Our Focus
+Artificial intelligence is a revolutionary technology that is in con-
+stant development and expansion. Therefore, companies and institu-
+tions invest significant resources in research and experimentation on
+it. The steep rise of the technology is unlikely to slow down soon, with
+almost every industry now regularly implementing AI into their work-
+flows. The scope of AI research is vast and diverse, so it is crucial to
+frame the focus of our book.
+First of all, in this work, artificial intelligence is considered exclu-
+sively  through  its  two-way  relationship  with  design,  particularly
+19
+product design. In this specific disciplinary area, AI is at the service
+of designers to improve designing mass-manufactured objects. How-
+ever, given the blurred boundaries of design, our book also interests
+other related disciplinary areas, such as service design, fashion design,
+interior design, communication design, etc.
+In product design, AI can have two main areas of application, both
+extensively debated: the product itself and the design process. There-
+fore, we can say that AI can be either the material of design or a design
+tool. In the first case, the final product is equipped with AI functional-
+ities.  In  the  second  case,  AI  is  applied  to  enhance  and  optimize  the
+outputs of the design process. In this book, we focus on this second
+aspect, given the lack of academic publications on the subject and the
+centrality of the issue in today’s design discipline that needs to find
+new design tools.
+Fig. 3 - The impact of decisions in the early design stage. Adapted from the work of
+Wang et al. (2002).
+Narrowing  our  scope  even  more,  the  book  focuses  on  the  initial
+phases of the design process, ranging from research to concept, thus
+excluding engineering, prototyping, and production. Indeed, in these
+later  stages,  the  implementation  of  AI  occurred  naturally,  given  the
+technology’s  predisposition  to  solve  purely  analytical  and  technical
+20
+problems. In contrast, the usefulness of AI in the early phases of the
+design process, which are the most creative ones, is still unexplored
+and opaque, thus leaving a research gap that needs to be filled.
+As widely acknowledged, changes in the early design process are
+the most critical ones compared to the later stages, where the design
+choices  are  often  reduced  to  details  (Wang  et  al.,  2002).  Therefore,
+AI’s impact on the process outputs can increase exponentially if ap-
+plied in the early phases (fig. 3).
+We chose to focus on the idea development activities rather than
+the executive ones for all these reasons.
+21
+2. What is Artificial Intelligence
+1. An Overall View
+It is now helpful to describe the main features of this technology to
+understand to which extent artificial intelligence can affect the design
+process. However, given our focus, it is not necessary to investigate
+the technical aspects of AI extensively: a basic idea of the subject will
+be enough to facilitate comprehension1.
+First, it is good to know which fields of science we are dealing with
+(fig.  1):  moving  from  broad  to  specific,  we  first  enter  the  almost
+boundless world of computer science, which includes any topics re-
+lated to the design and use of computers. Next, within computer sci-
+ence, we encounter the field of data science, which provides for all the
+systems and models that can be used to extract relevant information
+from data. Finally, inside this area, we find AI that focuses on making
+machines  perform  cognitive  and  intelligent  actions,  similar  to  those
+performed by the human brain. In general, AI systems analyse large
+amounts of data, aiming to identify patterns and internal relationships
+that enable the generation of predictions. Today AI is a precious tech-
+nology in many sectors because it allows machines to perform tasks
+typical of human operators, and often, thanks to the superior compu-
+ting power of devices, even faster and with a lower error rate.
+It is possible to break AI into two macro-categories: weak AI and
+strong AI. The first one focuses on systems trained to solve specific
+tasks,  for  example,  virtual  assistants,  such  as  Amazon’s  Alexa.  The
+1 Most of the information and images presented in the following paragraphs are based on
+the book Machine Learning for Absolute Beginners (Theobald, 2017).
+22
+second one is about systems that seek to emulate human reasoning and
+better solve complex and unknown problems autonomously.
+In addition, it is worth reminding that the debate on AI is a tech-
+nical-practical discourse and an ethical, social, and cultural one. In this
+book, we will barely approach ethical and social issues. Still, we are
+fully  aware  that  they  remain  critical  and  fundamental  topics,  which
+must be addressed to ensure proper and healthy integration of the tech-
+nology in our society. AI implementation requires great awareness and
+a sense of responsibility on behalf of  researchers, professionals, but
+also national and international governmental institutions involved in
+its usage (Óhéigeartaigh & Liu, 2020).
+Fig. 1 - Artificial intelligence position in data-related fields.
+2. Machine Learning
+The topic of artificial intelligence is vast, and it includes a set of
+sub-branches. In terms of diffusion and potentialities, the most rele-
+vant  is  machine  learning  (ML),  which  enables  devices  to  autono-
+mously learn and improve their capabilities. In our research, most of
+the tools considered are machine learning applications. Therefore, it is
+worth paying attention to this specific sub-field of AI.
+As said, machine learning is based on the concept of self-learning,
+which implies the use of statistical models based on data and empirical
+23
+information to identify patterns and improve performances over time.
+This technology is so interesting because the learning process is not
+explicitly programmed. So, instead of an input command, a device is
+provided with input data, which are then processed through a model
+into an output (fig. 2). Therefore, thanks to machine learning, we can
+train  a device  to  make  autonomous  decisions, adapt  and modify  as-
+sumptions based on provided data and  on encountered errors, in the
+same manner human beings learn from their experience.
+Fig. 2 - Input command vs Input data.
+Data quality is vital for successful training, meaning that any defi-
+ciencies or errors in the information provided to the device would in-
+evitably damage the final output. In machine learning, data is divided
+into training data, used to develop the model, and test data, used to
+verify whether the achieved model is reliable and valid. The model is
+ready  when  the  result  is  considered  satisfactory  in  both  phases.  To
+achieve the desired result, machine learning experts have at their dis-
+posal numerous methods and tools, more or less complex, which can
+be combined to obtain a lighter, less expensive, and better performing
+model.
+Machine  learning  can  be  classified  into  three  main  types:  super-
+vised, unsupervised, and reinforcement.
+Supervised learning works by relating the variables in the data and
+the outcomes, which are already known. For example, it is used for
+predicting house prices.
+In unsupervised learning, the variables and the data patterns are not
+entirely  classified,  leaving  the  machine  the  task  of  finding  hidden
+24
+patterns and creating labels. As a result, the device is likely to identify
+patterns within data that were unknown, thus solving a problem auton-
+omously  and originally. For  example, unsupervised learning is  used
+for finding customer segments.
+Reinforcement learning uses the most complex algorithms in ma-
+chine learning, for example, applied in autonomous vehicle driving. In
+this  case,  the  machine  learns  and  constantly  improves,  not  only
+through  the  pattern  that  relates  data  and  outcome  but  also  through
+feedback from previous iterations, in a sort of trial and error. There-
+fore, unlike supervised and unsupervised, reinforcement learning in-
+volves a constant evolution of its model and never reaches an endpoint.
+Another branch of machine learning that is getting particular atten-
+tion and surprises for its potentialities is the so-called artificial neural
+network (ANN), which is closely related to reinforcement learning. In
+this technology, data is processed through layers of analysis in a model
+close to the human brain.
+Neural networks work best when dealing with highly complex pat-
+terns, which are difficult for machines to solve but simple for the hu-
+man mind. A well-known example are CAPTCHAs (Completely Au-
+tomated Public Turing test to tell Computers and Humans Apart), sim-
+ple tests used by websites to differentiate between real and automated
+users. Identifying stretched letters or numbers or clicking in a specific
+area is relatively easy for humans but almost impossible for machines.
+The same applies to challenge-response tests and pedestrian path pre-
+diction in self-driving systems. Data with many diverse inputs, which
+are  challenging  to  handle  by  standard  models,  can  be  exponentially
+simplified when analysed by a deep number of layers.
+A typical neural network comprises three layers: an input layer, a
+hidden layer, and an output layer (fig. 3). The hidden layer – defined
+as such because it is not possible to see explicitly inside it – is where
+the input is transformed into output. The most relevant consequence is
+that, although it is possible to get outputs, it is often impossible to fully
+understand how these outputs have been achieved, possibly compli-
+cating the human-machine communication and the evaluation of the
+achieved result.
+25
+Fig. 3 - The three layers inside a neural network.
+3. AI Applications
+AI is an ever-growing and improving technology that can benefit
+several working sectors. Nowadays, it is not easy to find a field that
+has not integrated it. Hereafter, a list of the most common application
+of AI is presented.
+•   Business: AI is used for data analysis and management tasks, both
+internal to companies – such as personnel management and job au-
+tomation –, and external – such as customer service.
+•   Finance: The excellent computing power of AI at the service of vast
+amounts of financial data allows us to generate accurate forecasts
+that translate into reliable financial pieces of advice. These recom-
+mendations can operate on tiny and familiar scales, such as buying
+a house, or vast international rankings, such as investing and trad-
+ing on the stock exchange.
+•  Banking: AI is widely used for customer services, considerably re-
+ducing costs. Moreover, AI predictions can determine the profita-
+bility of a loan or an investment.
+26
+•   Healthcare: here, the aim of AI is twofold. The first is to reduce
+costs and improve logistics and management tasks. The second is
+to support doctors and patients by improving diagnosis quality and
+saving time. In addition, AI tools help analyse, manage, and facili-
+tate decision-making in critical situations such as pandemics, as in
+the case of COVID-19.
+•   Law: the digitalization of legal documents is an ideal terrain for the
+analytical  capacity  of  AI,  which  can  significantly  reduce
+timeframes and improve the research quality, allowing profession-
+als to concentrate on other tasks.
+•   Manufacturing: the introduction of robots and intelligent systems,
+which can  analyse  a situation and take a decision autonomously,
+has improved the speed and flexibility of the production chain. Ma-
+chines can now carry out several tasks simultaneously (e.g., assem-
+bly  and quality  control)  and choose the  right action according to
+needs.
+•   Design and Engineering: AI software can actively assist designers
+and engineers in developing specific components to improve per-
+formance, reduce the amount of material required, predict and fix
+errors, etc.
+•   Security: the field of digital security is getting more and more crit-
+ical, with every company and institution holding confidential infor-
+mation digitally. Thanks to its ability to identify recurring patterns,
+AI is an ideal system to recognize and prevent cyber-attacks.
+•   Transportation: AI manages marine, air, and land traffic. In partic-
+ular, it is noted for its ability to efficiently scan traffic lights and
+optimize route selection for the latter. Moreover, autonomous vehi-
+cle driving has become a reality in recent years and is under con-
+stant development thanks to AI.
+27
+3. A Role for Artificial Intelligence in the Design
+Process
+1. Collaborative Intelligence
+The  radical  socio-technical  changes  we  have  witnessed  since  the
+second half of the 20th century are mainly due to personal computers’
+advent in people’s lives. Like a prosthesis of the mind, the new tools
+made  available  by  computers  have  enabled  human  beings  to  break
+down their limits and expand their vision of the future, achieving in-
+credible results until recently. This concept remains valid also for AI,
+which is simply the next step in the fruitful collaboration where tech-
+nology is more and more part of a person’s mental apparatus and less
+a mere tool (Stoimenova & Price, 2020). Thus, although AI is often
+perceived as a replacement for human work, it maintains the relation-
+ship  of  complementarity  where  humans  and  machines  cooperate  to
+make up for each other’s deficiencies and improve the final quality of
+the  output.  After  analysing  1500  companies,  Wilson  &  Daugherty
+(2018) stated that:
+firms achieve the most significant performance improvements when humans and
+machines work together [...]. Through such collaborative intelligence, humans
+and AI actively enhance each other’s complementary strengths: the leadership,
+teamwork, creativity, and social skills of the former, and the speed, scalability,
+and quantitative capabilities of the latter (Wilson & Daugherty, 2018, p. 5)
+So, including AI in the creative process in design aims to overcome
+humans’ limitations and improve their capabilities, optimizing the al-
+location of resources and enhancing creativity.
+28
+2. AI as a Creativity Enhancement
+Embracing the conceptual line of collaborative intelligence, it is es-
+sential to frame our discourse around the specific professional figure
+of our interest: the designer.
+Since we aim to investigate changes in the design process, we must
+consider creativity. Indeed, its role is crucial in the designer’s work to
+find original solutions to wicked problems. Therefore, understanding
+if and how AI, through collaborative intelligence, can influence and
+impact the designer’s creativity, and consequently, each phase of his
+work, is a core topic of our research.
+AI, even though revolutionary, is still at its base a computational
+technology used by designers like other project support systems. As
+such, it «can contribute to both divergent and convergent processes,
+which underlie creativity» (Bonnardel & Zenasni, 2010, p. 189).
+When speaking of technology applied to creativity, we must con-
+sider that there are different kinds of creative processes, which under-
+line many different types of invention, and each of these would require
+a specific study. Lubart (2005) investigated this issue by trying to iden-
+tify the prominent roles that technology can play in enhancing human
+creativity, concluding that computers:
+may facilitate (a) the management of creative work, (b) communication between
+individuals collaborating on creative projects, (c) the use of creativity enhance-
+ment techniques, (d) the creative act through integrated human–computer coop-
+eration during idea production (Lubart, 2005, p. 365).
+A step forward has been achieved in human-machine collaboration
+with AI systems: technology now becomes a partner almost equal to
+humans. Therefore, in this new relationship, we do not have any more
+an instrument (the computational tool) that acts as a facilitator of the
+intentions of the instrumentalist (the human being). Instead, we have
+two teammates establishing a continuous and productive exchange be-
+tween  them.  Indeed,  both  the  designer  and  the machine  can  receive
+input and send output to the counterpart, generating a cycle of back-
+and-forth that ends only when one of the two parties is satisfied with
+the result achieved (Lubart, 2005) (fig. 1).
+29
+Fig. 1 - The back-and-forth cycle established in a human-AI collaboration.
+This substantial change in the creative dynamics within the design
+group is a turning point for the design discipline: the human user is no
+longer the only one capable of reasoning out how to solve a particular
+problem.  The  consequence  is  that  consolidated  disciplinary  aspects,
+even fundamental ones such as the designer’s expertise and the tasks
+to be accomplished during the design process, can now be called into
+question.
+Yannakakis et al. (2014) refer to this new collaboration as mixed-
+initiative co-creativity (MI-CC), defining it as:
+the task of creating artifacts via the interaction of a human initiative and a com-
+putational initiative. […] MI-CC paradigm is more than an enabler for human
+creativity, a mere computer-assisted design tool or a facilitator of human co-cre-
+ativity such as any CAD tool or an implicit co-creation enabler such as social
+media. Instead, through the mixed-initiative perspective we assume an autono-
+mous computational system that explores the possibility space in its own ways
+as guided by human lateral decisions during the creative process, realizing and
+fostering human-machine co-creativity (Yannakakis et al., 2014, pp. 1, 8).
+So, a non-human agent (in this case, AI) assumes inductive and de-
+ductive behaviour towards problem-solving, capable of inspiring, trig-
+gering, suggesting, and even evaluating choices and actions.
+30
+A scenario in which a human agent and a non-human agent proac-
+tively contribute to solving a problem is now possible. Thereby, a so-
+lution reached through MI-CC can no longer be ascribed exclusively
+to either the human or the machine but to both (Liapis et al., 2016).
+Mixed-initiative  co-creativity  can  incorporate  many  levels  and
+types  of  human-machine  collaboration,  stimulating  and  influencing
+creativity in various ways. However, one of the most significant rele-
+vance for design is the so-called random stimulus principle of lateral
+thinking (Beaney, 2005). This principle outlines the value of including
+foreign conceptual elements during the creative processes, which can
+break the designer’s prejudices and patterns of reasoning. While de-
+veloping an innovative solution, there is a possibility that the designer
+fossilizes on a particular paradigm or idea, making her more likely to
+stagnate on a limited solution that is not the result of an open creative
+process employing lateral thinking. Against this danger, introducing
+an external stimulus, even a random and sudden one, can be helpful as
+it potentially reshuffles the values at stake and allows the designer to
+reframe the problem and find new ways forward.
+The work of Liapsis et al. (2016) shows that AI, through proactive
+actions, has a remarkable ability in providing to the human agents pre-
+cisely these random stimuli, able to trigger lateral thinking. In partic-
+ular, how human users interact with four different software that imple-
+ment AI functionalities with other purposes and timings was analysed
+(Sentient Sketchbook, Sentient World, Iconoscope, 4Scribe) (fig. 2).
+This permitted us to verify that, even when AI suggestions are not ex-
+plicitly  followed,  significant  changes  in  the  final  output  still  occur.
+Furthermore,  recalling  the  concept  of  MI-CC,  as  AI  affects  the  de-
+signer’s  creativity,  the  designer  strongly  affects  the  output  of  AI,
+achieving a collaborative exchange.
+This exchange becomes clear when we consider a practical example
+such  as  sketch-rnn  (Ha  &  Eck,  2018),  a  recurrent  neural  network
+(RNN) capable of conducting stroke-based drawings of everyday ob-
+jects. The neural network can identify several solutions to an incom-
+plete illustration and complete it (fig. 3). This result is possible thanks
+to the dataset used for AI training: QuickDraw, composed of the innu-
+merable vector drawings from Quick, Draw!, an online game in which
+a human user is asked to draw a predefined object in twenty seconds.
+31
+Fig. 2 - The user interfaces of Sentient Sketchbook. On the right, we can see the AI
+suggestions to modify the map on the left (Liapis et al., 2016).
+Fig.  3  -  Firetruck  drawings  suggestions  by  sketch-rnn  starting  from  a  user-drawn
+square (Ha et al., 2017).
+In this example, the human-machine collaboration takes place on
+several levels: the first one is the choice of the thing to draw; at this
+moment, the user is communicating to the machine her intention and
+32
+limiting the possible outcomes. Then the user starts drawing the cho-
+sen object, again sharing her idea with the device; after analysing the
+user’s strokes, the machine proposes possible conclusions to the draw-
+ing.  The user receives these proposals,  evaluates  them, and chooses
+whether to follow the machine’s suggestion and modify her initial idea
+or continue without variations; at this point, the first collaborative cy-
+cle is concluded, and the second one, made up of the same steps, starts.
+The achievement of an outcome coincides with the interruption of the
+collaborative cycles, which occurs when one or both parties are satis-
+fied with the results.
+Even in a simple example like this, it is possible to highlight the
+fundamental steps of MI-CC, such as the random stimuli offered by
+the AI to the user and the close human-machine cooperation in which
+both parties have a proactive attitude towards solving the problem.
+Finally, in the specific case of sketch-rnn, this collaboration reaches
+a more profound level thanks to the QuickDraw dataset provided by
+human users who have voluntarily drawn countless sketches over time.
+The human helps the machine improve, so the device can subsequently
+improve the quality of its contribution to the human.
+3. AI in the Idea Development Phases
+On a theoretical level, AI could potentially impact the idea devel-
+opment stage of a project, where the most critical choices of the whole
+design process occur. On a practical level, however, there is an «ob-
+served comparative lack of discourse across the design discipline re-
+garding this topic» (Stoimenova & Price, 2020, p. 45).
+In particular, the number and impact of possible applications of AI
+in design thinking practices are still unknown (Cautela et al., 2019).
+Hence, we are interested in shifting the focus from the purely theoret-
+ical and potential dimension to a more practical one.
+Cautela  et  al.  (2019)  analysed  twenty  start-ups,  investigating  in
+which phases of the project and how often AI was implemented in the
+design process. The results show the predominance of AI applications
+in the research, team building, and task management steps. Predicta-
+bly, AI is predisposed to manage and analyse information effectively,
+handling  large  amounts  of  data  and  quickly  finding  meaningful
+33
+patterns. However, what draws attention is that, through data, AI can
+also  detect  qualitative  information,  such  as  users’  emotional  states,
+prejudices, and attitudes. Therefore, the qualitative knowledge that the
+designer could obtain in the old days by filtering data and information
+with her empathy and sensitivity can now be acquired by AI’s capacity
+for  analysis.  For  instance,  CRIS  (Conversational  Research  Insight
+System)  is  an  ML-driven  chatbot  capable  of  conducting  one-to-one
+chat-based interviews collecting qualitative and quantitative data on a
+secure web-based messaging platform.
+At the same time, Cautela et al. (2019) noted that AI is barely im-
+plemented during the creative stages of the design process, such as the
+concept phase, highlighting the need to investigate this aspect in fur-
+ther depth.
+The question naturally arises: if the role of AI in research is easy to
+understand, what can be its role in the remaining steps of the idea de-
+velopment? An excellent answer can be found in the work of Liao et
+al. (2020). Their study elaborated a framework for new design tools
+incorporating AI, outlining three potential roles in developing a design
+idea.
+1.  AI as representation creation.
+2.  AI as an empathy trigger.
+3.  AI as engagement.
+Concerning the first role, Liao et al. discuss how AI systems can
+act «to provide inspiration, widen design scope or trigger design ac-
+tions by suggesting texts or images» (Liao et al., 2020, p. 27). In this
+way,  AI-generated  visual  data  can  act  like  external  stimuli  to  a  de-
+signer’s creativity on various levels, even as a random trigger (Beaney,
+2005),  while  significantly  reducing  the  costs  and  timescales  usually
+required by traditional design methods.
+Moving on to the second role, AI as an empathy trigger, AI could
+support the designer’s descriptive thinking, often applied for building
+scenarios and valuable to widen the scope of possible design ideas. In
+this specific case - although this is valid for most human-AI collabo-
+rations, AI applications are not meant to replace the designer’s sensi-
+tivity, especially concerning the empathic and emotional aspects of the
+project.  However,  AI  can  provide  the  designer  with  new  and  unex-
+pected information that inspires her.
+34
+Lastly, in the third role, AI as engagement, AI can help the designer
+avoid fossilization, incentivizing her to perform typical design actions,
+such  as  reframing  the  problem,  considering  different  knowledge
+fields, applying lateral thinking, etc.
+In conclusion, according to the knowledge-driven principle, we can
+agree with Liao et al. that «the outcomes generated by AI could be a
+new form of design knowledge» (Liao et al., 2020, p. 23). The designer
+can exploit such knowledge in new and original ways to enhance her
+creativity.
+35
+4. Artificial Intelligence in the Research Phase
+1. New Research Methods
+The research phase is usually the first step in the design process:
+whether a freelance designer or a multinational corporation, it is cru-
+cial that choices about the product to be developed are made in this
+stage. During the research phase, several tasks are performed by the
+designer/ the design team:
+1.  Opportunity  identification.  The  study  of  competitor  products
+available on the market and of present and future trends. The pur-
+pose is to identify market opportunities or, ideally, new business
+segments.
+2.  Identifying customer needs. The study of people’s desires, needs,
+behaviours, and habits aims to understand their demands. The aim
+is to design a product they will be happy to use (Ulrich & Eppinger,
+2016).
+3.  Technical  analysis.  The  study  of  technologies  and  materials  al-
+ready in use or likely to be used in the near future. The purpose is
+to assess the feasibility of the project and the possible ways of op-
+timising its production.
+The  research  results  are  usually  condensed  into  a  design  brief,  a
+written and visual output that describes the main features of the prod-
+uct  to  be  designed.  The  brief  defines  the  limits  and  critical  points
+within which the designer can operate confidently without going off-
+topic during the design process.
+The  importance  of  the  research  in  the  project  and  the  amount  of
+information  needed,  which  can  be  both  quantitative  and  qualitative,
+implies that a large number of resources, mainly personnel and time,
+should be dedicated to this phase. In this respect, AI, thanks to its cal-
+culation and analysis capabilities, can play an increasingly important
+36
+role  in  cutting  down  the  resources  required  and  improving  the  final
+output of the overall research.
+Through the digital world we all interact with daily, such as social
+networks, blogs, digital newspapers, IoT, and many more, society gen-
+erates more than 2.5 quintillions (1018) bytes of data each day (Wu et
+al., 2014).
+In this  regard, Poetz &  Schreirer  (2012)  compared the quality  of
+design ideas generated by professionals using traditional methods with
+those generated by ordinary users through crowdsourcing systems, re-
+vealing that the latter are often better and more original. This happens
+because the idea is drawn from a wider pool, and one of the primary
+limits  of today’s design process  is to overcome the user’s direct  in-
+volvement. Indeed, despite studies showing how involving users dur-
+ing  the design  process  actively  leads to  better outcomes, with  tradi-
+tional research methods, users must be physically present with the de-
+sign team, significantly limiting:
+the size, heterogeneity, and quality of customers (Editor’s Note: Users) that can
+evaluate the potential success of a design artifact. As a result, a substantial num-
+ber of products that are purchased by customers each year are returned, resulting
+in wasted design efforts, wasted natural resources, and a decrease in long term
+customer satisfaction (Tuarob & Tucker, 2015b).
+In conclusion, the tangible improvements resulting from the imple-
+mentation of AI in design research relate to more complete and deeper
+analysis of data, a much larger user pool to draw from, and an overall
+reduction in costs and resources employed.
+2. Data Mining Applications
+Before focusing on AI systems applied to the research phase, we
+must first discuss data mining applications. This field, included in data
+science, is closely related to AI, with which it shares several points of
+contact, to the extent that it is possible to confuse them. Data mining
+consists of processing an enormous amount of data to identify recur-
+rent patterns, from which it is possible to extract useful information
+and knowledge on what is or was. In contrast, AI also tries to under-
+stand what will be.
+37
+In design and non-design research, data mining is already a central
+tool that has forever revolutionized the field. The main difference with
+traditional  research  methods,  such  as  interviews,  focus  groups,  cus-
+tomer surveys, and design reviews, is the incomparable amount of data
+processed, which permits the extraction of hidden information that is
+difficult to obtain in any other way.
+Among the most straightforward data mining applications, we can
+mention the capacity to identify the most-cited keywords concerning
+a  certain  product,  reports  of  positive-negative  reviews,  and  explicit
+costumers’ needs. Beyond that, data mining models can be applied to
+identify, from a pool of social network users, the so-called lead user
+(Tuarob & Tucker, 2015a), i.e., a customer who has expressed a par-
+ticularly innovative idea and who is potentially ahead of market trends
+and solutions. Therefore, this automated model allows the researcher
+to detect lead users and their expressed opinions and needs, thus gen-
+erating potentially helpful information for developing new design con-
+cepts.
+Another possible application of data mining is the development of
+a methodology that can help the design of product families.
+In the first step of this methodology, data mining algorithms were used for
+customer segmentation. Once a set of customers was selected, an analysis of the
+requirements  for  the  product  design  was  performed  and  association  rules  ex-
+tracted. The second step created a functional structure that identified the source
+of the requirements’ variability. Options and variants are designed to satisfy the
+diversified requirements based on a common platform. The last step elaborated
+on a product structure and distinguished modules to support the product variabil-
+ity (Agard & Kusiak, 2004, p. 2967).
+To conclude, data mining is a field of research in continuous devel-
+opment, where new applications and functionalities that can be com-
+bined with AI are launched every year. In general, data mining is able
+to process and analyse a large amount of data and information, ena-
+bling the generation of new knowledge otherwise impossible to obtain.
+38
+3. AI Applications
+As already mentioned, AI is more focused on predicting possible
+future scenarios compared to data mining (fig. 1). This feature is un-
+doubtedly considering the widespread uncertainty of today’s society:
+now more than ever, it is necessary for creative people to try to deci-
+pher and comprehend what is to come (Cooper, 2019).
+Fig. 1 - Data mining vs Artificial intelligence.
+The critical feature brought into play by AI is the ability to recog-
+nise and predict people’s emotions and behaviours through the analy-
+sis of data (Kern et al., 2016). This AI capability becomes even more
+significant  considering the fast  spread of  IoTs,  which become more
+powerful day after day and can detect spatial, temporal, multisensory,
+and behavioural data from the experience of a large number of people
+with greater frequency and accuracy (Xue & Desmet, 2019). There-
+fore, AI systems will have increasingly detailed and efficient data at
+their disposal in the future.
+Better  quality  data  constitute  richer  datasets  available  to  AI  sys-
+tems, which can then formulate predictive hypotheses and suggestions
+with higher precision. For instance, Tucker & Kim (2011) developed
+a  machine  learning  model  that  captures  emerging  user  preference
+trends within the market space. This is possible thanks to the introduc-
+tion of a subcategory of data change mining called preference trend
+mining  (PTM),  capable  of  classifying  product’s  attributes  relevance
+over  time,  thus  guiding  the  development  of  the  new  product’s
+39
+architecture by indicating when certain features should be included or
+excluded in the next product’s generations (fig. 2).
+Via its proactive and predictive intervention, AI directly influences
+the renewal and innovation of the products, highlighting future trends
+and guidelines that should be followed to satisfy the users’ needs bet-
+ter.  From  the  research  phase,  companies  obtain  a  high  level  of
+knowledge on their products, enabling them to effectively allocate the
+available resources. Stakeholders can concentrate these resources on
+the relevant features and cut them from obsolete or not in line with the
+user’s wishes.
+Fig. 2 - Overall flow of preference trend mining (PTM) methodology (Tucker & Kim,
+2011).
+40
+AI models such as the one developed by Tucker & Kim are an ex-
+cellent example of how AI can impact design research, outperforming
+traditional  design  methods  in  terms  of  time,  human  resources,  and
+amount of data processed. However, traditional methods remain fun-
+damental to the project, as they represent the part of knowledge filtered
+by the designer’s sensitivity. Consequently, a correct and effective re-
+search phase should include traditional and new AI research methods
+at the current state of the art. One type of knowledge does not exclude
+the other, but instead, they can be considered complementary.
+In recent years, researchers and companies have been working on
+new AI models with targeted research applications capable of produc-
+ing knowledge at an even higher level of depth. For example, thanks
+to the potential offered by neural networks, AI capabilities and appli-
+cations in research are growing significantly, to the point that the term
+deep design has been coined to define this new field of study. In this
+respect, Pan et al. (2017) proposed a deep learning model capable of
+predicting and interpreting customer perceptions of design attributes
+and aesthetics for heterogeneous markets. Understanding why a prod-
+uct  is  perceived  as  aesthetically  appealing  to  a  specific  category  of
+customers and unappealing to others, therefore segmenting the market,
+is one of the most recurrent challenges designers face during the de-
+sign process.
+This is particularly pronounced, for example, when considering dis-
+tinct geographical areas, where different cultural backgrounds can sig-
+nificantly alter individuals’ aesthetic tastes. As a possible solution to
+this design uncertainty, the proposed approach takes as input 2D de-
+sign images and associated labels, customer data corresponding to het-
+erogeneous market segments, and the perceptions of these customers
+across aesthetic design attributes to visually identify the salient design
+regions on a product (fig. 3). In this manner, it is possible to highlight
+the link between a feature’s aesthetics and a market segment, which is
+«an incredibly important information to designers as they relate phys-
+ical  design  details  to  psychological  customer  reactions»  (Pan  et  al.,
+2017, p. 1968). Despite needing further development to overcome cer-
+tain limitations, this approach predicted the design attributes  sporty,
+appealing,  innovative,  and  luxurious  with  an  accuracy  of  75,07%,
+67,29%, 75,44%, and 75,09% raising hopes for future progress.
+41
+Fig. 3 - Visualization of salient design regions for the 2014 Range Rover Sport. The
+first column shows salient regions for «Suburban – Women», while the second col-
+umn shows salient regions for «Rich – Men - Over 40» (Pan et al., 2017).
+These AI applications in design research provide, and will provide
+even more in the future, new knowledge and data to enhance the de-
+signer’s awareness and comprehension of the project while also reduc-
+ing the time and costs of traditional research design practices.
+4. Google AI
+A  brief  mention  of  Google  AI  is  in  order  regarding  the  research
+phase. Even if it might seem odd, given the popularity and familiarity
+of this search engine, Google is one of the leading companies in the
+field  of AI  research and application.  It means that  any search made
+through Google’s search engine is, for a few years now, an AI-driven
+operation in which the system analyses the search query and tries to
+predict what information the user expects to find, accordingly propos-
+ing possible results. This applies to any output provided by Google,
+such as websites, social network pages, videos, and photos. Google’s
+AI features are already influencing our research actions, including, of
+42
+course, those related to the design process. Whether it is a quick or an
+in-depth  search,  Google  is  undoubtedly  among  the  most  immediate
+and exhaustive tools available.
+For this reason, opening Google’s home page is one of the first and
+everyday  actions  that  a  researcher,  or  designer,  performs  when  ap-
+proaching the research phase. Taking as an example the task of select-
+ing a photograph for a design mood board, the designer will probably
+scroll through the pages of Google Images, which again, through AI,
+tries to predict the very best results from the many millions of images
+collected in the database. Similarly, other companies are also imple-
+menting similar AI functionalities, such as Adobe Spark, which sup-
+ports  the  user  in  choosing  images  and  constructing  a  mood  board
+through Adobe Sensei AI.
+It would be interesting to learn to what extent Google AI is already
+influencing design projects nowadays without designers being aware
+of it: the answer might be surprising.
+43
+5. Artificial Intelligence in the Concept Phase
+1. The Concept Phase
+Once the research phase is completed, the designer understands the
+given  design  challenge  and  can  start  looking  for  creative  solutions.
+This  phase,  which  includes  several  steps,  is  known  as  the  concept
+phase. Its initial input is the brief resulting from the research phase.
+The final output is one or more concepts, i.e., design ideas, aesthetic
+choices, main functions, user interaction modalities, and technical so-
+lutions are all defined. In other words, by the end of the concept phase,
+the designer has established the design direction and has a reasonable
+degree of awareness regarding the feasibility of the product. Usually,
+the outputs of this phase are very visual, so tools such as mood boards,
+inspiration  boards,  material  boards,  usage  storyboards,  colours  pal-
+ettes, sketches, 2D and 3D renders are widely adopted.
+The concept phase is the heart of the design process, and it usually
+demands many resources taking care of many activities. Moreover, ac-
+cording to their educational background, experience, and sensitivity,
+designers develops their modus operandi, which can be incredibly per-
+sonal and unique. AI, in this respect, should not  be understood as a
+tool that standardises and flattens individualities but instead as an im-
+pressively  versatile  instrument  capable  of  preserving  and  enhancing
+them, enabling each designer to act in the way she prefers.
+A  series  of  AI  applications  relevant  to  the  concept  phase  is  de-
+scribed hereafter. They  could  significantly impact  the idea develop-
+ment in the design process, either now or in the near future.
+44
+The selected applications were grouped into five categories, distin-
+guished by the tasks they perform: image generator, sketching assis-
+tant, model generator and modifier, facilitator and concept evaluator.
+2. Image Generator
+When the product takes its first tangible form during the concept
+phase,  the  designer’s  primary  skills,  such  as  creativity  and  lateral
+thinking, are tested. As previously seen, AI can act as a powerful me-
+dium for enhancing human creativity, especially if it plays the role of
+visual stimulus, either intended or random.
+To  date,  collecting  visual  information  to  stimulate  the  designer’s
+creativity can be challenging; this is particularly true for design topics
+that are still largely unexplored, thus undermining the reliability of tra-
+ditional methods mainly based on already-existing data.
+AI systems can overcome this obstacle with excellent results, gen-
+erating visual inputs that are entirely new and targeted to the specific
+design  topic.  For  this  kind  of  application,  the  mainly  employed  AI
+models  are  based  on  the  so-called  generative  adversarial  networks
+(GANs), which have undergone a significant boom in recent years and
+can  generate  high-quality  images  with  high  accuracy  from  the  pro-
+vided input data.
+Fig. 1 - Overview of a basic Generative Adversarial Network (GAN) structure.
+Speaking of GANs, it is here enough to know that they are a ma-
+chine  learning  framework  of  generative  modelling  through  deep
+45
+learning methods, thus capable of generating new data similar to the
+training data. For example, through GANs, it is possible to create the
+image of a high quality and realistic, but non-existent, person’s face
+from a dataset composed of images of existing people. This is done by
+coupling  a  generator,  which  generates  new  data,  to  a  discriminator,
+which distinguishes the generated data into true and false: if the data
+produced by the generator is considered true by the discriminator, then
+the result obtained is maintained or it is discarded (fig. 1). Building
+from  this  basic  model,  researchers  and  professionals  have  already
+found further developments to improve and specialise the performance
+of GANs.
+Incredibly compelling and therefore very popular, the generation of
+novel images through the GANs model’s application can inspire the
+designer’s work. In this case, the model, trained with an appropriate
+dataset, can provide the designer with new visual material explicitly
+generated for a design project.
+In this context, the best-known example is the Chair Project (Four
+classics) (Schmitt & Weiß, 2018), where Schmitt & Weiß successfully
+trained a DCGAN with 600 images of iconic chairs from the 20th cen-
+tury to generate pictures of new chairs. Given the relatively small da-
+taset employed, the resulting AI-generated images (fig. 2) are pretty
+interesting since, excluding those that are unrecognizable, they com-
+bine the identity elements of the chair archetype with a certain level of
+non-definition,  resulting  in  a  set  of  «engaging,  semi-abstract  visual
+prompts» (Schmitt & Weiß, 2018, p. 1) that can inspire designers.
+Fig. 2 - AI-Generated designs (Schmitt, n.d.).
+46
+In the case of the Chair Project, Schmitt transformed a selection of
+four images into physical prototypes (fig. 3), resulting in an art exhi-
+bition (fig. 4) which demonstrates the practical impact of AI systems
+on human creativity and product development.
+Fig. 3 - The process from image to physical prototype (Schmitt, n.d.).
+Fig. 4 - The final four chairs (Schmitt, n.d.).
+47
+Francesco  Isgrò  (2020),  inspired  by  the  Chair  Project,  defined  a
+new design tool for his master’s thesis at Politecnico di Milano: the
+Augmented Moodboard, i.e., a mood board consisting of a selection of
+images generated through AI. He proposed a mood board of AI-gen-
+erated images of lamps (fig. 5) to three designers asking them to sketch
+lamp ideas. The designers responded with  highly positive feedback,
+certifying the tool as a powerful stimulant for human creativity in the
+idea development phase of the design process.
+Fig. 5 - The Augmented Moodboard (Isgrò, 2020).
+Further exploring the possible applications of GANs, Dosovitskiy
+et al. (2017) showed that a generative adversarial network, while gen-
+erating data that resembles the source data, can also be trained to:
+48
+learn a generic implicit representation, which allows it to smoothly morph be-
+tween different object views or object instances with all intermediate images be-
+ing meaningful (Dosovitskiy et al., 2017, p. 703).
+Thus, having defined two distinct images as reference, for instance,
+a chair and an armchair, the model can generate various interpolation
+steps, each with its own and specific representation (fig. 6). Compared
+to  the previous application, it is possible to considerably  reduce the
+number of parameters involved, which are now mainly dictated by the
+two reference images, thereby obtaining much more specific and tar-
+geted results if needed.
+Fig. 6 - Example of morphing different chairs (Dosovitskiy et al., 2017).
+An approach that lies halfway between the twos mentioned above
+is proposed by Chen et al. (2019), who used a GANs model to generate
+images that synthesize the archetypes of spoon and leaf to create a set
+of novel images (fig. 7):
+able to produce semantic and visual stimuli for ideation, and improve the quan-
+tity, variety, and novelty of ideas generated (Chen et al., 2019, p. 20).
+49
+Vizcom, a company that specialised in the development of AI de-
+sign  tools, has  released  Generator, a tool that, interpolating a small
+number of selected images provided by the user, can synthesise a new
+image, which the designer can use as a starting point for their work
+(fig. 8).
+Fig. 7 - Randomly AI-synthesized images from training dataset of spoons and leaves
+(Chen et al., 2019).
+Fig. 8 - Vizcom Generator (https://www.vizcom.co).
+Moving to more specific functionalities of AI applications, with the
+neural  style  transfer  method  it  is  possible  to  generate  a  new  image
+through interpolating the style of one image, the style image, with the
+50
+content of another, the content image. Gatys et al. (2016) developed
+one of the first successful applications of image style transfer using
+convolutional neural networks. The system generates new images by
+manipulating the content and style images. The result is that random
+photos (content image) are given the appearance of famous works of
+art (style image) (fig. 9).
+Fig. 9 - Neural style transfer (Gatys et al., 2016).
+This AI capability acquires new relevance if applied to the concept
+phase of product  design, as demonstrated in  the model proposed by
+Quan et al. (2018), where Kansei Engineering and a neural style trans-
+fer system cooperate to achieve a ready-made product autonomously.
+Here the first system identifies the users’ preferences, and based on
+these, the second one generates the final image (fig. 10).
+Fig. 10 - Examples of Style transfer applied to products (Quan et al., 2018).
+51
+The presented GANS applications  and similar (Chai et al., 2018)
+can  generate  a  detailed  product  idea  without  human  intervention,
+providing the designer with a new type of visual material that is quick
+to develop and consumes far fewer resources than traditional design
+methods.  Furthermore,  GANs  and  style  transfer  models  have  only
+been studied for a few years now. Soon, they will be able to generate
+more  realistic  and  detailed  images  consistently  (Karras  et  al.,  2018,
+2019).
+All the mentioned AI applications require similar inputs, i.e., sup-
+plying the generative adversarial networks with at least two existing
+images.
+On the other hand, they present variable outputs:
+•  The generation of an unedited image.
+•  The visualization of the interpolation steps between two images.
+•  The transfer of the style of an image in the content of another one.
+The applications of GANs we are about to describe reverse this pat-
+tern. While keeping constant the output (i.e., the generation of a real-
+istic  but  non-existing  image),  they  ask  for  different  inputs  from  the
+user.  Accordingly,  the  machine  interprets  and  translates  the  various
+inputs provided into new visual material.
+Fig. 11 - The model allows user’s control over semantic and style (Park et al., 2019)
+For example, Park et al. (2019) developed a layer for synthesizing
+photorealistic images given a user-provided semantic input layout. As
+seen in figure 11, the user builds a layout composed of different col-
+ours,  that  are  associated  to  different  semantic  segments  (e.g.,
+52
+cloud/grey, sea/blue, grass/green). The machine then reads the input
+layout and associates each colour with the corresponding realistic vis-
+ual details. The result is an autonomously generated image from the
+layout  provided  with  a  reduction  in  time  and  compensation  for  any
+artistic and technical shortcomings of the user, who may not complete
+the same work manually with equally good outputs.
+In the method Zhang et al. (2018) proposed, we can find another AI
+application that incorporates a different input type: it generates photo-
+graphic images from the textual input of semantic image descriptions.
+The model analyses the text provided by the user recognises the se-
+mantic elements that should be present in the final scene, and synthe-
+sises a new image accordingly (fig. 12).
+Fig. 12 - AI-generated images based on the textual input «This little bird has a white
+breast and belly, with a grey crown and black secondaries» (Z. Zhang et al., 2018).
+The  AI  program  Dall-e,  although  developed  by  OpenAI
+(https://openai.com) recently, has already demonstrated incredible po-
+tential, generating images of non-existing things by combining very
+distant concepts, contents, and styles, such as the Avocado armchair
+(fig. 13).
+Such tools can provide the designer with specific material to be em-
+ployed in several ways throughout the concept phase, such as inspira-
+tional  material,  sketches,  aesthetic  and  chromatic  tests,  and  scene
+building. These cases are particularly significant because the designer
+is  no  longer  expected  to  translate  their  ideas  through  purely  visual
+53
+schemes, such as drawing, but can also use textual schemes, thanks to
+the collaboration and task sharing with AI.
+Lastly, Reed et al. (2016) proposed a new model, the Generative
+Adversarial  What-Where  Network  (GAWWN),  which  combines  the
+text-based input of the image’s semantic description with a topological
+input, associating what should be displayed with the location in which
+it should be displayed (fig. 14). In this way, the user is given greater
+control and consequently a more comprehensive range of possible uses
+over the output generated.
+Fig. 13 - AI-generated images based on the textual input «An avocado-shaped chair»
+(Ramesh et al., 2021).
+Fig. 14 - GAWWN Text-to-Image examples (Reed et al., 2016).
+54
+3. Sketching Assistant
+Sketching is an activity present throughout the entire design pro-
+cess, but it becomes essential during the concept development. When
+drawing, the designer gets the chance to experiment and provoke; to
+obtain instant feedback helpful in assessing the value of the idea and
+its degree of feasibility; to trace strokes that are the result of a stream
+of consciousness, similar to a brainstorming session, or of a targeted
+choice, to define a particular detail. In short, drawing is the designer’s
+tool by definition. As well as being a visualizing and communicating
+medium, it is also a reasoning tool in which creativity and reflection
+are stimulated.
+AI systems can enter precisely into this creative action, as a trigger,
+and as a cognitive enhancement, in a way comparable to how a team-
+mate brings her vision to the project. AI’s role, here too, is to act as a
+creative stimulus, leading the designer to reframe the situation, reshuf-
+fle the values at stake, re-evaluate her assumptions and avoid fossilis-
+ing  on a specific idea.  For this reason, although  AI applications  for
+sketching are still few and limited, they are among those of the most
+significant impacts for the design process in the near future.
+Sketch-rnn (Ha & Eck, 2018), already presented when we discussed
+the effect  of AI on human creativity, is  one of the most established
+sketching tools. It allows the user to draw specific objects in strict col-
+laboration with recurrent neural networks (RNN) system, which tries
+to predict the conclusions of the sketch.
+Using sketch-rnn as a reference model, Fan et al. (2019) developed
+Collabraw: a web-based environment for the collaborative sketching
+of simple visual concepts. Humans and AI draw a line alternately until
+the drawing is complete.
+The  case  study  shows  that  collaboratively  completed  drawings
+maintain the recognisability of the drawn object thanks to the mainte-
+nance of its semantic properties, which are attributable neither exclu-
+sively to humans nor machines, but to the effort of both, establishing
+AI as a thinking companion in the creative process (fig. 15).
+In  another  collaborative  sketching  tool,  proposed  by  Davis  et  al.
+(2016) and called Drawing Apprentice, AI can recognise the semantic
+information contained in the input drawing provided by the user and,
+based  on  that,  draw  from  scratch  either  identical  or  complementary
+55
+objects (fig. 16). For example, when the user draws an aircraft, in the
+first case, the AI responds by drawing another plane, while in the sec-
+ond case, the AI responds by drawing clouds.
+Fig. 15 - Collabdraw (Fan et al., 2019).
+Fig. 16 - Drawing modes using sketch recognition to draw similar (top) and compli-
+mentary (bottom) objects next to the user’s most recently drawn object. The agent
+explicitly expresses what it recognizes and plans to draw (Davis et al., 2016).
+56
+The  model  received  positive  feedback  from  the  designers  who
+tested it, specifying the ability to assist the designer during the idea
+development. Indeed, through the action of pair brainstorming:
+two individuals engage in a collaborative design session where they each come
+up with different versions of a target design. This  type of brainstorming helps
+designers fully explore the design space and help understand the design prob-
+lems. They noted that the Drawing Apprentice could perform the role of their
+partner so they may engage in this productive form of collaborative brainstorm-
+ing more often without a human partner. In particular, these designers liked how
+the system would mimic their designs with slight alterations in unexpected ways,
+or drew different versions of the same object (Davis et al., 2016, p. 14).
+In brief, the sketching phase is essential for developing the idea and
+achieving a valid concept. In this phase, AI can be an crucial ally both
+as a facilitator, reducing timeframes and making up for eventual short-
+comings in the designer’s manual sketching, and, as a teammate, by
+generating  an  honest  pair  dialogue  consisting  of  a  continuous  ex-
+change of information from one side to the other.
+4. Model Generator and Modifier
+The construction of a 3D model is a common practice in the later
+stages of a project, in which an already well-defined concept must be-
+come accurate, feasible, and ready for production.
+In these advanced stages, AI is widely used with many applications
+and functionalities, such as speeding up the production chain and im-
+proving quality control actions. However, these AI tools will not be
+considered  here,  as  they  are  external  to  our  focus.  For  the  concept
+phase, nonetheless, the 3D model loses its executive role of detail def-
+inition and becomes an additional tool at the designer’s disposal when
+developing an idea, as it provides unique final outputs, and therefore
+unique  information,  different  from  those  obtainable  with  sketching.
+The construction of a 3D model in the early design process allows col-
+lecting visual and structural feedback otherwise tricky to obtain. For
+this  reason,  also  helped  by  smarter  and  faster  modelling  software,
+more and more designers resort to these tools even in the initial stages
+of their project. From this perspective, design is witnessing a trend of
+57
+fluidification of the design tools, driven primarily by AI systems. A
+given tool, which now becomes intelligent and capable of generating
+an exchange with the designer, is no longer necessarily exclusive to a
+particular project phase but is versatile thanks to its ability to adapt its
+output according to  the  designer’s intentions. Consequently, the de-
+sign discipline might implement new applications and tools, such as
+AI tools, and review and reinterpret  the traditional ones.  Hypotheti-
+cally speaking, as 3D modelling is gaining relevance in the early stages
+of the design process, in the future other creative tools, such as sketch-
+ing, adequately supported by AI systems, might also gain relevance in
+the engineering phases. So future generations designers will have to
+deal with a reshuffling of the forces at play and incorporate these var-
+ious levels of change into their practices.
+Returning to AI applications for 3D modelling deemed helpful in
+the concept phase, the best-known example is Project Dreamcatcher
+(Autodesk),  a  software  capable  of  generating  thousands  of  different
+3D  models  starting  from  the  input  provided  by  the  human  user.
+Through AI, Dreamcatcher receives the criteria established by the de-
+signer on the desired product, such as the type of object, dimensions,
+weight limits, stress, materials, cost, and reference models, and syn-
+thesises them into coherent proposals. In this way, within a short time,
+the designer has at her disposal a large number of ready-made models,
+which are formally correct and with unique solutions, to choose from
+(fig. 17).
+Fig. 17 - Autodesk Dreamcatcher (Williamson, 2017).
+58
+Throughout  the  iterative  process,  Dreamcatcher  performs  the  myriad
+calculations needed to ensure that each proposed design meets the specified
+criteria.  This frees  the  designer  to  concentrate on deploying  uniquely hu-
+man strengths: professional judgment and aesthetic sensibilities (Wilson &
+Daugherty, 2018, p. 6).
+Another framework conceptually similar to  Dreamcatcher, which
+considers  both  engineering  performance  and  aesthetics  simultane-
+ously,  has  been  proposed  by  Oh  et  al.  (2019).  From  a  simple  input
+provided by the user, the model  can autonomously  generate several
+topologically optimised solutions of varying complexity (fig. 18).
+The next step in the technology will be to recognise the engineering
+and aesthetic properties mentioned above and the semantic properties.
+In this way, the designer will provide AI with both quantitative inputs,
+such as numerical limits and reference models, and qualitative and per-
+ceptual ones, such as dynamic, light, open, elegant, calm, and different
+(Zwierzycki et al., 2020).
+Fig. 18 - Generated design options (Oh et al., 2019).
+5. Facilitator
+Knowing that AI applications generally act as facilitators by their
+nature, reducing costs and time required for a given action, this section
+will only analyse those exclusively so applications. In other words, the
+next AI systems are meant to streamline and simplify the number of
+actions to be performed by the user. These applications are primarily
+59
+used in the multimedia field, such as communication design, photog-
+raphy, graphics,  and video editing.  Still, they are also  often used in
+industrial product development, given the broad spectrum of activities
+included in the design process.
+Among the most popular systems is Adobe Sensei. Adobe embed-
+ded artificial intelligence in its software, predicting the user’s inten-
+tions and related input commands to speed up specific actions, such as
+selecting a tool (fig. 19), segmenting an image, auto-adjusting param-
+eters, and searching for ideas for mood boards.
+Fig. 19 - Adobe Sensei subject select tool (Crewe, 2020).
+Fig. 20 - Sketch2Render (https://www.vizcom.co)
+60
+Further on, a particularly significant type of application for the con-
+cept phase concerns AI models capable of generating colour palettes
+in line with user input, such as Coolors.co, Colourlab AI and Khroma.
+Sketch2Render (S2R), a software developed by Vizcom, detects the
+sketch provided by the user and generates an output that simulates the
+rendering of a 3D model (fig. 20).
+For this type of AI application, we are not talking about fundamen-
+tal changes in the design process, but rather speeding up everyday and
+iterative actions, which in the long run considerably reduce the human
+resources employed, or instead, optimise their allocation.
+6. Concept Evaluator
+Camburn et al. (2020) presented a method of automatic evaluation
+of design concepts through ML-based creativity metrics from a large
+set of crowdsourced design ideas using a machine learning-based ap-
+proach. The system is a concept benchmarking tool, capable of ana-
+lysing many design  proposals,  evaluating  them according to  the pa-
+rameters of Novelty and Level of Detail, and ranking them from best
+to worst (fig. 21).
+Fig. 21 - AI-Ranked distribution (Camburn et al., 2020).
+61
+Similar tools would allow designers to generate, evaluate, and se-
+lect a more significant number of design ideas, thus expanding the pool
+from which drawing  for their concept, improving the overall design
+quality.  Until  now,  designers,  due  to  time  constraints,  lack  of  re-
+sources, and human limitations, could only manage a restricted num-
+ber of design ideas to turn into valid concepts, considerably reducing
+the available solutions and affecting the final product outcome.
+Again, the introduction of automatic operations, performed by in-
+telligent systems, in the initial stages of design does not aim to «re-
+place the human designer but to empower them to gain deeper insights
+from existing data» (Camburn et al., 2020, p. 10), optimising the allo-
+cation of human resources and increasing the level of awareness of the
+product to be designed.
+The concept benchmarking tool is a clear example of how AI can
+in the future take on new roles and perform new tasks, even unthinka-
+ble today, with a significant impact on the design process and the de-
+signer’s profession.
+62
+6. The Collaboration between Humans and
+Artificial Intelligence
+1. New Team Dynamics
+Up to this point, we focused on providing a comprehensive over-
+view of AI in the design process, analysing its different roles, the im-
+pact on the designer’s creativity, and the possible applications in the
+idea development stages. As mentioned in the first chapter, a crucial
+assumption of our research is to consider AI a collaborator of the de-
+signer rather than a tool she uses.
+Indeed, unlike most other tools implemented in the design process,
+AI can autonomously perform cognitive tasks and communicate with
+humans through an exchange of inputs and outputs. Such capabilities
+suggest  that  AI  collaborative  technologies  are  shifting  from  perfor-
+mance-enhancing  tools  towards  becoming  teammates  (Seeber  et  al.,
+2020). Therefore, designers and AI can establish a human-machine re-
+lationship strikingly similar to the human-human relationship (Krämer
+et  al.,  2012).  This  leads  to  a  transition  from  groups  of  humans  to
+groups  consisting  of  both  humans  and  machines,  resulting  in  still
+largely unknown teamwork dynamics. Given how critical is the social
+and emotional functioning  of groups  and teams  for the success  of a
+project (Barsade & Gibson, 2007), a study on the impact of AI in the
+design process would be incomplete without considering the implica-
+tions on design teams of human-AI collaboration. This need is even
+more relevant considering that the growth in the frequency with which
+humans and AI are expected to collaborate is not reflected by equally
+dynamic academic research (Jung et al., 2017), resulting in a varying
+level of knowledge surrounding the topic (Alhaji et al., 2020).
+In particular, while there is a lively debate on how machines should
+facilitate collaboration with humans, the same cannot be said for the
+situations in which humans are requested to integrate the device into
+63
+their work. Similarly to the way AI systems advance in their capabili-
+ties, humans also need to learn to relate to the machine and progres-
+sively optimize teamwork. Neglecting to do so would inevitably lead
+to poor team performances, possibly leading to partial technology ex-
+ploitation and, in the worst case, becoming counterproductive for the
+whole project in the end.
+2. The Impact on Design Teams
+According to Salas et al. (1992), a group is:
+a distinguishable set of two or more people who interact dynamically, interde-
+pendently and adaptively towards a common and valued goal/objective/ mission,
+who  have  each been  assigned  specific  roles  or  functions  to  perform,  and  who
+have a limited life span of membership (Salas et al., 1992, p. 4).
+•
+•
+•
+While for Bratman (1992), the key factors that define a group are:
+the commitment to mutual support and the overall activity;
+the responsiveness of the members to each other’s needs;
+the  meshing  of  the  team  members’  individual  plans  into  a  joint
+program.
+Reading both definitions, it might be argued that the definition of a
+group  is  strictly  related  with  the  description  of  the  interrelation  be-
+tween its members. Therefore, in our view, the nature of the intelli-
+gence of the group members might be different (i.e., human or artifi-
+cial), as their identification as a group is more related to how they are
+involved and how they mutually relate with each other. For this reason,
+these  two  definitions  might  still  be  valid  if  the  group  includes  non-
+human agents as well (i.e., AI systems). It follows that to achieve the
+status of group, both parties must fulfil their duties as teammates, and
+in particular:
+not only does the machine have to relate to and accommodate human wants and
+needs, but also, to some extent, the human is called to reciprocate (Degani et al.,
+2017, p. 1).
+To do this, however, a human must acquire a greater awareness of
+the  subject  through  a  deeper  understanding  of  machines’  limits  and
+64
+capabilities. Pandya et al. (2019) and Zhang et al. (2021) demonstrated
+that, so far, human-machine collaboration can achieve better outcomes
+when the paired  machine performs (slightly) better than  the human.
+On the contrary, it is likely to  achieve poorer results if the machine
+performs the same or worse than the human. In other words, when the
+human-AI collaboration is implemented to execute a certain task, the
+AI should provide outputs that consistently increase the team’s perfor-
+mance. For example, Zhang et al. (2021) tested the impact of AI on
+human design teams through a human subject study, which consisted
+in designing a bridge in accordance with specific criteria. The results
+showed  that  «AI  boosts  the  initial  performance  of  low-performing
+teams  only  but  always  hurts  the  performance  of  high-performing
+teams» (G. Zhang et al., 2021, p. 21). We defined this principle as the
+AI>human rule which means that, in order to achieve optimal results
+for a specific task, AI agents should be more performing than human
+agents. The AI>human principle determines a series of relevant con-
+sequences that can provide a better understanding of how to employ
+AI more effectively in a given specific activity (fig. 1).
+The first consequence is the acknowledgment of the AI’s predispo-
+sition in performing simple and repetitive tasks, which do not require
+complex cognitive skills of problem-solving. In such tasks, AI is usu-
+ally more efficient than humans, especially for the speed of execution
+and management of big data. In addition, a redistribution of activities
+within the design process that streamlines the number of alienating and
+repetitive  tasks  allows  humans  to  concentrate  on  activities  that  are
+more  suited  to  their  capacities,  enhancing  them  (Rajpurohit  et  al.,
+2020).
+This  leads  to  the  second  consequence,  namely  the  importance  of
+complementarity in collaboration with the machine. Indeed, although
+humans and AI can  establish a  collaborative relationship, they have
+(still) distinct capabilities and characteristics, meaning that the correct
+allocation of tasks and competencies is crucial for the work’s success.
+As stated earlier, improper use of AI in a field of action where it does
+not reach the same level of human performance would lower the qual-
+ity of the whole phase, thus being counterproductive.
+65
+Fig. 1 - The main consequences of the rule AI>Human.
+Finally,  the last consequence  concerns the tendency of AI to  im-
+prove  the  quality  of  work  of  low-performing  teams  (Pandya  et  al.,
+2019; G. Zhang et al., 2021). Low-performing human teams expand
+the possibilities of using the machine, which can eventually compen-
+sate for the team’s shortcomings. Although this may seem of little in-
+terest, AI could guarantee a minimum level of performance for a team,
+stabilising the quality of output and avoiding or limiting design fail-
+ures.
+On the other hand, in the context of a high-performing team and at
+the current state of the technology, AI should be employed carefully,
+within fewer fields of action such as iterative or AI-exclusive activi-
+ties, since the possibility of worsening the overall performance of the
+team becomes higher. Understanding the human and machine’s limits
+is crucial for proper human-AI collaboration. It makes it possible to
+define the forces in play according to the AI>Human rule, allowing a
+66
+conscious  redistribution  of the team’s  resources to ensure improved
+performance. Based on this, it is recommended to carefully plan who
+will carry out a given activity: only the AI system if the human agents
+could  hinder it;  only the human agents if the  AI system  could  slow
+them; or both if combining efforts would lead to greater efficiency and
+better results.
+It is essential to clarify that these assumptions apply as long as the
+design process is linear. Group dynamics may be altered when unfore-
+seen or unexpected events occur, such as the redefinition of the prob-
+lem addressed in the project. The study by Demir et al. (2019) indeed
+shows that groups formed by both human and non-human agents re-
+ferred to  as  synthetic groups exhibit  a high  level  of stability,  which
+also leads to a high level of rigidity. Therefore, a synthetic group pre-
+sents a double face: on the one hand the group is highly efficient when
+operating in a stable environment; on the other hand, due to the low
+adaptability caused by rigidity, the group’s efficiency may vary and be
+impaired when operating in a highly dynamic environment.
+However, the work of McNeese et al.  (2021), which builds upon
+the research of Demir et al. mentioned above, also reveals that in con-
+trast to groups composed entirely of human agents, synthetic groups
+can significantly improve their efficiency – described as coordinated
+awareness of the situation by teams (CAST), over time. The potential
+conflicts  caused  by  a  contingency  in  the  design  process  may  result
+from  the human agents’ inexperience to  work alongside non-human
+agents  under  certain  circumstances.  This  implies  that  conflicts  may
+possibly be lessened due to the human-machine dynamic and that:
+developing coordination and team situation awareness (TSA) in human-machine
+teams  is  feasible  depending  on  the  context  in  which  the  teamwork  is  taking
+place” (McNeese et al., 2021, p. 11).
+In conclusion, the integration of AI within project teams may pre-
+sent some challenges and require a certain degree of awareness to be
+positively employed. It will be far more intuitive and safer in the fu-
+ture, thanks to the constant development of technology paired with the
+continuous learning of human agents in interacting with it.
+67
+3. The Need for Proper Training
+The  educational  issue  gains  a  renewed  relevance  since  designers
+can learn and improve over time to collaborate with AI agents. Proper
+training on the implementation and usage of AI systems would expand
+the knowledge of designers, encouraging them to introduce and opti-
+mise the use of these technologies, which would bring competitive ad-
+vantages on team effectiveness (Rajpurohit et al., 2020).
+On the contrary, an educational program that does not acknowledge
+the importance of disruptive technologies, especially AI, will form un-
+certain professionals (Mortati & Bertola, 2021) catapulted into a world
+they do not fully comprehend. Therefore, training and higher educa-
+tion programs must prepare students for the inevitable digital transfor-
+mation  by  equipping  them  with  the  right  tools  and  supporting  their
+competences development to properly approach these new technolo-
+gies with a proactive and welcoming attitude (Torre et al., 2021) while
+being  aware  of  the  limits  and  risks  associated.  Precisely  because  of
+this,  without  a  planned  training  and  period  of  familiarisation,  these
+new systems: «may constitute more of a concurrent task than an effec-
+tive support for users» (Bonnardel & Zenasni, 2010, p. 189) in the fu-
+ture.
+4. Critical Issues in Human-AI Collaboration
+Until now, scholars have analysed human-AI collaboration accord-
+ing to the impact and consequences generated by introducing non-hu-
+man agents into a design team of human agents, investigating potential
+risks, and proposing guidelines on which to build a conscious and suc-
+cessful collaboration. We will refer to these issues, related to the com-
+petencies of both AI and humans and to their management, as tech-
+nical criticalities.
+However, when considering collaboration of any kind, these tech-
+nical criticalities are not enough to describe the whole dynamic. It is
+widely  acknowledged  that  any  relationship  is  shaped  mainly  by  the
+participants involved, with their own experiences, sensibilities, and in-
+clinations. In addition to the technical criticalities, we must also con-
+sider  what  we  call  sensitive  criticalities,  which  are  subjective  and
+68
+nuanced, hard  to  be framed  using objectives  rules and, therefore, to
+manage. Among the sensitive criticalities, we will focus our attention
+on the following:
+•  predisposition criticalities;
+•  perception criticalities;
+•  communication criticalities.
+Regardless of the design issue at stake, a designer may not establish
+a healthy human-AI collaboration especially if they have not received
+any training to familiarise with it. The result is likely to be an altered
+and non-functional relationship, where the human agents grant an in-
+appropriate or insufficient level of trust towards the non-human agent,
+eventually leading to costly consequences in the design process.
+We can define trust as:
+the willingness of a party to be vulnerable to the actions of another party based
+on the expectation that the other will perform a particular action important to the
+trustor, irrespective of the ability to monitor or control that other party (Mayer et
+al., 1995, p. 712).
+Fig. 2 - Over-trust, under-trust, and calibrated trust as a function of perceived trust-
+worthiness versus actual trustworthiness. Adapted from de Visser et al. (2020).
+69
+Trust is a crucial element within any team, particularly in groups
+involving non-human agents that are less familiar and more difficult
+to assess for humans, increasing the risk of trusting non-humans too
+much or too little. Over-trust can condition human agents into com-
+placent states and misuse, leading to costly mistakes. Under-trust, on
+the  other  hand,  «can  cause  inefficient  monitoring  and  unbalanced
+workload, leading to disuse of a machine or the avoidance of a person»
+(de Visser et al., 2020, p. 460) (fig. 2).
+4.1. Predisposition Criticalities
+This  type of criticality  derives from  the person’s predispositions,
+which manifest mainly as biases, intended as preconceived opinions
+based  on  personal  convictions  and  general  assumptions  that  can
+strongly condition one’s vision, attitude and evaluation, thus possibly
+leading to errors.
+The above-described condition is typical of highly debated socio-
+technical issues, including AI. Here, many theses clash with anti-the-
+ses, and people often lack the necessary in-depth knowledge to have
+balanced opinion.
+Lopez et al. (2019), after finding that gender, education level, ex-
+perience and age can influence the designer’s decision-making when
+interacting  with  generative  design  tools,  investigated  the  designer’s
+possible  biases  towards  computer-generated  sketches.  They  found
+that,  on  average,  AI-generated  drawings  were  perceived  as  equally
+functional to those generated by human users when anonymous and
+less valuable when presented with a label. This demonstrates that the
+perceived functionality of drawings may be subject to bias during the
+evaluation process.
+Bias, mainly caused by inexperience, can lead to over-trust or un-
+der-trust towards AI systems, in both cases hindering the designer’s
+decision-making  process.  A  period  of  usage  combined  with  a  more
+profound  knowledge  of  AI  technology  is  the  easiest  way  to  break
+down the designer’s preconceptions and increase the chances of estab-
+lishing an efficient and satisfactory collaboration with the machine.
+70
+4.2. Perception Criticalities
+The distribution of tasks and responsibilities between human and
+non-human agents within the design process can be highly beneficial,
+but  also  possibly  dangerous for the perception of the work done. In
+fact, due to the reduction of actions carried out by the human agents,
+their overall knowledge of the project decreases, creating the risk that
+their ability to evaluate it is also altered once the work is completed.
+This situation is well illustrated by the study of Zhang et al. (2021),
+in which it was assessed the impact of AI on distributed human design
+teams through a human subject study that includes an abrupt problem
+change.
+In the post-experiment questionnaire, participants in the high-performing hy-
+brid teams believe they accomplish the design task more successfully compared
+to participants in the high-performing human-only teams, but in fact their perfor-
+mance is worse. Participants in the high-performing hybrid teams also perceive
+less mental demand compared to participants in the high-performing human-only
+teams (G. Zhang et al., 2021, p. 12).
+Thus, it might be assumed that an altered perception does not allow
+the designer to analyse their project in-depth, to find possible mistakes,
+to fix them,and look for possible improvements. Indeed, designers:
+may be less motivated to create better designs in the study, which may lead to
+the  less  human  effort  in  solving  the  design  problem  and  result  in  the  reduced
+performance of their teams (G. Zhang et al., 2021, p. 20).
+So, designers who show signs of over-trust towards AI systems can
+display an unconscious attitude of laziness in their work. Once again,
+extended use of the AI system would allow the designer to familiarise
+with it and refine their evaluation methods by reducing the condition-
+ing of their perception.
+4.3. Communication Criticalities
+One of the most debated and recurrent issues concerns the commu-
+nicative  aspect  when  considering  AI  systems.  This  is  because  these
+systems work as a black box, in which the human agent only knows
+71
+the inputs and the outputs, not the reasoning process in between. Con-
+sequently, although the designer is well-aware of the output generated
+by the machine, there is no insight as to why or how that specific out-
+put  was  achieved  in  the  first  place,  which  may  lead  the  designer  to
+contest these results and be reluctant in accepting them in critical ap-
+plications (Luhmann, 2018).
+The  inability  of  the  machine  to  be  completely  transparent  is  un-
+doubtedly one of the most deep-rooted and complex criticalities in hu-
+man-AI collaboration, as it enhances the attitudes and inclinations of
+human agents that cause an imbalance in the trust relationship. Since
+the human agent cannot see the process behind the output, it is likely
+to blindly rely on the machine if it is predisposed to over-trust or ig-
+nore it if it is predisposed to under-trust.
+In recent years, there have been considerable efforts to solve this
+problem  by  implementing  forms  of  communication  capable  of  dis-
+playing the hidden process in AI systems, thus improving the human
+agents’ expertise to calibrate trust in the relationship. The idea is to
+make AI systems more and more similar to human agents, thanks to
+the establishment of a communicative exchange that is not exclusively
+based on inputs and outputs, but also on the development of:
+methods for explainable AI (XAI) for adequate human understanding and appre-
+ciation  (including  trust)  of  symbolic  and  sub-symbolic  agent  performance
+(Neerincx et al., 2018, p. 205).
+It is not enough for AI systems to communicate for human agents
+to establish a proper trust relationship: how and when they  speak is
+equally important. As evidence of this, Bansal et al. (2021) showed in
+their research that:
+the accuracy of a human-AI team can be improved when the AI explains its sug-
+gestions, but these results are only obtained in situations where the AI, operating
+independently, is better than either the human or the best human-AI team (Bansal
+et al., 2021, p. 14).
+Consequently, the improvement in collaboration is not mainly de-
+termined by the communicability of the machine but rather by its per-
+formance.  AI  Explanations  positively  impacted  team  performance
+when the machine was correct but also negatively impacted when it
+72
+was not. For example, if performed in the wrong way and at the wrong
+time, the communication action can cause an unwarranted increase in
+trust  that  leads  the  human  agent  to  blindly  follow  the  AI  instead  of
+leading to a balanced level of reliance. In this respect, one precaution
+is  the  development  of  machine  communication  models  aimed  at  in-
+forming rather than convincing.
+The AI transformation process from black box to transparent agent
+still has to overcome several obstacles before it is completed. There-
+fore, the need for the human agent to properly interface with AI sys-
+tems remains one of the key drivers for proper human-AI collabora-
+tion.
+In conclusion, the human agents, as long as AI systems do not com-
+municate  properly,  should  focus  on  the  analysis  of  the  outputs  pro-
+vided by the machine, which is the most consistent way to obtain a
+lucid and unbiased evaluation of the work.
+5. An Updated Role for Designers
+With  the  integration  of  AI  systems  in  the  design  process,  a  non-
+human agent is added next to the designer in the role of an artificial
+intelligent group member capable of reasoning and carrying out pro-
+active actions to solve the given design problem. Consequently, even
+if the design phases remain the same as before, their execution poten-
+tially changes, for example, by redistributing the activities to be per-
+formed. These modifications also affect the designer, who must reas-
+sess her contribution to the project in relation to the machine, adopting
+a new role, with new priorities, tasks, and skills.
+This readjustment of the designer figure due to the integration of
+AI systems is a significant step in the discipline and an explicit neces-
+sity: it is not reasonable to establish effective collaboration between
+humans and AI if the former do not adapt. But, the extent and how the
+designer must adapt is still undefined.
+The attribution of responsibility in a team composed of both human
+and non-human agents might help clarify the issue. The research by
+Lei & Rau (2021) studied the attribution of credit for success and of
+blame  for  failure  in  a  human-machine  team  in  three  different  situa-
+tions, obtaining the following results:
+73
+first, people attributed more credit and less blame to the robot member than to
+themselves. Second, people attributed similar levels of credit and less blame to
+the  human  member  than  to  themselves.  Third,  the  robot  member  was  more
+blamed than the human member, whereas they received similar levels of credit
+(Lei & Rau, 2021, p. 374).
+In summary, the results do not reveal any consistent pattern. De-
+pending on factors such as context, success, or failure of the outcome
+and group members, a human agent may feel more or less free to credit
+or blame the non-human agent.
+In this situation of uncertainty, it is essential to establish to which
+extent AI shares responsibility. Given the current state of technology,
+our answer is that the designer is totally responsible for the design pro-
+cess and the outcome. This is because AI systems and human-AI col-
+laboration are not infallible. Consequently, it is up to the designer to
+evaluate the machine’s work and choose whether to consider its output
+or discard it if it does not meet expectations. The new role of the de-
+signer, when AI will be assigned more and more operational problem-
+solving tasks, is primarily that of an arbiter.
+Design arbiter is our way to define a figure who combines the skills
+and sensitivity typical of the designer with excellent critical analysis
+expertise,  helpful  in  evaluating  the  outputs  provided  by  AI  systems
+and  appropriately  implementing  them  in  the  design  process.  This  is
+because the designer arbiter, relieved of the operational responsibility
+taken on by AI and less involved in individual manual activities, as-
+sumes a privileged position within the design process more focused on
+management and supervision tasks, in line with the distinctive quali-
+ties of the profession.
+The  designer  arbiter  more  intensively  applies  her  expertise  at  a
+higher level, such as the project’s general direction, the understanding
+and framing of the problem, and her sensitivity, intuition, and know-
+how into the design process. Among the key competencies of the de-
+signer arbiter is the ability to manage collaboration with AI systems,
+or better, the ability to design for AI (Verganti et al., 2020). In other
+words, the designer should  perform the set  of decisions and actions
+necessary to enable the AI to work effectively on the project and co-
+herently with the team, which include:
+74
+to understand which innovation problems are meaningful, framing the innovation
+effort,  and  set  up  the  software,  data  infrastructure,  and problem-solving  loops
+that will solve them (Verganti et al., 2020, p. 225).
+In conclusion, the designer arbiter is a figure with solid evaluation
+and management skills, capable of understanding the project and the
+AI systems at a deeper level and maximizing the human-AI collabora-
+tion  to  significantly  expand  the  design  process’s  potential  and  final
+output.
+75
+7. Testing Artificial Intelligence in the Design
+Process Early Stages
+1. Three Questions to Ask
+•
+From the literature review on the impact of AI introduction in the
+early and most creative phases of the design process, three main re-
+search questions emerged:
+•  Are technical (AI>Human) and sensitive criticalities (predisposi-
+tion,  perception,  communication)  and  their  implications  in  Hu-
+man-AI collaboration verified?
+Is the random stimulus of the lateral thinking concept in AI appli-
+cations dependent on Human-AI collaboration criticalities?
+•  Considering a design process where designers and AI agents alter-
+nate moments of collaboration and moments of autonomous work,
+how does the alternation affect the Human-AI collaborative?
+A workshop was structured to test the main dynamics of a Human-
+AI collaboration, focusing on changes in creativity and in the trust re-
+lationship. Furthermore, continuous and discontinuous Human-AI col-
+laboration were compared to verify divergences, unique repercussions
+on the creative process,  and participants’ perception of the different
+working conditions.
+2. The Design Workshop
+The workshop was structured to simulate, in a simplified manner, a
+design process up to the definition of one or more concepts through
+three typical creative phases: the research, the sketching, and the col-
+our selection phase.
+A specific AI system was provided for each step to support the par-
+ticipants during their design activity:
+76
+•  The search engine Google for research;
+•  The sketching assistant Sketch-rnn for sketching;
+•  The colour palette builder Coolors.co for colour selection.
+The  sixteen  participants1  worked  in  pairs,  forming  eight  groups,
+split into two distinct types, simultaneous and delayed. Simultaneous
+groups worked throughout the whole duration of the workshop along-
+side the AI systems. Instead, delayed groups alternated between an in-
+itial period, per phase, without the help of an AI system, followed by
+a  subsequent  period  with  it.  For  instance,  simultaneous  groups  had
+twenty minutes to develop their research phase using Google search,
+while delayed groups started their research without it and were asked
+to use the search engine only in the last ten minutes.
+The groups were asked to design in an hour a frog-sofa that, being
+uncommon and deliberately vague, was chosen as an element of sur-
+prise, encouraging  participants  to  generate their interpretation  while
+working and explore unique and personal solutions.
+The total duration of the workshop was one hour, subdivided into
+three phases and with slight variations between simultaneous and de-
+layed groups.
+Participants were given two forms to fill in during the workshop.
+Form A  was  given before the design  activity and intended to  verify
+possible pre-existing biases of the participants. Form B was given after
+the conclusion of the design activity to verify potential biases’ changes
+and investigate the workshop experience.
+At the end of the design activity, a forty-minute focus group was
+conducted to generate a discussion driven by the following two open
+questions:
+•  «To what extent and in which way do you feel AI has influenced
+your creativity? »,
+•  «In terms of trust, how do you feel about the AI suggestions during
+the workshop? ».
+1  Alejandro  Alcaraz,  Walter  Brattelli,  Elia  Gambelli,  Moritz Hedrich,  Ahmed  Hegazy,
+John  Helou,  Francesco  Lamperti,  Célian Le  Bolloch,  Mika  Lessmann,  Michela  Moretti,
+Francesca  Piazzo,  Nicolle Ruiz,  Fulvio  Seva,  Alessia Stifano,  Riccardo  Tonin,  Julian-
+Malte Wenning.
+77
+3. The Selected AI Tools
+The AI systems Google, Sketch-rnn and Coolors.co (fig. 1) were
+selected according to three criteria.
+•  Ease of use. given the short timeframe of the workshop, partici-
+pants needed to interface with the machine immediately and intui-
+tively. The aim was to ensure that the development of the human-
+AI relationship, which was the proper focus of the investigation,
+was  not  hindered  by  critical  issues  associated  with  using  the  AI
+systems. Moreover, the selection of familiar tools allowed partici-
+pants to see how AI is already present and often hidden in everyday
+digital systems.
+Fig. 1 - In order: Google, Sketch-rnn and Coloors.co.
+•  Affinity with the design phase. the selected AI systems needed to
+fit coherently into the three design phases of research, sketching,
+and colour selection, and to assist the participants in generating the
+final outputs.
+78
+•  Different human-AI relationships. different AI systems were cho-
+sen in terms of familiarity, efficiency, and purpose, to investigate
+the  collaborative  relationships  established.  Google,  familiar  and
+efficient,  was  selected  to  play  the  role  of  professor  within  the
+groups, i.e., an extremely competent figure who is easily trusted
+and hardly questioned. Sketch-rnn, engaging but still limited, plays
+the role of a non-expert teammate in sketching. Coloors.co, spe-
+cialised in colour palettes, is much closer to the figure of an expert
+teammate in the knowledge of chromatic matching.
+4. The Results of the Workshop
+The results of the workshop were collected with a qualitative ap-
+proach by analysing (fig. 2):
+•
+•
+•
+the participants’ responses to the form A and B;
+the workshop outcomes provided by the design activity;
+the results of the focus group run by two facilitators at the end of
+the design activity.
+Hereafter,  all  the  results  are  described  according  to  the  specific
+phase of the design activity.
+Fig. 2 - Data collected from the workshop.
+79
+4.1. Participants’ Attitude Towards AI
+Fig. 3 - In red: participants who have worsened their view; in green: participants who
+have improved their view.
+The participants’ responses to form A show their neutral position
+towards introducing AI systems and demonstrate an overall welcom-
+ing attitude towards the treated issue. After the design activity, these
+results were compared with the participants’ answers to form B. Ten
+out  of  sixteen  participants  substantially  changed  their  opinions.  Of
+these ten, five took a more favourable position and five a more con-
+trarian one, including slight and drastic shifts.
+The type and extent of the shifts are not explicitly related to being
+the respondent in a simultaneous or delayed group, as shown in fig. 3.
+4.2. Research Phase
+The participants’ answers to the form B show that Google had sig-
+nificantly influenced their research. On a scale of 1 to  10, they had
+followed Google’s advice with an average of 6.625. However, if we
+consider the subdivision of the groups into simultaneous and delayed,
+the average fluctuates considerably, resulting in 7.875 and 5.375, re-
+spectively.
+80
+We can observe that participants who were always supported by the
+AI  tool  perceived  the  influence  of  the  technology  on  their  research
+with  greater  intensity.  In  contrast,  participants,  who  had  the  oppor-
+tunity to conduct an autonomous brainstorming session before using
+Google, perceived that they followed its outputs less and that the over-
+all  contribution  to  the  project  was  more  attributable  to  themselves.
+This difference in perception can be explained by simultaneous groups
+basing  all  their  searches  on  Google’s  outputs  until  they  achieve  the
+final  list  of  keywords.  Delayed  groups,  instead,  built  their  research
+without AI, favouring its subsequent use as a tool for expanding, deep-
+ening, and detailing their initial set of keywords.
+In  practice,  Google  played  the  role  of  an  intrusive  teammate  for
+simultaneous groups. In contrast, for delayed groups, it played the role
+of  an  external  figure,  the  expert  capable  of  generating  new  insights
+starting from the work of the two human agents.
+This distinction is also visible in the participants’ final outputs of
+the research phase (tab. 1). The keywords of the simultaneous groups,
+although exhaustive in quantity and diversification, targeting both the
+general and the detailed, present a particular pattern and common ele-
+ments, such as the features of the frog (green, eyes, roundness, mouth,
+fingers, biomimetics, paws, agility, pattern), the emphasis on the play-
+ful  and  childlike  aspect  (cartoon,  bouncy,  funky,  playful,  informal,
+memes, kids, funny) and the features of the sofa (softness, comfy, soft,
+adjustable, cosy). Thus, despite excellent cognitive support, there is a
+risk of being excessively conveyed by Google, generating a standard-
+isation of the obtained results. On the other hand, the keywords pro-
+vided by the delayed groups indicate that without Google, the team’s
+probability of facing a blockage in the design process increases. How-
+ever, there is a more remarkable uniqueness of the keywords, includ-
+ing totally unexpected ones, absent in the lists provided by the simul-
+taneous groups.
+Despite the chance to use Google after the first brainstorming ses-
+sion, delayed groups often limited its usage to what they had already
+done  without  expanding  their  research  in  new  areas  of  knowledge.
+This behaviour demonstrates that they remained excessively attached
+to their initial idea and resulted in a narrow view of the design chal-
+lenge, which could lead to ignoring any external inputs and hindering
+the creative process.
+81
+Tab. 1 - Research phase output: keywords from all the groups.
+Group  Without AI
+With AI
+A
+B
+C
+D
+E
+F
+G
+H
+Eyes; Green; Mouth;
+Pattern; Seated Shape;
+Bumpy; Fingers; Bouncy;
+Cartoon.
+For Frog and Frog owner;
+what makes a frog
+comfortable?; Frog size?;
+Human and frog at eye
+level; Can frogs climb?;
+Who is the typical frog
+owner - is there frog owner
+association?; Human and
+frog snack dispenser.
+Green; Biomimicry; Comfy;
+Bouncy; Softness; Elastic;
+Roundness; Agility.
+Inflatable; Frog form;
+Jumping; Spring.
+Playful; Funky; Soft;
+Informal; Free Form; Fluid;
+Daniel Landini; Memes.
+Sympathetic; Energetic;
+Relaxed; Soft.
+Green, Rounded; Big eyes;
+Adjustable; Kids; Funny;
+Paws; Cosy.
+Frog; Eyes; Smile;
+Comfortable; Soft; Sponge;
+Playful; Nature; Animal
+Friendly.
+Frog owners love merch with frogs on it
+→ frog sofa should look like a frog too;
+Frogs can eat worms not just flies; Frog
+size ca 9 cm; Frogs can climb!; Frogs
+live in swamps: high humidity low
+airflow; Tadpole-tank for hatching and
+making the adult frog feel more at
+home; Typical frog tanks have both
+land and water, lots of plants.
+Frog form; Inflatable; Jumping balloon;
+Frog face; Trans parent cheeks.
+Group chilling; waterlily sitting; Very
+social.
+Creative; Children; Green; Adventure;
+Explorer; Play; Jump; Jungle; Water
+lily; Tiny; Comfortable; Soft; For 1 or 2
+people at maximum
+In conclusion, both proposals have positive and negative aspects,
+with more individual and personal results for the delayed groups and
+more complete results for the simultaneous groups in terms of quantity
+and  variety  of  content.  The  work  of  simultaneous  groups  was  also
+characterised  by  a  closer  human-AI  collaboration,  as  if  constantly
+working  with  technology  can  foster  human  and  non-human  agents’
+alignment, decreasing the possibility of generating misunderstandings
+and conflicts inside the team. However, if not aware of the possible
+influence  of  Google  in  orienting  the  research,  simultaneous  groups
+82
+may run the risk of being overly conveyed by the AI system during the
+research phase, hindering an efficient creative process.
+4.3. Sketching Phase
+The  sketching  phase  was  undoubtedly  the  most  challenging  for  the
+participants, who, as the forms prove, rarely followed the advice pro-
+vided by Sketch-rnn.
+For both simultaneous and delayed groups, the limitations of a sys-
+tem  that  is  still  largely  under  development  and  not  specifically  de-
+signed for product  design  purposes became a significant  obstacle in
+the creative development of the sketch. From this point of view, how-
+ever,  it  is  interesting  to  note  how  the  various  groups  reacted  to  the
+technical  limitations  of  the  AI  system  and  pursued  new  solutions
+through distinct approaches and methods of work, resulting in unique
+final outputs.
+The main difference between the work of the two types of groups,
+similarly to the research phase, is the continuity of the collaboration
+between human agents and Sketch-rnn, with the simultaneous groups
+characterised by a strong continuity and the delayed groups by a strong
+discontinuity. In the first case, the participants, who constantly worked
+within the boundaries established by Sketch-rnn, learned its working
+mode and limits in a short time, progressively adapting their working
+methods to the AI system to reach one or more outcomes. Therefore,
+we can affirm that simultaneous groups operated within a well-defined
+working space, where humans and AI share common working prac-
+tices, intentions, and goals, generating an efficient environment. How-
+ever, the same environment risks being limited and favouring a con-
+vergent  rather  than  a  divergent  thinking.  This  is  because  the  estab-
+lished collaboration between humans and AI, although allowing group
+members to be aligned, is the result of an intrusive and unidirectional
+action of the AI towards the human agents, forced to comply with the
+needs of the machine without any possibility of negotiation (fig. 4).
+83
+Fig. 4 - AI forces its constrictions to the simultaneous team.
+In  the  case  of  delayed  groups,  instead,  the  participants’  develop-
+ment of the project idea without AI significantly increases the risk of
+generating a contrast when AI is introduced into the creative process.
+This happens because the initial concept, born from the work of the
+two human agents, must be submitted to Sketch-rnn, implying a rea-
+lignment (fig. 5) with its limits and functionalities.
+Fig. 5 - Process of realignment.
+The realignment is simple if the initial idea matches the AI needs
+by coincidence or planning. It is complex if the initial idea requires
+adjustments to be suitable for AI. It is impossible if readaptation is not
+feasible in any way.
+If the realignment is complex, the group is in a condition of discon-
+tinuity that causes an impoverishment in the quality of work and an
+increase in costs and timescales.
+84
+If the realignment is impossible, the group experience a fracture,
+where the designers and the AI system work on two distinct and in-
+compatible levels, with different intents, different methods, or differ-
+ent  objectives,  impeding  the  project’s  continuation  unless  critical
+changes are made.
+Fig. 6 – Three types of realignment were observed in delayed groups between initial
+human sketches (left side) and Human-Sketch-rnn sketches (right side). (1) Simple
+realignment – The human sketch is already aligned with AI rules. (2) Complex rea-
+lignment – The human sketch is too detailed and needs simplification to realign with
+AI rules. (3) Impossible realignment – the human sketch is a «sofa that makes you
+sit like a frog» in contrast to the AI’s interception of «a sofa that looks like a frog».
+85
+This scenario can be observed in the output of group F, which did
+not  interpret  the  frog-sofa  in  a  purely  formal  dimension  like  AI  is
+meant to do (i.e., a sofa that reminds a frog). Instead, they based their
+design idea on the way of seating (i.e., a sofa that makes you sit like a
+frog), generating a fracture between human and non-human agent ob-
+jectives. Said fracture compromised any collaboration attempt in the
+team (fig. 6).
+We can also observe that the participants in delayed groups, since
+they did not have to come to terms with the AI systems at the begin-
+ning of the sketching phase, had greater freedom of thought, resulting
+in sketches that were often more complex, detailed, and original than
+those  obtained  from  the  simultaneous  groups.  However,  this  higher
+level of sketches’ quality often compromised the subsequent collabo-
+ration with Sketch-rnn. In most cases, the human agents valued their
+idea far superior to  the suggestions provided by the AI system  and,
+therefore, hardly accepted any change emerged in collaboration with
+Sketch-rnn. This attitude, which can be traced back to the phenomenon
+of fossilisation in the design process, is visible in the outcomes of the
+delayed groups: the sketches performed with Sketch-rnn are often only
+attempts to reproduce their previous sketches, demonstrating that the
+collaborative  relationship  between  the  human  agent  and  the  AI  has
+never taken place.
+In conclusion, if the outputs are excessively ascribable to AI for the
+simultaneous groups, they are overly due to the human agent for the
+delayed groups. This leads to two polarizing instances, both presenting
+positive and negative aspects and neither reaching an optimal perfor-
+mance level. The solution, therefore, may lie in a middle zone between
+these two extremes, where designers are called upon to continuously
+evaluate between two options: to follow or not to follow the machine.
+Thanks to the use of the AI system, the participants of the simulta-
+neous group can learn not to follow the machine if it only gives pre-
+dictable pieces of advice. In contrast, the participants of the delayed
+group can learn to remain open to the machine’s bits of advice, even
+if predictable, to help them re-evaluate their preconceived ideas, avoid
+fossilisation, and improve or consolidate specific details already pre-
+sent in the design.
+86
+4.4. Colour Selection Phase
+During  the  colour  selection  phase,  the  participants  generally  fol-
+lowed and incorporated the pieces of advice given by the AI system
+into their works. As in the previous steps, the human-AI collaboration
+struggles to find a balance for both simultaneous and delayed groups,
+showing excessive intrusiveness of the AI in the first case and the hu-
+man in the second.
+Fig. 7 - Colour palettes from simultaneous groups.
+Participants from the simultaneous groups built colour palettes that
+were very similar to each other and, to some extent, almost monochro-
+matic (fig. 7). On the contrary, after defining their colour palette au-
+tonomously, the human agents of the delayed groups hardly made any
+change following the suggestions of the AI system, often limiting its
+usage to obtaining a copy-paste result of the initial palette. This indi-
+cates a creative process heavily cantered on the human agent, where
+human-machine collaboration never occurs.
+87
+These  two  different  employments  of  AI  are  consequences  of  the
+imposition  of  the  machine’s  intentions  upon  the  participants.  In  the
+specific case of coolors.co, this imposition concerns considering the
+chromatic dimension as the only criterion for colour selection: simul-
+taneous  groups,  immediately  having  come  into  contact  with  the  AI,
+were induced unconsciously to adopt this criterion without putting it
+into question (fig. 8).
+Fig. 8 - Colour palettes from delayed groups. Outputs without AI on the left and out-
+puts with AI on the right.
+On the other hand, the delayed groups, having some time to work
+before introducing AI, were free to consider different dimensions re-
+lated to colour, such as the semantic value, material, or context. The
+AI system does not recognize all these aspects  and thus generates a
+88
+moment of discontinuity, or even fracture, in the intentions’ realign-
+ment between human and non-human agents.
+Here again, for simultaneous groups, AI played the internal role of
+an intrusive companion capable of providing a significant amount of
+valuable knowledge in a short time. On the other side, human agents
+did not demonstrate enough capacity to re-elaborate the AI-generated
+knowledge when necessary.
+For delayed groups, AI took the external role of an expert, capable
+of extending the  creativity space by generating specific information
+and variables but often not listened to because too extraneous to the
+design process.
+89
+8. The Effects of Artificial Intelligence on
+Creativity and Teams’ Dynamics
+1. An Uncertain Relationship
+The workshop experience significantly impacted how participants
+perceived the introduction of AI systems in the design process.
+None of the participants showed deep-rooted prejudices about the
+issue. Still, being enrolled in a Master’s Degree Course, they are in a
+delicate  phase  of  evolving  thinking  and  experimentation  that  will
+eventually establish their position towards AI in design. Consequently,
+their first experience of collaboration with AI systems may shape their
+future human-AI relationships, including the generation of biases that
+may lead them to over-trust or under-trust the machine.
+To avoid misuse and disuse, we want to stress the importance of
+providing a proper and gradual introduction to disruptive technologies,
+including  AI,  to  design  students,  allowing  them to  gradually  under-
+stand the technology  in  a safe environment  and through a period of
+familiarisation.
+2. AI as Supporting System
+The outcomes of the three design phases confirmed the AI capabil-
+ity of supporting the designer’s work by providing a significant vol-
+ume of information in a short period and facilitating numerous design
+process  tasks.  When  employed,  Google,  sketch-rnn  and  Coolors  co
+speeded  up  the  design  phases,  allowing  the  groups  to  generate  new
+information  and variance quickly.  At the same time, they decreased
+the risk of blockage and fossilisation, as demonstrated by the number
+of outputs obtained using AI exceeding those obtained without AI.
+90
+3. Human-AI collaboration in Simultaneous Groups
+Simultaneous groups performed the workshop always alongside the
+AI systems, sharing intentions, limitations, and working formats from
+the outset. This generated a collaborative environment marked by con-
+tinuity:  participants  did  their  research  within  Google  workspace,
+sketches within Sketch-rnn, and color selection within Coolors.co.
+Even if the shared rules allowed continuity in work, they resulted
+solely from the participants’ adaptation to the AI interfaces. In other
+words, participants could not evade or operate differently. This limited
+the  creative  process  that  was  excessively  conveyed  and  one-dimen-
+sional, addressing the design challenge exclusively from the point of
+view of the AI system.
+Indeed, the final outputs of the simultaneous groups often resemble
+each other and are somewhat deficient in human creativity, leading to
+foreseeable design solutions.
+In this scenario, Google, Sketch-rnn, and Coolors.co could be seen
+as intrusive group members, coercing human agents to adapt to their
+rules. In such circumstances, human agents are required to display a
+high level of awareness, enabling them to assess accurately when it is
+necessary to adapt to the machine and when it is necessary to ignore
+it. This iterative evaluative effort can be simplified and summarised as
+following or not following the AI output.
+4. Human-AI Collaboration in Delayed Groups
+Delayed groups worked alternating phases without and with an AI
+system, generating a highly discontinuous working environment. Such
+discontinuity required a realignment process between the work carried
+out outside the rules of the machine and the machine itself.
+We can divide the critical moments of realignment observed in de-
+layed groups into three recurrent types.
+•  Simple realignment occurred when the human agents conducted,
+by  planning  or  by  coincidence,  their  autonomous  tasks  (i.e.,  re-
+search,  sketching,  colour  selection)  in  conformity  with  the  ma-
+chine rules.
+91
+•
+•  Complex realignment occurred when the task performed autono-
+mously  by  human  agents  did  not  conform  to  the  machine  rules,
+needing modifications to integrate the AI system in the collabora-
+tion on the job. This led to  delays, which might, in  professional
+contexts, determine additional costs.
+Impossible realignment occurred when the task performed auton-
+omously by human agents was in no way re-adaptable to the ma-
+chine rules, generating a fracture. A scenario leading to a fracture
+happens when the human agents operate on dimensions unknown
+to AI. An example from our workshop is humans focusing on how
+the object is used, while AI concentrated on its shape. Another ex-
+ample is humans considering the semantic value of a colour, while
+AI focused on matching colour combinations.
+The result is a human-AI collaboration unbalanced in favour of hu-
+man agents. In the most extreme case of a delayed group, the human-
+AI collaboration did not happen since the human agents remained at-
+tached  to  their  idea,  entirely  rejecting  any  AI  suggestion.  In  other
+words, the risk of human fossilisation was more marked and evident
+in delayed groups.
+In conclusion, the designer must preserve her work, which can be
+far superior in terms of innovation and uniqueness and keep an open
+mind towards AI stimuli and suggestions, which could be helpful both
+to improve the initial idea and generate variance from it.
+5. Three Guidelines on the AI Role
+During the workshop, it was possible to test and analyse the human-
+AI  collaboration  between  the  participants  and  three  AI  systems:
+Google, Sketch-rnn and Coolors.co. The AI>human rule is respected
+in the case of Google and Coolors.co and not respected in the case of
+Sketch-rnn. Google and Coolors.co proved to be efficient partners, ca-
+pable of improving the design process both as teammates and stimuli
+for the human agents. On the other hand, although Sketch-rnn is a cut-
+ting-edge system, it can only generate suggestions following its para-
+digms. Thus, it is  still limited in  supporting  a designer in  sketching
+ideas. Consequently, the human-AI collaboration presents a high risk
+of slowing and worsening the group’s performance. Nevertheless, the
+92
+AI capacity of providing random stimuli remains valid regardless of
+the AI>Human rule. Indeed, Sketch-rnn remained valuable to partici-
+pants as an item of comparison, revaluation, and reflection, capable of
+counteracting biases, fossilisation, and blockage.
+In conclusion, three guidelines emerged.
+1.  When the AI>Human rule is respected, AI can assume the role of
+a teammate.
+2.  When the rule is not respected, the designer arbiter needs to adjust
+the machine’s scope of intervention in accordance with its contri-
+bution to the team, up to the total exclusion if necessary.
+3.  AI as an external stimulus to designers, proper to inspire and gen-
+erate  variance  while  also  preventing  fossilisation,  remains  valid
+whether  the  rule  is  respected.  Therefore,  in  the  current  state  of
+technology, the role of external stimulus is the most constant and
+safe assumed by AI in the idea development stages of the design
+process. However, the inspiration offered by AI is still subjected
+to the evaluation process of the designers, highly influenced by the
+designer’s trust in the human-AI relationship.
+6. A Corollary: Trust in Human-AI Collaboration
+Fig. 9 - Discriminating factors that can affect the balance of trust in a Human-AI col-
+laboration related to Under-trust and Over-trust attitudes.
+93
+The human-AI relationship must consider the balance of trust be-
+tween the parts involved. During the workshop, participants followed
+Google and Coolors. co’s suggestions more frequently than Sketch-
+rnn ones, showing how groups adopted a more or less open stance to-
+wards the three AI systems used.
+The main factors that can significantly affect the balance of trust in
+a collaborative Human-AI relationship are (fig. 9):
+1.  Evaluation of the machine’s outputs. The human agent receives,
+analyses, and evaluates the AI system’s work repeatedly and grad-
+ually increases her understanding of the machine. This process es-
+tablishes the designer’s judgment on the level of AI competence
+and the consequent trust she is comfortable granting. This can lead
+to over-trust when AI provides numerous useful outputs and un-
+der-trust when not. An example of this last phenomenon is the par-
+ticipants’ progressive rejection of Sketch-rnn’s suggestions.
+2.  Designer lack of knowledge and expertise. The human agent, not
+having a deep understanding of the addressed issue, is more likely
+to rely on the outputs provided by the machine. This precludes hu-
+mans  from  adequately  evaluating  the  machine’s  results,  forcing
+them to make an approximate decision on following it or not. An
+example  of  this  phenomenon  is  the  participants’  confidence  in
+Coloors.co due to their lack of knowledge in colour theory.
+3.  Familiarity. When the human agent is familiar with the AI system
+due  to  frequent  interaction,  she  develops  consolidated  trust  pat-
+terns. In this scenario, specific collaboration dynamics to verify the
+machine’s competencies, such as the designer’s evaluation of the
+machine’s  output,  are  possibly  unconsciously  repressed  or
+avoided. An example of this phenomenon is the low level of criti-
+cal  assessment  by  the  workshop  participants  of  the  results  dis-
+played by Google search.
+4.  AI accessibility. The human agent is inclined to follow with greater
+acceptance the machine’s output if she can view and intervene on
+its  outputs  through  editable  parameters.  AI  systems,  as  already
+seen, generally operate as black boxes, where it is possible to know
+only the result and not the intermediate process, thus providing in-
+complete information to human agents. This can lead the designer
+to  under-trust  if  the  machine  offers  poor  communication,  as  in
+level  of
+Sketch-rnn.  On
+the  contrary,  when  a  higher
+94
+communication  is  reached  through  parameters  control,  as  in  the
+case of Google and Coolors.co, the result could be over-trust, re-
+inforced by the AI systems attitude to convince the human agents
+rather than just explain (Bansal et al., 2021). In conclusion, design-
+ers should consider exclusively the quality and usefulness of the
+output provided by the AI system, regardless of the communicative
+elements.
+7. The Answers to Our Questions
+Following our extensive literature review, we asked ourselves three
+questions concerning different aspects of the human-AI collaboration
+in the early stages of the design process (see paragraph 7.1). To re-
+spond to these questions, we organized a design workshop. Hereafter,
+we give our answers to the posed questions.
+Technical (AI>Human) and sensitive criticalities (predisposition,
+perception, communication) and their implications in Human-AI col-
+laboration are verified?
+The rule AI>Human is verified. Google and Coolors.co complied
+with the rule and allowed a functional and positive Human-AI collab-
+oration. Sketch-rnn, instead, did not respect the rule and showed a high
+risk of hindering the creative process of the groups.
+Sensitive issues are also verified. Specifically, participants showed
+both under-trust and over-trust attitudes, mainly caused by the AI sys-
+tem’s  level  of  competence,  familiarity,  and  accessibility.  Moreover,
+we observed that most participants showed judgemental shifts, demon-
+strating uncertainty regarding the AI tools.
+Is the random stimulus of the lateral thinking concept in AI appli-
+cations dependent on Human-AI collaboration criticalities?
+Here again, the distinction between technical and sensitive critical-
+ities is useful. Let’s consider the first category. The answer to the ques-
+tion is no, meaning that, regardless of the skills brought into play by
+the machine and the designer, the ability of AI to offer external stimuli
+remains valid and valuable to the design process. However, if we con-
+sider sensitive criticalities, the inspiration provided by AI is subject to
+95
+the perception and evaluation process of the designer, influenced by
+their trust in the human-AI relationship. Therefore, even if the random
+stimulus of the lateral thinking concept remains valid, designers may
+perceive it in a subjective and possibly misleading way.
+Considering a design process where designers and AI agents alter-
+nate moments of collaboration and moments of autonomous work, how
+does the alternation affect the Human-AI collaborative?
+The results show that in the simultaneous groups, characterised by
+continuous human-AI collaboration, the AI assumed the internal role
+of an intrusive groupmate, leading to an AI-driven creative process.
+On the other hand, in the delayed groups, AI took the outer part of an
+expert capable of generating variance, leading to a human-driven cre-
+ative process. Furthermore, even if both cases highlighted issues, the
+ones displayed in delayed groups were far more complex to solve be-
+cause they required a  realignment every time a  new AI system  was
+introduced in the creative process. So, in this second scenario, which
+may frequently occur, a detailed work-planning must be considered to
+make the human-AI collaboration more stable.
+8. The Limits of Our Experiment
+Although an attempt was made to compose heterogeneous working
+groups, diversifying them in gender, culture, and education, the six-
+teen participants were all students at the Politecnico di Milano in the
+Design  &  Engineering  Master  of  Science.  This  considerably  influ-
+enced the homogeneity of the profiles participating in the workshop.
+A second limitation concerns the AI systems used during the work-
+shop (i.e., Google, Sketch-rnn and Coolors.co), as they were suitable
+for the purpose but very general. Indeed, each AI system fostered dif-
+ferent  human-AI  relationship  dynamics  and  allowed  us  to  observe
+them throughout the workshop. However, the three chosen AI systems
+did not generate particularly complex or singular scenarios. Therefore,
+we are aware that not all the possible aspects of a human-AI collabo-
+ration within the design process have been covered exhaustively.
+96
+9. Final Remarks
+We proposed an analysis of the implementation of AI systems into
+the early and creative stages of the design process. In our  intention,
+this analysis can help designers deal with the increasing complexity
+surrounding their projects. AI is a powerful means to enhance the de-
+signers’ creativity, primarily through random stimuli that can trigger
+designers’ lateral thinking by providing new data, variance, and inspi-
+ration while reducing the risk of blockage and fossilisation.
+In our view, this process is an example of emerging collaborative
+design activity, where the human-AI relationship appears very similar
+to the human-human one. For this reason, AI could significantly im-
+pact the creative phases of the design process, mainly if applied con-
+sidering  our  human-AI  collaboration  guidelines,  based  on  technical
+and sensitive criticalities (see paragraph 8.2).
+We introduced the figure of the designer arbiter to describe the new
+role designers should play. The designer arbiter operates at a higher
+level of management and supervision and optimizes the human-AI col-
+laboration through a deep knowledge of the design process and excel-
+lent evaluative skills.
+The main aspects covered by the study were tested in a workshop
+in which sixteen participants, divided into simultaneous and delayed
+groups, had to collaborate throughout the three creative stages of re-
+search, sketching and colour selection, using  three different  AI sys-
+tems. The results show that in the simultaneous groups, characterised
+by  continuous  human-AI  collaboration,  the  AI  assumed  the  internal
+role of an intrusive groupmate within the team, leading to an AI-driven
+creative process. In contrast, in the delayed groups, characterised by
+discontinuous human-AI collaboration, AI assumed the external role
+of an expert capable of generating variance outside the team, leading
+to a human-driven creative process.
+Implementing AI systems into the design process is a critical issue,
+still largely unexplored. Aspects that could hinder the efficiency of the
+Human-AI collaboration, such as teamwork dynamics, AI applicabil-
+ity, applications, and ethics, should be investigated further. This  re-
+search represents a first attempt to study human-AI interactions within
+collaborative design tasks qualitatively and provides insights into how
+humans’  trust  dynamics  affect  the  inclusion  of  AI  systems  as  team
+97
+members. In general terms, we aim to contribute to the debate around
+using AI systems in design and pave the way for possible future de-
+velopments. Future studies might provide frameworks to understand
+human-AI design collaborations and investigate further the design ar-
+biter role to prepare the next generations of professionals to deal with
+AI  technologies.  Indeed,  we  consider  it  key  to  fostering  proper  and
+safe  relationships  in  human-AI  collaborations  by  guaranteeing  effi-
+ciency for the design process and well-being for the designers.
+98
+References
+Agard, B., & Kusiak, A. (2004). Data-mining-based methodology for the design of
+product families. International Journal of Production Research, 42(15),
+2955–2969. https://doi.org/10.1080/00207540410001691929
+Alhaji, B., Beecken, J., Ehlers, R., Gertheiss, J., Merz, F., Müller, J. P., Prilla, M.,
+Rausch, A., Reinhardt, A., Reinhardt, D., Rembe, C., Rohweder, N.,
+Schwindt, C., Westphal, S., & Zimmermann, J. (2020). Engineering Human
+– Machine Teams for Trusted Collaboration. Big Data and Cognitive
+Computing, 4(35). https://doi.org/10.3390/bdcc4040035
+Bansal, G., Zhou, J., Fok, R., Ribeiro, M. T., & Weld, D. S. (2021). Does the
+Whole Exceed its Parts? The Effect of AI Explanations on Complementary
+Team Performance. In Proceedings of the 2021 CHI Conference on Human
+Factors in Computing Systems (p. 16). Association for Computing
+Machinery. https://dl.acm.org/doi/10.1145/3411764.3445717
+Barsade, S. G., & Gibson, D. E. (2007). Why does affect matter in organizations?
+Academy of Management Perspectives, 21(1), 36–59.
+https://doi.org/10.5465/AMP.2007.24286163
+Beaney, M. (2005). Imagination and Creativity. Open University Worldwide.
+Bonnardel, N., & Zenasni, F. (2010). The Impact of Technology on Creativity in
+Design: An Enhancement? Creativity and Innovation Management, 19(2),
+180–191. https://doi.org/10.1111/j.1467-8691.2010.00560.x
+Brand, R., & Rocchi, S. (2011). Rethinking value in a changing landscape and
+business transformation. In Philips Design.
+Bratman, M. E. (1992). Shared Cooperative Activity. The Philosophical Review,
+101(2), 327–341. https://www.jstor.org/stable/2185537
+Brown, T. (2009). Change by design: How design thinking transforms
+organizations and inspires innovation. HarperBusiness.
+Bürdek, B. E. (2015). Design: History, Theory and Practice of Product Design
+(2nd ed.). Birkhäuser Verlag GmbH.
+Camburn, B., He, Y., Raviselvam, S., Luo, J., & Wood, K. (2020). Machine
+learning-based design concept evaluation. Journal of Mechanical Design,
+Transactions of the ASME, 142(3), 1–15. https://doi.org/10.1115/1.4045126
+99
+Cautela, C., Mortati, M., Dell’Era, C., & Gastaldi, L. (2019). The impact of
+artificial intelligence on design thinking practice: Insights from the
+ecosystem of startups. Strategic Design Research Journal, 12(1), 114–134.
+https://doi.org/10.4013/sdrj.2019.121.08
+Chai, C., Liao, J., Zou, N., & Sun, L. (2018). A one-to-many conditional
+generative adversarial network framework for multiple image-to-image
+translations. Multimedia Tools and Applications, 77(17), 22339–22366.
+https://doi.org/10.1007/s11042-018-5968-7
+Chen, L., Wang, P., Dong, H., Shi, F., Han, J., Guo, Y., Childs, P. R. N., Xiao, J.,
+& Wu, C. (2019). An artificial intelligence based data-driven approach for
+design. Journal of Visual Communication and Image Representation,
+61(1047–3203), 10–22. https://doi.org/10.1016/j.jvcir.2019.02.009
+Churchman, C. W. (1967). Guest Editorial: Wicked Problems. Management
+Science, 14(4), B141–B142. //www.jstor.org/stable/2628678
+Cooper, R. (2019). Design research - Its 50-year transformation. Design Studies,
+65, 6–17. https://doi.org/10.1016/j.destud.2019.10.002
+Crewe, D. J. (2020). First Update to Photoshop for iPad Released – Includes
+Adobe Sensei AI Powered Subject Select Tool.
+https://www.slrlounge.com/first-update-to-photoshop-for-ipad-released-
+includes-adobe-sensei-ai-powered-subject-select-tool/
+Davis, N., Hsiao, C.-P., Singh, K. Y., & Magerko, B. (2016). Co-Creative Drawing
+Agent with Object Recognition. The Twelfth AAAI Conference on Artificial
+Intelligence and Interactive Digital Entertainment (AIIDE-16), October, 9–
+15. www.aaai.org
+De Bono, E. (1967). The use of lateral thinking.
+de Visser, E. J., Pak, R., Shaw, T. H., Peeters, M. M. M., Neerincx, M. A., Jung,
+M. F., & Kohn, S. (2020). Towards a Theory of Longitudinal Trust
+Calibration in Human – Robot Teams. International Journal of Social
+Robotics, 12(2), 459–478. https://doi.org/10.1007/s12369-019-00596-x
+Degani, A., Goldman, C. V., Deutsch, O., & Tsimhoni, O. (2017). On human–
+machine relations. Cognition, Technology and Work, 19(2–3), 211–231.
+https://doi.org/10.1007/s10111-017-0417-3
+Demir, M., Likens, A. D., Cooke, N. J., Amazeen, P. G., & McNeese, N. J. (2019).
+Team coordination and effectiveness in human-autonomy teaming. IEEE
+Transactions on Human-Machine Systems, 49(2), 150–159.
+https://doi.org/10.1109/THMS.2018.2877482
+Djajadiningrat, T., Wensveen, S., Frens, J., & Overbeeke, K. (2004). Tangible
+products: Redressing the balance between appearance and action. Personal
+and Ubiquitous Computing, 8(5), 294–309. https://doi.org/10.1007/s00779-
+004-0293-8
+Dosovitskiy, A., Springenberg, J. T., Tatarchenko, M., & Brox, T. (2017).
+Learning to Generate Chairs , Tables and Cars with Convolutional Networks.
+100
+IEEE Transactions on Pattern Analysis and Machine Intelligence, 39(4),
+692–705.
+Fan, J. E., Dinculescu, M., & Ha, D. (2019). collabdraw : An Environment for
+Collaborative Sketching with an Artificial Agent. Proceedings of the 2019 on
+Creativity and Cognition, 556–561.
+https://doi.org/10.1145/3325480.3326578
+Findeli, A. (2001). Rethinking Design Education for the 21st Century: Theoretical,
+Methodological, and Ethical Discussion. Design Issues, 17(1), 5–17.
+https://doi.org/10.1162/07479360152103796
+Gatys, L. A., Ecker, A. S., & Bethge, M. (2016). Image Style Transfer Using
+Convolutional Neural Networks. IEEE Conference on Computer Vision and
+Pattern Recognition (CVPR), 2099–2104.
+https://doi.org/10.1109/ICRIEECE44171.2018.9008937
+Ha, D., & Eck, D. (2018). A neural representation of sketch drawings. 6th
+International Conference on Learning Representations, ICLR 2018 -
+Conference Track Proceedings.
+Ha, D., Jongejan, J., & Johnson, I. (2017). Draw Together with a Neural Network.
+https://magenta.tensorflow.org/sketch-rnn-demo
+Heskett, J. (1980). Industrial Design. Thames and Hudson.
+Isgrò, F. (2020). Artificial Intelligence in Design [Politecnico di Milano].
+https://www.politesi.polimi.it/handle/10589/165335
+Johansson-Sköldberg, U., Woodilla, J., & Çetinkaya, M. (2013). Design thinking:
+Past, present and possible futures. Creativity and Innovation Management.
+https://doi.org/10.1111/caim.12023
+Jung, M. F., Šabanović, S., Eyssel, F., & Fraune, M. (2017). Robots in groups and
+teams. In CSCW 2017 - Companion of the 2017 ACM Conference on
+Computer Supported Cooperative Work and Social Computing (pp. 401–
+407). Association for Computing Machinery.
+https://doi.org/10.1145/3022198.3022659
+Karras, T., Aila, T., Laine, S., & Lehtinen, J. (2018). Progressive growing of GANs
+for improved quality, stability, and variation. 1–26.
+Karras, T., Laine, S., & Aila, T. (2019). A style-based generator architecture for
+generative adversarial networks. Proceedings of the IEEE Computer Society
+Conference on Computer Vision and Pattern Recognition, 2019-June, 4396–
+4405. https://doi.org/10.1109/CVPR.2019.00453
+Kern, M. L., Park, G., Eichstaedt, J. C., Schwartz, H. A., Sap, M., Smith, L. K., &
+Ungar, L. H. (2016). Gaining insights from social media language:
+Methodologies and challenges. Psychological Methods, 21(4), 507–525.
+Krämer, N. C., Pütten, A. M. Von Der, & Eimler, C. (2012). Human-Computer
+Interaction: The Agency Perspective. 396(January), 263–285.
+https://doi.org/10.1007/978-3-642-25691-2
+Krippendorff, K. (2006). The semantic turn: A new foundation for design.
+CRC/Taylor & Francis.
+101
+Lei, X., & Rau, P. P. (2021). Should I Blame the Human or the Robot? Attribution
+Within a Human – Robot Group. International Journal of Social Robotics,
+13(2), 363–377. https://doi.org/10.1007/s12369-020-00645-w
+Liao, J., Hansen, P., & Chai, C. (2020). A framework of artificial intelligence
+augmented design support. Human-Computer Interaction, 35(5–6), 511–544.
+https://doi.org/10.1080/07370024.2020.1733576
+Liapis, A., Yannakakis, G. N., Alexopoulos, C., & Lopes, P. (2016). Can
+computers foster human users’ creativity? Theory and praxis of mixed-
+initiative co-creativity. Digital Culture & Education, 8(2).
+https://www.um.edu.mt/library/oar/bitstream/123456789/29476/1/Can_comp
+uters_foster_human_users_creativity_theory_and_praxis_of_2016.pdf
+Lopez, C. E., Miller, S. R., & Tucker, C. S. (2019). Exploring Biases Between
+Human and Machine Generated Designs. Journal of Mechanical Design,
+Transactions of the ASME, 141(2). https://doi.org/10.1115/1.4041857
+Lubart, T. (2005). How can computers be partners in the creative process :
+Classification and commentary on the Special Issue. International Journal of
+Human Computer Studies, 63(4-5 SPEC. ISS.), 365–369.
+https://doi.org/10.1016/j.ijhcs.2005.04.002
+Luhmann, N. (2018). Trust and Power. John Wiley and Sons.
+Mayer, R. C., Davis, J. H., & Schoorman, F. D. (1995). An Integrative Model of
+Organizational Trust. The Academy of Management Review, 20(3), 709–734.
+McNeese, N. J., Demir, M., Cooke, N. J., & She, M. (2021). Team Situation
+Awareness and Conflict: A Study of Human–Machine Teaming. Journal of
+Cognitive Engineering and Decision Making.
+https://doi.org/10.1177/15553434211017354
+Mortati, M., & Bertola, P. (2021). Saperi indisciplinati nell’era digitale. In Diid
+disegno industriale. Vol. 70-71-72: Design 2030: saperi Formazione
+pratiche (pp. 135–141).
+Neerincx, M. A., Waa, J. Van Der, & Kaptein, F. (2018). Using Perceptual and Cognitive
+Explanations for Enhanced Human-Agent Team Performance. In Lecture Notes in
+Computer Science (including subseries Lecture Notes in Artificial Intelligence and
+Lecture Notes in Bioinformatics) (Vol. 1, pp. 204–214). Springer International
+Publishing. https://doi.org/10.1007/978-3-319-91122-9
+Oh, S., Jung, Y., Kim, S., Lee, I., & Kang, N. (2019). Deep Generative Design:
+Integration of Topology Optimization and Generative Models. Journal of
+Mechanical Design, 141(11).
+https://asmedigitalcollection.asme.org/mechanicaldesign/article/141/11/1114
+05/955342/Deep-Generative-Design-Integration-of-Topology
+Óhéigeartaigh, S. S., & Liu, Z. (2020). Overcoming Barriers to Cross-cultural
+Cooperation in AI Ethics and Governance. Philosophy and Technology,
+33(4), 571–593.
+Oxman, R. (2006). Theory and design in the first digital age. Design Studies, 27(3),
+229–265. https://doi.org/10.1016/j.destud.2005.11.002
+102
+Pan, Y., Burnap, A., Hartley, J., Gonzalez, R., & Papalambros, P. Y. (2017). Deep
+design: Product aesthetics for heterogeneous markets. Proceedings of the
+ACM SIGKDD International Conference on Knowledge Discovery and Data
+Mining, Part F1296(1), 1961–1970.
+https://doi.org/10.1145/3097983.3098176
+Pandya, R., Huang, S. H., Hadfield-menell, D., & Dragan, A. D. (2019). Human-
+AI Learning Performance in Multi-Armed Bandits. AAAI/ACM Conference
+on AI, Ethics, and Society (AIES ‘19), 369–375.
+Park, T., Liu, M. Y., Wang, T. C., & Zhu, J. Y. (2019). Semantic image synthesis
+with spatially-adaptive normalization. Proceedings of the IEEE Computer
+Society Conference on Computer Vision and Pattern Recognition, 2019-
+June, 2332–2341. https://doi.org/10.1109/CVPR.2019.00244
+Plattner, H., Christoph Meinel, & Larry Leifer. (2011). Design Thinking
+Understand – Improve – Apply. Springer.
+https://doi.org/10.1007/978-3-642-13757-0
+Poetz, M. K., & Schreier, M. (2012). The Value of Crowdsourcing : Can Users
+Really Compete with Professionals in Generating New Product Ideas?.
+29(2), 245–256. https://doi.org/10.1111/j.1540-5885.2011.00893.x
+Quan, H., Li, S., & Hu, J. (2018). Product Innovation Design Based on Deep
+Learning and Kansei Engineering. Applied Sciences, 8(2397).
+https://doi.org/10.3390/app8122397
+Rajpurohit, N., Saxena, M., Yadav, R., & Chande, P. K. (2020). Investigating
+Impact of Artificial Intelligence in Deployment of Effective Project Teams.
+International Journal of Advanced Science and Technology, 29(8), 382–391.
+http://sersc.org/journals/index.php/IJAST/article/view/10518
+Ramesh, A., Pavlov, M., Goh, G., & Gray, S. (2021). DALL·E: Creating Images
+from Text. https://openai.com/blog/dall-e/
+Rampino, L. (2018). Evolving Perspectives in Product Design: From Mass
+Production to Social Awareness. FrancoAngeli.
+Redström, J. (2006). Towards user design? on the shift from object to user as the
+subject of design. Design Studies, 27(2), 123–139.
+https://doi.org/10.1016/j.destud.2005.06.001
+Reed, S., Akata, Z., Mohan, S., Tenka, S., Schiele, B., & Lee, H. (2016). Learning
+what and where to draw. Advances in Neural Information Processing
+Systems, Nips, 217–225.
+Salas, E., Dickinson, T. L., Sharolyn A. Converse, & Tannenbaum, S. I. (1992).
+Toward an understanding of team performance and training.
+Schmitt, P. (n.d.). The Chair Project (Four Classics). Retrieved February 9, 2022,
+from https://philippschmitt.com/work/chair
+Schmitt, P., & Weiß, S. (2018). The Chair Project : A Case-Study for using
+Generative Machine Learning as Automatism. 32nd Conference on Neural
+Information Processing Systems (NIPS 2018), 1–3.
+103
+Schön, D. A. (1983). The Reflective Practitioner. Basic Books, Inc.
+https://doi.org/10.4324/9780203963371
+Seeber, I., Bittner, E., Briggs, R. O., de Vreede, T., de Vreede, G. J., Elkins, A.,
+Maier, R., Merz, A. B., Oeste-Reiß, S., Randrup, N., Schwabe, G., & Söllner,
+M. (2020). Machines as teammates: A research agenda on AI in team
+collaboration. Information and Management, 57(2), 103174.
+https://doi.org/10.1016/j.im.2019.103174
+Simon, H. A. (2019). The sciences of the artificial. MIT press.
+Stoimenova, N., & Price, R. (2020). Exploring the Nuances of Designing ( with /
+for ) Artificial Intelligence. DesignIssues, 36(4), 45–55.
+Tessier, V. (2021). Étude exploratoire sur le travail en équipe d’étudiants dans
+l’atelier de design : vers un modèle d’évaluation. Université de Montréal.
+Theobald, O. (2017). Machine Learning For Absolute Beginners.
+Torre, D. La, Colapinto, C., Durosini, I., & Triberti, S. (2021). Team Formation for
+Human-Artificial Intelligence Collaboration in the Workplace: A Goal
+Programming Model to Foster Organizational Change. IEEE Transactions on
+Engineering Management, 1–11. https://doi.org/10.1109/TEM.2021.3077195
+Tromp, N., Hekkert, P., & Verbeek, P. P. (2011). Design for socially responsible
+behavior: A classification of influence based on intended user experience.
+Design Issues, 27(3), 3–19. https://doi.org/10.1162/DESI_a_00087
+Tuarob, S., & Tucker, C. S. (2015a). Automated Discovery of Lead Users and
+Latent Product Features by Mining Large Scale Social Media Networks.
+137(July), 1–11. https://doi.org/10.1115/1.4030049
+Tuarob, S., & Tucker, C. S. (2015b). Quantifying product favorability and
+extracting notable product features using large scale social media data.
+Journal of Computing and Information Science in Engineering, 15(3), 1–12.
+https://doi.org/10.1115/1.4029562
+Tucker, C. S., & Kim, H. M. (2011). Trend Mining for Predictive Product Design.
+Journal of Mechanical Design, Transactions of the ASME, 133(November),
+1–11. https://doi.org/10.1115/1.4004987
+Verganti, R., Vendraminelli, L., & Iansiti, M. (2020). Innovation and Design in the
+Age of Artificial Intelligence. Journal of Product Innovation Management,
+37(3), 212–227. https://doi.org/10.1111/jpim.12523
+Wang, L., Shen, W., Xie, H., Neelamkavil, J., & Pardasani, A. (2002).
+Collaborative conceptual design - State of the art and future trends. CAD
+Computer Aided Design, 34(13), 981–996. https://doi.org/10.1016/S0010-
+4485(01)00157-9
+Williamson, J. (2017). How does generative design unlock engineering
+innovation? https://www.themanufacturer.com/articles/how-does-generative-
+design-unlock-engineering-innovation/
+Wilson, H. J., & Daugherty, P. R. (2018). Collaborative Intelligence : Humans and
+AI Are Joining Forces. Harvard Business Review.
+104
+Wu, X., Zhu, X., Wu, G.-Q., & Ding, W. (2014). Data mining with big data. IEEE
+Transactions on knowledge and data engineering, 26(1), 97–107.
+Xue, H., & Desmet, P. M. A. (2019). Researcher introspection for experience-
+driven design research. Design Studies, 63, 37–64.
+https://doi.org/10.1016/j.destud.2019.03.001
+Yannakakis, G. N., Liapis, A., & Alexopoulos, C. (2014). Mixed-Initiative Co-
+Creativity. Proceedings of the International Conference on the Foundations
+of Digital Games.
+https://www.um.edu.mt/library/oar//handle/123456789/29459
+Zhang, G., Raina, A., Cagan, J., & McComb, C. (2021). A cautionary tale about
+the impact of AI on human design teams. Design Studies, 72, 23.
+https://doi.org/10.1016/j.destud.2021.100990
+Zhang, Z., Xie, Y., & Yang, L. (2018). Photographic Text-to-Image Synthesis with
+a Hierarchically-Nested Adversarial Network. Proceedings of the IEEE
+Computer Society Conference on Computer Vision and Pattern Recognition,
+6199–6208. https://doi.org/10.1109/CVPR.2018.00649
+Zwierzycki, M., Garivani, S., Masini, L., Droogmans, C., Jaramazovic, E., &
+Buerba, L. J. (2020). Ai Generated Furniture.
+http://www.iaacblog.com/programs/ai-generated-furniture/
+105

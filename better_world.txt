@@ -1,0 +1,268 @@
+Technical Communication Quarterly
+ISSN: 1057-2252 (Print) 1542-7625 (Online) Journal homepage: www.tandfonline.com/journals/htcq20
+Design for a Better World: Meaningful, Inclusive,
+and Humane
+by Donald Norman, Cambridge, MA, MIT Press, 2023, 320 pp., $29.95
+(hardcover), $29.95 (ebook), ISBN-13  978-0262548304. Publisher webpage:
+https://mitpress.mit.edu/9780262548304/design-for-a-better-world/
+Michael J. Salvo
+To cite this article: Michael J. Salvo (2025) Design for a Better World: Meaningful,
+Inclusive, and Humane, Technical Communication Quarterly, 34:2, 294-299, DOI:
+10.1080/10572252.2025.2450479
+To link to this article:  https://doi.org/10.1080/10572252.2025.2450479
+Published online: 07 Jan 2025.
+Submit your article to this journal
+Article views: 168
+View related articles
+View Crossmark data
+Citing articles: 1 View citing articles
+Full Terms & Conditions of access and use can be found at
+https://www.tandfonline.com/action/journalInformation?journalCode=htcq20
+294
+BOOK REVIEWS
+Giberson,  G.,  Schoen,  M.,  &  Weisser,  C.  (Eds.).  (2022).  Behind  the  curtain  of  scholarly  publishing:  Editors  in  writing
+studies. University Press of Colorado.
+Itchuaqiyaq, C.  U., Jones,  N. N.,  &  Sano-Franchini, J.  (2023,  August 12). MMU scholar  list. https://www.itchuaqiyaq.
+com/mmu-bibliography
+Itchuaqiyaq, C. U., & Walton, R. (2021). Reviewer as activist: Understanding academic review through conocimiento.
+Rhetoric Review, 40(4), 378–394. https://doi.org/10.1080/07350198.2021.1963040
+Söderlund, L., & Wells, J. (2019). A study of the practices and responsibilities of scholarly peer review in rhetoric and
+composition. College Composition and Communication, 71(1), 117–144. https://doi.org/10.58680/ccc201930297
+Stevens, H. L. (2024). Dismantling barriers to publishing: Identifying types of negative review experiences and strategies for
+mitigating them. Utah State University. https://doi.org/10.26076/a309-5a45
+Tham, J. (2023, November 25). Compiled journals. https://jasontham.com/journals/
+Rosanna M. Vail
+Texas Tech University
+http://orcid.org/0000-0002-4311-7861
+rvail@ttu.edu
+© 2025 Association of Teachers of Technical Writing
+https://doi.org/10.1080/10572252.2024.2449370
+Design for a Better World: Meaningful, Inclusive, and Humane, by Donald Norman,
+Cambridge, MA, MIT Press, 2023, 320 pp., $29.95 (hardcover), $29.95 (ebook), ISBN-13   978-
+0262548304. Publisher webpage: https://mitpress.mit.edu/9780262548304/design-for-a-bet
+ter-world/
+Summary
+In Design for a Better World: Meaningful, Inclusive, and Humane, Donald Norman argues that design
+must  shift  to  a  more  responsible,  human-centered,  and  ethical  approach.  Norman  emphasizes  that
+designers hold a unique power and responsibility to create products, systems, and environments that
+are  not  only  functional  but  also  enhance  human  well-being  and  address  urgent  global  issues  like
+sustainability and social justice.
+Chapter-by-chapter summary
+In  Chapter  1,  The  Power  of  Design,  Norman  introduces  the  foundational  role  of  design  in  society,
+explaining  how  design  has  traditionally  prioritized  aesthetics  and  consumer  demand,  often  at  the
+expense of broader ethical considerations. He argues that this approach is unsustainable and advocates
+for a transformation in the way designers view their role and impact.
+In Chapters 2 & 3, Ethics and Responsibility, Human-Centered Design (HCD), Norman dives into
+the  ethical  imperatives  for  designers,  emphasizing  accountability  in  creating  technologies  and  pro-
+ducts. He illustrates how even well-meaning designs can have unintended consequences, highlighting
+examples from the tech industry. Then, Norman revisits the principles of HCD, explaining its focus on
+understanding human needs and contexts. He argues that effective design should not only meet user
+needs but also consider social impact, advocating for a more inclusive approach that prioritizes diverse
+voices in the design process.
+Sustainable Design is the focus of Chapter 4 in which Norman explores how sustainability can and
+should be integrated into the design process. He discusses the life-cycle impacts of products and argues
+for  circular  design  models  that  minimize  environmental  harm.  Following  a  sustainable  design,
+Chapter  5  offers  Norman’s  advice  for  redesigning  systems,  which  moves  from  individual  products
+TECHNICAL COMMUNICATION QUARTERLY
+295
+to larger systems. Norman discusses how design thinking applies to complex social and environmental
+systems. He presents case studies that showcase systems thinking in action, such as urban design for
+smart cities and sustainable agriculture.
+In Chapter 6, the author develops Social Justice in Design, which is the newest and perhaps most
+interesting  to  technical  and  professional  communicators:  Norman  focuses  on  how  design  has  con-
+tributed to creating and now must work to mitigate social inequality. He provides examples of designs
+that either hinder or promote access, equity, and empowerment, making a case to shifting to social
+justice as a core tenet of responsible design.
+Finally, Norman outlines future trends and challenges for designers in Chapter 7. Future Directions
+urges  a  shift  in  educational  frameworks  to  prepare  the  next  generation  for  the  ethical  challenges
+emerging  designers  face.  He  advocates  for  policy  changes  and  cross-disciplinary  collaboration  to
+support a more holistic design ethos.
+Each  chapter  contributes  to  Norman’s  consistent  thesis  that  the  future  of  design  must  prioritize
+ethical, sustainable, and inclusive principles to be genuinely effective and impactful. Donald Norman’s
+Design for a Better World challenges  traditional notions of  design, pushing the  field toward  a more
+socially responsible and ecologically conscious future. Known for his foundational work in human-
+centered  design,  Norman  now  tackles  the  “two  cultures”  divide  famously  articulated  by  C.P.  Snow,
+urging designers, engineers, and communicators to integrate scientific precision with the humanistic
+understanding  essential  to  sustainable  design.  This  book  does  not  merely  advocate  for  improving
+usability or aesthetics; Norman calls for a wholesale transformation in design’s goals, processes, and
+societal  impact,  a  blueprint  for  change  in  design  education,  as  well  as  an  inspiration  for  a  similar
+transformation of the objectives of technical and professional writing.
+Overview and objectives
+Design for a Better World builds on Norman’s famous text, The Design of Everyday Things, but extends
+his  vision  to  address  broader  societal  concerns,  such  as  climate  change,  resource  depletion,  and
+economic  inequity,  30  years  later.  Norman  argues  that  designers  must  look  beyond  individual
+products  and  instead  consider  their  work  within  broader  socio-technical  systems.  He  presents  this
+manifesto with a structure that mimics a design curriculum, beginning with fundamental principles
+before  expanding  to  complex  issues  in  economics,  technology,  and  ethics.  Reading  the  book  is,
+I imagine, much like taking a course in design thinking with Donald Norman (1988/2013).
+This review examines Norman’s argument through the lens of both his theoretical propositions and
+the practical implications for design practice, drawing on experiences teaching this text and observing
+its impact on students as well as teaching The Design of Everyday Things in three editions over two
+decades. As a facilitator of discussions between engineering and rhetoric students, I found Norman’s
+insights particularly resonant and complex, revealing the ongoing challenge of reconciling scientific
+rigor with human-centered values.
+Key themes
+The two cultures: seasons and seconds
+Norman opens by exploring the concept of time, contrasting subjective experiences of seasons with the
+scientific precision of atomic clocks. Although many of us associate spring with budding leaves and fall
+with harvests, science offers definitions that are fixed points on an astronomical calendar. Norman’s
+contrasting  of  scientific  with  human  descriptions  underscores  a  recurring  theme:  our  perceptions,
+shaped by cultural and emotional contexts, often differ significantly from scientific measurement.
+Norman’s reflections on time struck a chord with these students, particularly in an interdisciplinary
+class setting. In one exercise, I introduced his discussion of seasonal change, asking students to share
+their  interpretations.  Although  engineers  focused  on  calendar-based  definitions,  technorhetoricians
+296
+BOOK REVIEWS
+offered  more  subjective  associations.  This  classroom  experiment  illustrated  Norman’s  critique:
+human-centered design requires us to consider subjective perceptions alongside technical standards.
+Through these discussions, it became evident that Norman’s book was not simply about design, but
+about challenging the frameworks with which we understand and measure the world.
+One  of  Norman’s  most  compelling  arguments  is  for  bridging  the  epistemic  divide  between
+technologists and humanists, a theme I brought into the classroom by contrasting scientific precision
+with  human  meaning.  When  I  introduced  Design  for  a  Better  World  to  a  group  of  engineers  and
+technorhetoricians, a revealing debate emerged. For instance, one engineering student enthusiastically
+recited π to 30 decimal places, while a technorhetorician referenced a historical moment when Indiana
+attempted to legislate π as “3.” This discussion quickly moved beyond mathematics, touching on the
+philosophical implications of truth and the contexts in which precision is necessary. The discussion
+revolved around whether mathematics is discovered or invented: a useful exercise but not , ultimately,
+particularly productive.
+This  exercise  echoed  Norman’s  mission:  to  encourage  designers  to  view  knowledge  as  context-
+dependent, a concept crucial for creating products that genuinely serve human needs. The experience
+in  my  classroom  underscored  Norman’s  call  for  designers  to  consider  the  cultural  and  emotional
+dimensions of knowledge, rather than relying  solely on quantifiable metrics. This conversation also
+revealed the persistent gulf between scientists and humanists: Snow’s infamous Two Cultures (Snow,
+1959/2012).
+Expanding the scope of design: critique of economic metrics
+Norman  broadens  the  concept  of  user-centered  design  to  include  all  stakeholders,  extending  the
+designer’s  responsibility  to  encompass  societal  and  environmental  impacts.  He  critiques  designers’
+role in our disposable culture, calling for “circular design” practices that prioritize sustainability. This
+theme  resonated  deeply  with  me,  as  I  observed  students  grappling  with  their  own  complicity  in
+consumerism and waste. Norman argues that design must move beyond mere usability and instead
+engage with the ethical implications of consumption and production.
+Through  discussion  and  exchange,  I  saw  how  this  expanded  role  challenged  students  to  think
+beyond their immediate design goals and consider the lifecycle of their creations. Norman’s argument
+moves  beyond  environmental  stewardship;  it  is  a  call  for  designers  to  be  accountable  to  society,
+envisioning their work as part of a regenerative, rather than extractive, economic system.
+A  particularly  provocative  section  of  the  book  critiques  the  over-reliance  on  Gross  Domestic
+Product (GDP) as a measure of economic health. Norman argues that GDP often paints an incomplete
+picture, as it includes activities harmful to societal well-being – pollution, for example – as economic
+“goods.”  In  its  place,  he  points  to  the  United  Nations  Sustainable  Development  Goals  (SDGs)  as
+a  framework  that  accounts  for  broader  human  and  environmental  needs.  Although  students  were
+skeptical  of  the  alternatives  Norman  names  (SDGs  and  the  happiness  index)  the  conversation
+defamiliarized  students’  sense  of  the  GDP  as  natural  and  eternal,  an  element  of  economic  status
+quo.  Just  the  consideration  of  alternatives  is  an  improvement,  but  the  moment  illustrates  the  gulf
+between  educated  understanding  of  the  limits  and  inherent  problems  of  measuring  economic
+“growth” while the important work of defamiliarizing such routine ideas as gross domestic product
+starkly demonstrates the distance between expertise and widespread understanding.
+Norman’s critique of GDP shares similarities to Kenneth Burke’s concept of “monetary psychosis”
+as  explained  in  A  Grammar  of  Motives  (Burke,  1945/1969/2020)  which  highlights  how  economic
+metrics  distort  the  perception  of  wealth.  Burke  critiqued  how  capitalism  confused  the  impact  of
+a hurricane on forests, railroad infrastructure, and houses. In the passage, Burke compares the value of
+“real,” tangible things with the loss of the measurement of a drop in perceived value of stocks on the
+market. For Burke, as for Norman, the confusion between symbols of wealth and wealth itself drives
+distortions and misperceptions of economic change; the distinction between measurements of wealth
+and  wealth  itself.  For  Norman,  the  focus  of  Design  for  a  Better  World  is  helping  powerful  humans
+TECHNICAL COMMUNICATION QUARTERLY
+297
+comprehend the real danger of making the planet uninhabitable, while detractors are concerned with
+the loss of symbolic wealth. The real versus the symbolic. Making the earth uninhabitable is a real and
+palpable  danger,  but  hard  to  comprehend  in  its  complicated  interweaving  of  interrelated  nonlinear
+systems. In class, this comparison sparked meaningful conversations among even the most skeptical
+students,  many  of  whom  began  questioning  the  metrics  we  use  to  assess  progress  and  success.
+Norman’s call for new, human-centered economic measures resonated as both a practical and ethical
+imperative, even if some resisted acknowledging the constructed and orbital nature of GDP.
+Toward circular economies: designing for regeneration
+A  core  focus  of  Design  for  a  Better  World  is  circular  design,  a  concept  that  requires  designers  to
+think  in  terms  of  cycles  and  regeneration  rather  than  linear  production-consumption  models.
+Norman  stresses  that  waste  from  one  process  should  ideally  serve  as  input  for  another,
+promoting  a  system  where  resources  are  continuously  endlessly  recycled.  He  acknowledges,
+however,  that  this  approach  demands  significant  organizational  change.  Here,  however,  the
+author  provides  an  important  salve  to  the  idea  of  unmitigated  risk:  those  who  successfully
+design,  manage,  and  maintain  virtuous  cycles  of  resource  use  stand  to  make  huge  sustainable
+rewards  in  the  form  of  patentable  processes,  copyrightable  intellectual  property,  vast  wealth,  as
+well  as  immense  social  capital  from  grateful  citizens  who  will  (rightfully)  reward  biosphere-
+saving  innovations.
+I observed tension in my students’ reactions to Norman’s advocacy for circular design. Some felt
+inspired by the text’s examples, while others expressed skepticism about the feasibility of implement-
+ing  such  practices  in  profit-driven  industries.  Here,  Norman’s  optimistic  vision  collided  with  the
+pragmatic  concerns  of  my  engineering  students,  who  questioned  whether  corporations  would  truly
+invest  in  circular  economies  without  external  pressures.  This  skepticism,  however,  only  reinforced
+Norman’s point: genuine change requires courage, vision, and often a shift in organizational values.
+But can change happen from the disempowered ranks of designers or technorhetoricians?
+A role for technical and professional communicators
+Throughout Design for a Better World, Norman focuses on changing design education and preparing
+designers  to  work  effectively  in  multidisciplinary  groups.  And  as  powerful  as  that  message  is  for
+designers, technical and professional communicators have as much right to claim the mantle of the
+leadership of these efforts as designers do.
+In Design for a Better World, Don Norman highlights the role of designers as leaders in crafting
+sustainable,  human-centered  solutions  through  multidisciplinary  collaboration.  However,  technical
+and  professional  communicators  (TPCs)  are  equally  equipped  for  this  role,  particularly  in  cross-
+disciplinary  environments.  TPCs  bring  a  distinct  set  of  skills  that  are  invaluable  for  uniting  varied
+perspectives, translating complex technical information into clear, accessible language, and aligning
+diverse  stakeholders  toward  common  objectives.  Their  expertise  in  fostering  understanding  among
+engineers,  designers,  business  leaders,  and  end-users  is  instrumental  in  bridging  the  “two  cultures”
+divide that Norman discusses at length.
+With  a  strong  foundation  in  rhetorical  analysis  and  empathy-driven  communication,  TPCs  are
+adept  at  identifying  and  addressing  the  values,  motivations,  and  concerns  of  a  wide  range  of  team
+members. This empathy enables them to advocate effectively for end-user needs and integrate social
+and  environmental  priorities  into  the  development  process,  helping  teams  maintain  focus  on  long-
+term project goals. TPCs are also skilled at navigating organizational limitations, balancing innovation
+with practical constraints. Through their storytelling abilities, they create compelling narratives that
+can  inspire  multidisciplinary  teams  to  rally  around  a  shared  vision,  advancing  sustainability  and
+meaningful  change.  In  this  leadership  role,  TPCs  guide  teams  to  meet  not  only  technical  and
+298
+BOOK REVIEWS
+functional  demands  but  also  consider  the  societal  impact  of  their  work,  thus  furthering  Norman’s
+vision of a more humane, sustainable world.
+TPC’s training in ethical and inclusive communication positions them uniquely to foster diversity
+and accessibility in project teams – a priority in Norman’s view of sustainable design. By foreground-
+ing the ethical dimensions of technical choices, TPCs encourage teams to make decisions that serve all
+users, not just the primary audience. They help teams consider who might be excluded or disadvan-
+taged by a design, promoting an inclusive approach that resonates with Norman’s principles. Acting as
+ethical  stewards,  TPCs  advocate  for  a  broader,  user-centered  vision  and  guide  teams  in  designing
+solutions  that  promote  equity,  accessibility,  and  sustainability.  In  this  capacity,  TPCs  embody
+Norman’s  call  for  a  “better  world,”  contributing  significantly  to  both  the  integrity  and  impact  of
+multidisciplinary projects.
+Conclusion: optimism in the anthropocene
+Norman  concludes  with  cautious  optimism,  arguing  that  small,  incremental  improvements  can
+eventually  steer  society  toward  a  more  sustainable  future.  His  vision  is  neither  utopian  nor
+dismissive  of  challenges;  rather,  he  advocates  for  a  mind-set  of  continuous  improvement,
+urging  designers  to  embed  human  and  environmental  considerations  into  every  stage  of
+their  work.
+In  my  role  as  an  educator,  I  found  Design  for  a  Better  World  both  inspiring  and  challenging.
+Norman’s call for socially responsible design resonates deeply, though his solutions may sometimes
+appear idealistic. The classroom debates and insights I observed reinforce the need for interdisciplin-
+ary collaboration in design, as students from varied backgrounds bring unique perspectives that enrich
+the  discussion.  Norman’s  text  thus  serves  as  both  a  guide  and  a  manifesto,  challenging  the  next
+generation  of  designers  to  create  a  world  that  is  not  only  functional  but  also  just,  humane,  and
+regenerative.
+For  anyone  interested  in  the  intersection  of  design,  ethics,  and  sustainability,  Design  for
+a  Better  World  pushes  the  boundaries  of  what  design  thinking  can  enable.  Norman’s  work  is
+an  urgent  reminder  of  design’s  role  in  shaping  society,  urging  professionals  to  consider  not
+just  the  utility  of  their  creations,  but  also  their  broader  impact.  His  blend  of  technical  rigor
+with  human-centered  design  makes  this  book  essential  reading  for  designers,  engineers,  and
+communicators  alike,  as  they  work  together  to  navigate  the  complex  challenges  of  a  changing
+climate  and  a  damaged  planet.
+Acknowledgements
+Artificial Intelligence tools, specifically Otter.ai and ChatGPT4.0 Scholar, were used to translate spoken brainstorming to
+prose, clarify structure, scrub grammar and spelling, and condense prose in the chapter-by-chapter summary. Thank you
+to the anonymous donor who presented me with a prepublication copy of Norman’s Design for a Better World, so I was
+able to begin reading before others even had their copies.
+Notes on contributor
+Michael J. Salvo is Professor of Professional Writing in the English Department at Purdue University, where he directed
+the Professional Writing Program from 2009 to 2019. Routledge published Writing Postindustrial Places: Technoculture
+amid the Cornfields, exploring globally competitive firms in the American Midwest (2017). He also edited Rhetoric and
+Experience Architecture with Liza Potts (Parlor Press, 2017). He is writing a book on Artificial Intelligence with John
+T. Sherrill.
+References
+Burke, K. (1945/1969/2020). A grammar of motives (Reprint 2020). University of California Press.
+Norman, D. A. (1988/2013). The design of everyday things (Revised and expanded ed.). Basic Books.
+Snow, C. P. (1959/2012). The two cultures (Reissue ed.). Cambridge University Press.
+TECHNICAL COMMUNICATION QUARTERLY
+299
+salvo@purdue.edu
+Michael J. Salvo
+Purdue University
+http://orcid.org/0009-0002-4366-1303
+© 2025 Association of Teachers of Technical Writing
+https://doi.org/10.1080/10572252.2025.2450479
