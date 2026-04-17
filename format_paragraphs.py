@@ -98,6 +98,34 @@ SECTION_TITLES = {
 # ── figure / table caption labels ──────────────────────────────────────────
 FIG_RE = re.compile(r"^(FIGURE|Figure|TABLE|Table|Box|BOX|Exhibit|Chart)\s+[\d\.]+", re.IGNORECASE)
 
+# ── inline cross-references to strip from within text ───────────────────────
+# e.g. "(see Figure 2)", "(Figure 3-15)", "(see Chapter 2)", "(for instance; see Figure 3-15)"
+CROSS_REF_RE = re.compile(
+    r'\(\s*(?:for instance[,;]\s*)?(?:see\s+)?'
+    r'(?:Figure|Fig\.|Table|Tbl\.|Chart|Chapter|Ch\.|Appendix|App\.|Exhibit|Box|Section|Sec\.)\s*'
+    r'[\d][^\)]{0,30}\)',
+    re.IGNORECASE
+)
+
+# ── inline page/paragraph citations ─────────────────────────────────────────
+# e.g. "(p. 45)", "(p., 45)", "(pp. 45-46)", "(p 45)"
+PAGE_CITE_RE = re.compile(
+    r'\(\s*pp?\.,?\s*\d+(?:\s*[-–]\s*\d+)?\s*\)',
+    re.IGNORECASE
+)
+
+# ── "accessed" date strings from citations ──────────────────────────────────
+# e.g. "(accessed August 20)", "(accessed August 20, 2019)"
+ACCESSED_RE = re.compile(
+    r'\(\s*accessed\s+\w+\.?\s*\d+(?:[,\s]+\d{4})?\s*\)',
+    re.IGNORECASE
+)
+
+# ── residual -- em-dash artifacts ───────────────────────────────────────────
+# clean_corpus.py converts \u2014 to ", " but some books may have --
+# in plain ASCII already; normalise them to ", "
+DOUBLE_DASH_RE = re.compile(r'\s*--\s*')
+
 # ── single letter label  "A."  "B." ────────────────────────────────────────
 SINGLE_LETTER_RE = re.compile(r"^[A-Z]\.\s*$")
 
@@ -344,6 +372,24 @@ def collapse_blank_lines(lines: list[str], max_blank: int = 2) -> list[str]:
     return result
 
 
+def strip_inline_references(line: str) -> str:
+    """
+    Remove inline cross-references, page citations, and accessed-date strings
+    that are artifacts of academic/design books and pollute the LM corpus.
+    Also normalise residual '--' em-dash sequences to ', '.
+    """
+    line = CROSS_REF_RE.sub("", line)
+    line = PAGE_CITE_RE.sub("", line)
+    line = ACCESSED_RE.sub("", line)
+    line = DOUBLE_DASH_RE.sub(", ", line)
+    # Tidy up any double spaces or lone commas left behind
+    line = re.sub(r",\s*,", ",", line)          # ",  ," → ","
+    line = re.sub(r"\(\s*\)", "", line)          # empty parens "()" left over
+    line = re.sub(r"\s{2,}", " ", line)          # multiple spaces → single
+    line = re.sub(r"\s+([,\.\;\:])", r"\1", line)  # space before punctuation
+    return line.strip()
+
+
 def strip_inline_bullets(line: str) -> str:
     """
     Remove '•' that appears inline as a footnote/endnote marker
@@ -371,12 +417,16 @@ def process_file(path: str) -> dict:
 
     # Strip any remaining inline bullet/dot markers from non-math lines
     # (skip lines that look like math equations)
+    # Also strip inline cross-references, page citations, and em-dash artifacts.
     cleaned = []
     for line in lines:
         if "•" in line:
             # If line has math-like context (=, R =, N•L etc.) leave it
             if not re.search(r"[A-Z]\s*•\s*[A-Z]|=\s*\d", line):
                 line = strip_inline_bullets(line)
+        # Strip cross-refs, page cites, accessed dates, -- artifacts
+        if line.strip():
+            line = strip_inline_references(line)
         cleaned.append(line)
     lines = cleaned
 

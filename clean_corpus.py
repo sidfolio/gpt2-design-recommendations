@@ -41,7 +41,7 @@ LIGATURES = {
     "\u201c": '"',    # left double quote
     "\u201d": '"',    # right double quote
     "\u2013": "-",    # en dash
-    "\u2014": "--",   # em dash
+    "\u2014": ", ",  # em dash → comma (prevents model from learning em dash overuse)
     "\u2026": "...",  # ellipsis
     "\u00a0": " ",    # non-breaking space
 }
@@ -65,6 +65,10 @@ RE_SINGLE_CHAR = re.compile(r"^\s*[A-Za-z]\s*$")
 
 # Hyphenated line break: word ending in hyphen, continue on next line
 RE_HYPHEN_BREAK = re.compile(r"(\w)-\n(\w)")
+
+# Inline URL — strip URLs embedded anywhere in a content line
+# Matches http(s)://... and www.... including trailing punctuation fragments
+RE_INLINE_URL = re.compile(r'https?://\S+|www\.[a-z0-9][\S]*', re.IGNORECASE)
 
 # Publisher boilerplate keywords (lines containing only these phrases get stripped)
 BOILERPLATE_PATTERNS = [
@@ -116,6 +120,17 @@ BOILERPLATE_PATTERNS = [
     re.compile(r"contenuti ad accesso aperto", re.IGNORECASE),
     re.compile(r"possono consultare il nostro sito", re.IGNORECASE),
     re.compile(r"http://www\.francoangeli", re.IGNORECASE),
+    # "accessed Month Day" / "accessed Month Year" citation access dates
+    re.compile(r"^\s*\(accessed\s+\w+\.?\s*\d+[,\s]*\d*\)\s*$", re.IGNORECASE),
+    # Standalone "purchase from" / "available at" promotional lines
+    re.compile(r"purchase\s+from\s+(amazon|bookshop|publisher)", re.IGNORECASE),
+    re.compile(r"available\s+at\s+https?://", re.IGNORECASE),
+    # Project Gutenberg / promotional reading list references
+    re.compile(r"project gutenberg", re.IGNORECASE),
+    # "Downloaded from https://..." bibliography lines
+    re.compile(r"downloaded from\s+(https?://|http://)", re.IGNORECASE),
+    # Bibliography / reference list entries: "Author, A. (Year) Title."
+    re.compile(r"^\s*[A-Z][a-z]+,\s+[A-Z]\.\s+\(\d{4}\)", re.IGNORECASE),
 ]
 
 
@@ -207,8 +222,24 @@ def clean_lines(lines: list[str]) -> list[str]:
         # Replace tabs with spaces
         stripped = stripped.replace("\t", " ")
 
-        # Collapse multiple spaces → single space
+        # Strip inline URLs embedded in content lines
+        stripped = RE_INLINE_URL.sub("", stripped).strip()
+        # Handle "www. domain.org" (space after dot — PDF artifact)
+        stripped = re.sub(r'www\.\s+\S+', "", stripped, flags=re.IGNORECASE).strip()
+        # Strip dangling "https://" or "http://" left at end of line when
+        # the URL body was on the next line (PDF line-break artifact)
+        stripped = re.sub(r"\s*https?://\s*$", "", stripped).strip()
+        # Strip "See https://" / "at www." sentence fragments
+        stripped = re.sub(r"\.\s+See\s+https?://\s*$", ".", stripped).strip()
+        stripped = re.sub(r"\s+(at|from|via|see)\s+https?://\s*$", "", stripped, flags=re.IGNORECASE).strip()
+
+        # Collapse multiple spaces → single space (re-run after URL removal)
         stripped = re.sub(r"  +", " ", stripped)
+
+        # Skip lines that became empty after URL removal
+        if not stripped:
+            cleaned.append("")
+            continue
 
         cleaned.append(stripped)
 

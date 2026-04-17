@@ -80,7 +80,7 @@ Technical Publications
 Calendar
 Frontispiece:
 The scene of frenzied consumer activity, captured by
-Hank Parker, is the ground floor of Macy's, New York--
+Hank Parker, is the ground floor of Macy's, New York,
 which also happens to be the scene of ID's investigation into the year's best-selling products
 reported on pages 84-86.
 Charles E. Whitney
@@ -324,24 +324,24 @@ design activity, including some that are
 )
 eS Se SS a el las ls ea
 Street, Corning, New York
--- "~~
+, "~~
 !
 !
 !
 !
 oe
-----
+,
 2 o Q ° ® - ® 3 a 3 ® > eo s
 CF) Booklet: "Glass and You,"
 OD) Bulletin B-83: "Pr,
-0) Bulletin 12-1: "Glass ..
+0) Bulletin 12-1: "Glass..
 Operties of Selected Co
 mmercial Glassware."
---.
+,.
 its increasing importance in Produ
 Name
 OG
-Title ee , oo ee !
+Title ee, oo ee !
 |
 Ct
 !
@@ -353,7 +353,7 @@ alT
 Company
 Address
 =
-CcC-----...
+CcC-,...
 ing humidity to
 fit experimental conditions, today's researchers demand precise control.
 Toward this end, the Blue M Electric
@@ -375,12 +375,12 @@ Pyrex brand jar as the chamber. No
 small vessel this, it measures 16 inches
 in diameter, 12 inches in height.
 Blue M's "Vapor-Temp" uses a large PYREX
-jar as a humidity chamber. Result--production
+jar as a humidity chamber. Result, production
 costs and resultant prices go down.
 Why a Pyrex jar for this somewhat
 off-beat application?
 The obvious answer lies in the full
-visibility the glass gives the lab technician who wants to observe test specimens from all angles. BUT .
+visibility the glass gives the lab technician who wants to observe test specimens from all angles. BUT.
 what
 isn't so obvious
 except to Blue M) is
@@ -393,11 +393,11 @@ a price that enables them to sell their
 product, "Vapor-Temp," at a figure in
 reach of more customers.
 In turning to Corning for mass-produced glass components, you get utility
-plus economy--and Corning's capacity
+plus economy, and Corning's capacity
 to cope with both materials and production problems.
 Other examples of dollars-and-cents
 uses of glass components are spelled out
-in Bulletin IZ-1, "Glass .
+in Bulletin IZ-1, "Glass.
 . its increasing importance in product design."
 .
 |
@@ -408,7 +408,7 @@ Closely akin, and often of utmost importance to designers and engineers, is
 a continuing
 dimensional stability
 Status quo.
---
+,
 Dimensional stability, plus nonabrasive quality
 makes this glass ring a vital component in
 Sprague's planetary-valve gas meter.
@@ -449,7 +449,7 @@ studying causes and effects of vacuum.
 Iwo hundred years later, Sir James Dewar applied the principle of insulation
 by nothing to the vacuum jacketed vessel for storing liquid gases.
 Up-dating on the vacuum vessel brings
-us to the ubiquitous bottles--useful companion of factory and office workers,
+us to the ubiquitous bottles, useful companion of factory and office workers,
 picnickers, campers and school children
 We play an inside role in this hot-cold
 game by making the inner-and-outer
@@ -463,7 +463,7 @@ a
 Component parts by Corning help keep vacuum
 bottlemakers happy and
 busy. From right to left din
---inner blank, outer blank and
+, inner blank, outer blank and
 and firstassembly
 liners for vacuum bottles. buy these
 of glass Frary,
@@ -494,7 +494,7 @@ to keep food and drink both tasty, and at
 the right temperature, buy bottles in a
 wide variety of sizes, shapes, and styles.
 If you want something for
-nothing--a vacuum that is--glass can be
+nothing, a vacuum that is, glass can be
 handy and profitable.
 Moral?
 A more detailed story of Corning glass
@@ -509,7 +509,7 @@ Selected
 Glassware." It's a handy reference volume that will give you considerable insight
 into the amazing properties that
 can be custom-built into glass.
-Handling humidity--with a moral
+Handling humidity, with a moral
 for the cost-conscious designer
 When it comes to handling and humorDECEMBER 1955
 (continued from page 6)
@@ -585,9 +585,9 @@ itself. The latter, of course, supports the
 former abuse;
 has
 shifted his focus away from the actual
-making of specific objects--whether they
+making of specific objects, whether they
 are
-easel paintings or skyscrapers--and
+easel paintings or skyscrapers, and
 contented himself with using them merely
 aspects
 critic
@@ -604,7 +604,7 @@ essays, originally published in 1946 and
 now said to be "completely re-written," is
 sub-titled "Lectures on the Social Aspects
 of Art in an Industrial Age," and it ticks
-off some impressive themes--"The Roots
+off some impressive themes, "The Roots
 of the Artist," Society and Culture," "The
 Social Basis of Great Architecture," "The
 Decentralization of Art," and so on. But
@@ -613,7 +613,7 @@ exposition of a single point of view; there
 is simply no place in the text where one
 can take hold and confront the development
 of a single idea. Instead we are treated to
-a constant rush of hunches, notions, digressions, suppositions, exhortations, quotations--everywhere quotations!--and bold,
+a constant rush of hunches, notions, digressions, suppositions, exhortations, quotations, everywhere quotations!, and bold,
 frequently misleading generalizations for
 the "proof" of which we are often referred
 to the author's other works.
@@ -635,8 +635,8 @@ he advocates is "An industrial system that
 gives the worker a direct responsibility for
 the quality of his work," but that is all
 we learn about it. What one had hoped for
---what one has been expecting from Mr.
-Read for years--never comes to pass: a
+, what one has been expecting from Mr.
+Read for years, never comes to pass: a
 clear confrontation of the moral views of
 Ruskin and Morris, from which he derives,
 with the actualities of our machine culture.
@@ -795,23 +795,23 @@ New York
 Thanks to reader Yang for highlighting
 facet of Detroit that was neglected
 one
-because of space limitations.--ed.
+because of space limitations., ed.
 Sirs:
-Let me congratulate you on a most comprehensive and masterful presentation--
+Let me congratulate you on a most comprehensive and masterful presentation,
 It represents a
 your story
 of Detroit.
 gigantic task of research and endless conferences, and yet it has not the slightest
 trace of belaboured effort. I always knew
 In
-you were good--and this proves
+you were good, and this proves
 it.
 addition you have presented the part that
 IDI played in uncovering a well-guarded
 and
 of the designer's
 operation
-story in Detroit... .
+story in Detroit....
 John Vassos
 secret
 New York, N. Y.
@@ -950,7 +950,7 @@ open sky to lounge and cabin ceilings in the "Golden Falcon.'
 metalized "Mylar"; this new material will not tarnish or embrittle.
 BULKHEAD PANELS employ a sheet of gold "Mylar" laminated to
 WALANCES use decorative "Mylar" film that's smart, practical.
-rigid backing, which lends striking depth and sheen tocabin area. -- Lighting troughs of metalized "Mylar" disperse light evenly.
+rigid backing, which lends striking depth and sheen tocabin area., Lighting troughs of metalized "Mylar" disperse light evenly.
 New beauty...economy in decorative surfacing materials
 made possible by strongest plastic film
 Decorative materials surfaced
@@ -958,7 +958,7 @@ with Du Pont metalized "Mylar"
 polyester film highlights interior
 décor of Eastern Airlines' new
 fiftv-million-dollar fleet of
-"Golden Falcons." This thin, remarkably strong transparent film--metalized in silver and
+"Golden Falcons." This thin, remarkably strong transparent film, metalized in silver and
 gold
 ¥IVES a dramatic new beauty and luxury look to ceilings, bulkheads, valances, seat frames, scuff plates and
 handrails.
@@ -967,7 +967,7 @@ Du Pont "Mylar" can be used to create unusual styling
 effects ina wide range of colors. This decorative surfacing
 material has high abrasion resistance, is stainproof and
 wipes clean without smearing. The material also cuts costs
-in production .
+in production.
 . it's easily installed and can be shaped
 smoothly around corners and edges.
 .
@@ -994,7 +994,7 @@ Street
 <<
 City
 -
---
+,
 '
 .
 ae,
@@ -1038,7 +1038,7 @@ Sirs:
 ...
 "high-class"
 word, a
-was honored to be included... .
+was honored to be included....
 H. C. Brunn, Manager
 Color & Trim Materials Dept.
 Ford Motor Company
@@ -1082,8 +1082,8 @@ group of bowls in four sizes on tripod
 nod for their bowls
 deserves a
 facturer
-of Fiberglas with iron tripod bases .
-. ."
+of Fiberglas with iron tripod bases.
+.."
 and you go on to say that they are handsome, inexpensive, ete.
 .
 this
@@ -1119,7 +1119,7 @@ sufficiently porous to
 for healthy
 is
 plant growth. The
-made of Fiberglas--an air-tight material
+made of Fiberglas, an air-tight material
 that any nurseryman will tell
 you is an
 improper container for
@@ -1142,7 +1142,7 @@ that appeared in August; and Lionel Freedman of New York
 for the color photo of the General Motors
 infirmary that appeared in October.
 simplicity
-Product information should be designed, subject to the usual standards----utility, simplicity, beauty.
+Product information should be designed, subject to the usual standards, utility, simplicity, beauty.
 The catalog design shown below, though but one visual unit of many in a manufacturer's catalog, illus
 trates the application of design principles to product information. For fifty years, Sweet's has pioneered in
 the field of product information that best suits the needs of buyers and sellers in industry. Sweet's Prod
@@ -1162,7 +1162,7 @@ solid
 wood,
 nated wood, moulded plasmetal
 .. by 137
-and upholstery .
+and upholstery.
 top designers. Edited, with
 an introduction by George
 Nelson.
@@ -1191,7 +1191,7 @@ Price $7.50.
 of Interiors.
 full cloth:
 7 4
-and--the classic reference
+and, the classic reference
 ANATOMY for
 2) ="
 essential
@@ -1220,7 +1220,7 @@ diagrams.
 cloth:
 and
 full
-Here are fresh ideas, hundreds of design applications .. . original source
+Here are fresh ideas, hundreds of design applications... original source
 books for your own design
 assignments. You will find
 each volume a profitable
@@ -1234,7 +1234,7 @@ nm
 in the Interiors Library
 Here are the problem-solving storage ideas of 138
 leading designers for facilities that can be bought
-or built in--shelf systems,
+or built in, shelf systems,
 storage walls, room dividers, unit furniture. STORAGE is edited with an introduction by George Nelson. Bound in full cloth:
 176 pages, 9 x 12 inches,
 with
@@ -1251,7 +1251,7 @@ that
 Ingenious
 set new patterns in interiand
 or
-techniques .
+techniques.
 in shops,
 .
 showrooms, exhibitions.
@@ -1266,21 +1266,21 @@ illustrations.
 Price $12.50.
 features
 tile ee ee
-Any two books--deduct 5%
-Any three books--deduct 10°,
-Four or more books--deduct 15°,
+Any two books, deduct 5%
+Any three books, deduct 10°,
+Four or more books, deduct 15°,
 use this convenient
 order torn >
 Any of these essential books
 will be sent for 10 days' free examination
 To: WHITNEY PUBLICATIONS, INC., 18 East 50th St., N. Y. 22
-C] Enclosed is remittance of ...
+C] Enclosed is remittance of...
 copies of books as checked
 in the boxes below. (For Canada and foreign countries, add 35c
 per copy for postage.)
-for ...
+for...
 ~) Send to me on 10 days' free examination.
-Name ...
+Name...
 Address
 Cir. a.
 Stila
@@ -1413,8 +1413,8 @@ of plastic
 use
 The increased horsepower of the lowe
 and medium-priced American automobiles
-impressed foreign observers--200 for the
-Ford, 185 for the Studebaker--since
+impressed foreign observers, 200 for the
+Ford, 185 for the Studebaker, since
 new
 superficial
 otherwise
@@ -1428,18 +1428,18 @@ ARABOL is still growing!
 In our
 TH
 Anniversary Year
-are privileged to serve the leaders in a hundred industries--with
+are privileged to serve the leaders in a hundred industries, with
 adhesives for a wide variety of uses... We are grateful to all the fine
 firms whose patronage has helped us to grow, year after year, for
 seventy years.
 now maintain a nationwide network of twelve plants and warehouses
 and four developmental laboratories... Both the laboratory and the
-service facilities are available to all users of industrial adhesives--
+service facilities are available to all users of industrial adhesives,
 here and overseas.
---WeE also have plant and laboratory facilities in England and thirty-two
+, WeE also have plant and laboratory facilities in England and thirty-two
 years of export sales experience.
---WE invite you to call upon our experience and facilities. We would welcome the opportunity to number your firm among the hundreds of
---WE invite the opportunity to submit samples for you to test in your own
+, WE invite you to call upon our experience and facilities. We would welcome the opportunity to number your firm among the hundreds of
+, WE invite the opportunity to submit samples for you to test in your own
 r}Kols} oot] alo(-1amm Zell ame ololaiialliol mm Zola dlileMEaelileliile
 teenie mm Zell an) o\-lahil«
 requirements, whatever their nature. That is the one kind of testing
@@ -1490,7 +1490,7 @@ Exploiting
 ennale
 spatial intricacy, the fountain is a network
 of metal troughs which make a meandering
-path for a jet of water--difficult to appreaerial photograph and a
+path for a jet of water, difficult to appreaerial photograph and a
 ciate from an
 Milan
 year.
@@ -1550,7 +1550,7 @@ meat of
 There are
 his contribution
 no playful or purely artful
-examples in Lustig's showing--only concommercial problems.
+examples in Lustig's showing, only concommercial problems.
 sistently
 (certainly
 The
@@ -1580,8 +1580,8 @@ One Munari ad is wall-size.
 is now available for unlimited industrial applications
 Take a look at the attached sample.
 sents
-a development you can't overlook .
-'half mil) .0005 gauge aluminized Mylar lamivinyl and
+a development you can't overlook.
+'half mil).0005 gauge aluminized Mylar lamivinyl and
 14 gauge non-migratory
 nated
 It repreto
@@ -1734,11 +1734,11 @@ science or engineering. Technical Advisors
 will not perform functions of other technical or economic consultants, but will serve
 as counsellor and client's representative in
 dealing with such consultants.
----
-=m 2 -- |
+-,
+=m 2, |
 0 ee |
 PE
-i Fe = =--h
+i Fe = =, h
 i
 ~
 é
@@ -1841,7 +1841,7 @@ Inc., Bryan, Ohio/
 News
 son for being is to attempt to sell more
 aluminum through the use of good design."
-He cited four fields of application: 'Packaging is a big business -- bigger than
+He cited four fields of application: 'Packaging is a big business, bigger than
 steel. It amounts to better than ten billion
 dollars a year. Pure selling at the retail
 level is a thing of the past. The stores not
@@ -1857,12 +1857,12 @@ advertising agencies on the design and
 production of ads printed on foil and on
 a two-volume book entitled 'Aluminum in
 Modern Architecture'
-Product design -- in our opinion it is just as importhe base material to design,
+Product design, in our opinion it is just as importhe base material to design,
 tant to relate
 from the standpoint of consumer acceptance, as
 it is to show a comprehensive
 package sketch or layout of an advertise-
-. And architectural dement to a client. .
+. And architectural dement to a client..
 buildings the world over are using
 sign
 increased amounts of aluminum."
@@ -1871,7 +1871,7 @@ left,
 Wheatley, Graham
 Max Lock, John Farleigh, Chairman Henry G.
 Webster are discussing "A Quest for
-Colow --
+Colow,
 Dowling, Maurice
 Thoughts on design revised
 Some recent conferences and speeches
@@ -2017,7 +2017,7 @@ New NYGEN Tolex is much more
 vinyl plastic material on the market.
 NYGEN Tolex is available in a wide
 range of weights for every design
-application--and on special order in a
+application, and on special order in a
 wealth of color and variety of design
 for which Textileather has long been
 famous.
@@ -2026,14 +2026,15 @@ in this industry, now introduces
 for your serious consideration
 and evaluation their NYGEN TOLEX
 ... truly a superlative product.
+*Reg. T.M., The General
 Tire & Rubber Co. as used
 with the famous
 tubeless tire. NYGEN
-'Tolex--glue it,
-tack it, sew it--
+'Tolex, glue it,
+tack it, sew it,
 it tailors
 beautifully.
-By-the-roll --
+By-the-roll,
 54" wide
 *\
 mvuss
@@ -2272,7 +2273,7 @@ be directed to the Design Competition Ad
 ministration
 Committee,
 Koppers
-Building, Pittsburgh 19, Pa... .
+Building, Pittsburgh 19, Pa....
 annual
 National
 Industrial
@@ -2337,14 +2338,14 @@ materials. Forticel had the qualities needed by molder and manufacturer. In addi
 cellulosic plastic possesses unusual weatharability, surface beauty
 and permanence, color, and, perhaps as important as anything else,
 Forticel is free of objectionable odor.
-A MOLDER'S PLASTIC. In molding performance, Forticel is outstanding. Flow temperatures are not as critical .
+A MOLDER'S PLASTIC. In molding performance, Forticel is outstanding. Flow temperatures are not as critical.
 . welds are
-. surface details of molded parts are superb .. . flash
-stronger .
+. surface details of molded parts are superb... flash
+stronger.
 .
 .
-lines are all but invisible .
-quire little or no buffing or polishing .
+lines are all but invisible.
+quire little or no buffing or polishing.
 hold firmly.
 .
 . molded surfaces are lustrous, and re-
@@ -2358,12 +2359,12 @@ FIRST PRODUCTION OF FORTICEL STOPPED. When originally
 introduced, Forticel was produced in a pilot plant operation. And,
 because of the difficulty of obtaining raw materials of acceptable
 quality and cost, commercial production was delayed until such a
-time as raw materials could be produced in volume -- at a price that
+time as raw materials could be produced in volume, at a price that
 would insure a competitive position for Forticel.
 PRODUCTION OF THE NEW FORTICEL BEGUN. After continued
 development, the new Forticel is currently moving into full scale
 production. More important to molder and manufacturer is the news
-that the raw materials of Forticel are Celanese produced--and in
+that the raw materials of Forticel are Celanese produced, and in
 volume!
 NEW FACILITIES FOR FORTICEL. To be certain that the supply
 of Forticel raw materials will be adequate to meet the anticipated
@@ -2388,36 +2389,36 @@ Chemical Company, Limited, Montreal, Toronto and Vancouver.
 oe
 Cc,
 Typical Physical Properties of Forticel
-Flow temperature. . (°C.) (A.S.T.M.) .
+Flow temperature.. (°C.) (A.S.T.M.).
 167-178
-Petree ee eee D176-42T 1.18--1.21
-Tensile properties: . Yield (p.s.i.) .
+Petree ee eee D176-42T 1.18, 1.21
+Tensile properties:. Yield (p.s.i.).
 .
 .
-Break (p.s.i.). .
+Break (p.s.i.)..
 .
-Elongation (%) .
-56--66
-Flexural properties: Flexural strength. .
-(p.s.i. at break) .
-Flexural modulus .
-(10° p.s.i.) .
+Elongation (%).
+56, 66
+Flexural properties: Flexural strength..
+(p.s.i. at break).
+Flexural modulus.
+(10° p.s.i.).
 .
 .
 .
-Rockwell Hardness: (R scale)... ... D785-51
-Izod Impact... . . (ft. Ib./in. notch) .
+Rockwell Hardness: (R scale)...... D785-51
+Izod Impact..... (ft. Ib./in. notch).
 Heat distortion
-Water absorption-- % Sol. lost ....
+Water absorption, % Sol. lost....
 ey er ee D648-45T
-% Moisture gain .
+% Moisture gain.
 % Water absorption D570-42
-62--94
-2.7--11.0
+62, 94
+2.7, 11.0
 59-70
-0.00---0.08
-1.5--1.8
-1.6--1.8
+0.00-, 0.08
+1.5, 1.8
+1.6, 1.8
 i) ~
 anew system for desiqners
 hy Jay Doblin
@@ -2458,8 +2459,8 @@ know packaging. But, most important of all,
 they know aluminum.
 Reynolds designers are working with many
 manufacturers, successfully collaborating with
-their designers and with independent consultants. If you'd like them to work with you--
-on new products or on re-design--contact the
+their designers and with independent consultants. If you'd like them to work with you,
+on new products or on re-design, contact the
 Reynolds branch office near you, or write to
 Reynolds Metals Company, P. O. Box 1800-GW,
 Louisville 1, Kentucky.
@@ -2479,46 +2480,46 @@ cost when requested on your business letterhead.
 160 tables
 give complete physical, chemical and
 mechanical properties; availability
-data, tolerances, definitions, fabrication information .
+data, tolerances, definitions, fabrication information.
 220 pages.
-DESIGNING WITH ALUMINUM EXTRUSIONS -- Explains the basic principles
+DESIGNING WITH ALUMINUM EXTRUSIONS, Explains the basic principles
 for using extruded aluminum shapes
-most effectively . .
+most effectively..
 . 138 pages.
 Shows how to design original structures with aluminum or convert
-present designs to aluminum .. . 130
+present designs to aluminum... 130
 pages
 Offers information on mechanical
 joining and fastening methods, and
 . 136 pages.
-the advantages of each . .
-FINISHES FOR ALUMINUM--- Gives basic
+the advantages of each..
+FINISHES FOR ALUMINUM-, Gives basic
 data on application and uses for electroplated, mechanical, chemical and
-organic finishes . . . 124 pages.
-Presents acALUMINUM FORMING~--
-cepted practices for bending, forming and drawing aluminum .. . 152
+organic finishes... 124 pages.
+Presents acALUMINUM FORMING~,
+cepted practices for bending, forming and drawing aluminum... 152
 pages.
-MACHINING ALUMINUM ALLOYS--Covers aluminum machining including
-automatic screw machining .
+MACHINING ALUMINUM ALLOYS, Covers aluminum machining including
+automatic screw machining.
 . 124
 pages.
 .
 HEAT TREATING ALUMINUM ALLOYSExplains the theory and procedures
 for heat treating aluminum alloys...
 119 pages.
-WELDING ALUMINUM---Gives complete data on the welding, brazing
-and soldering of aluminum ... 186 &
+WELDING ALUMINUM-, Gives complete data on the welding, brazing
+and soldering of aluminum... 186 &
 pages.
 Describes types of powders and their
 uses in paints and coatings, pyrotechnics, processing, metallurgy and
-other applications . .
+other applications..
 . 84 pages.
 16mm Sound-Color
 Films Available, too
 4
 -?
 '
---
+,
 extrusion design
 a
 and application)
@@ -2552,12 +2553,12 @@ Presdwood! This grainless, man-made material is stronger in many ways than the
 wood from which it comes.
 Thousands of firms now profit by the strength of Presdwood, as well as its low cost,
 high dimensional stability, ease of fabrication and of surface finishing. We invite you
-to discover how Presdwood*--in any of its 44 types and thicknesses--can smooth
+to discover how Presdwood*, in any of its 44 types and thicknesses, can smooth
 production and improve the things you make. Write Masonite" Corporation, Dept.
 ID-12, Box 777, Chicago 90, Ill. In Canada: Masonite Corporation, Gatineau, Quebec.
 Look for This Man
 He Makes the Difference
---_
+, _
 |
 ;
 :
@@ -2589,7 +2590,7 @@ os
 0 hte PLEO LT TIN, AY
 ¥ c~
 ae
-at Tow .
+at Tow.
 Bo? ot
 f
 *
@@ -2597,7 +2598,7 @@ f
 =
 IG
 a
-Weatherproof Homasote -- in Big Sheets up to 8' x 14'-- plays an
+Weatherproof Homasote, in Big Sheets up to 8' x 14', plays an
 important part in the sign industry. Using the 1" thickness, no center bracing is
 required, even in the largest size. Moreover, both sides of the material
 can be used. Both sides are weatherproof. Paint lasts longer on Homasote.
@@ -2608,7 +2609,7 @@ and in a wide variety of sizes and densities... We have engineers and
 architects
 to you without obligation. May we cooperate on a specific current problem?
 May we send you literature broadly descriptive of Homasote in all its present forms?
--- long experienced with our products -- whose services are available
+, long experienced with our products, whose services are available
 We invite your inquiry to Department M-21.
 an introduction to our Second Annual Design Review:
 This succinct phrase was quoted recently by
@@ -2625,13 +2626,13 @@ and why, we shall explore as we unfold this
 Annual Design Review.
 A word about trends
 The why not attitude might be described as
-a "trend"--for it seems to us to be the trend
+a "trend", for it seems to us to be the trend
 behind all trends in 1955. The evidence we
 have gathered on this and its companion
 trends has prompted us to open this review
 with a 32-page section entitled Trends 1955.
 Summarizing trends is certainly a suitable
-service for a professional magazine to perform--Any designer worthy of his cufflinks
+service for a professional magazine to perform, Any designer worthy of his cufflinks
 knows that a trend is something one must
 keep abreast of. Nevertheless, the idea is
 risky in more ways than one, because trend
@@ -2642,7 +2643,7 @@ explanation about owr meaning of the word
 trend:
 We might say, for the sake of definition,
 that a designer runs into two kinds of
-trends. One is a design trend -- the new bold
+trends. One is a design trend, the new bold
 look, for instance. This is the kind of trend
 that doesn't deserve the follower's time of
 day. If a designer creates something he considers new and bold, he is a wise man if he
@@ -2653,7 +2654,7 @@ simply salesmanship. But if a designer, wondering how to design next, surveys th
 is the new bold look, he shouldn't be surprised if he gets the old bored look. For
 then he is indeed putting himself at the
 mercy of a fad. When we say trends, we
-don't refer to fads -- or we hope it won't
+don't refer to fads, or we hope it won't
 turn out that we do.
 More momentous trends
 The second brand of trend has less to do with
@@ -2665,38 +2666,38 @@ influence, and sometimes they chart the way;
 sometimes the change is for the better,
 sometimes for the worse, and most of the
 time, of course, it is hard to know. However
-you view them, these changes are momentous--for design and industry.
+you view them, these changes are momentous, for design and industry.
 Facts vs. fancies
 The designer's problem, in the midst of this
 social upheaval, is to know a fad from a
 trend. If the public seems to have an insatiable appetite for color, is it a passing hunger
 or the sign of some new development, a new
 demand for pleasure, a new disregard for
-propriety and precedent--perhaps a why not
+propriety and precedent, perhaps a why not
 attitude? The answer is something a designer needs to know. The opening section of
 Annual Design Review, beginning with the
 discussion on the next page, will attempt to
-sort out the important trends -- the living
+sort out the important trends, the living
 facts that underlie the latest fancies.
 Speaking of Color...
 Color is certainly the design trend of the
 year, no question about that. But to answer
-the question we have already posed -- is ita
-fad or a trend? -- we see no reason to believe it can be checked off as a mere fad for
+the question we have already posed, is ita
+fad or a trend?, we see no reason to believe it can be checked off as a mere fad for
 daubing pigments on formerly drab surfaces. If we overlook the pink and purple
 pinnacles of the past year and accept color as
 a rich interest in the appearance of things,
 we can see that people's feelings about how
 things should look has suffered a sea change.
 It may show up in a highly chromatic and
-irrational use of color -- like this year's
-cars -- or in the very colorful use of no
+irrational use of color, like this year's
+cars, or in the very colorful use of no
 "color" at all.
 This new abandon in the use of color gives
 us a strong clue to the meaning of Trends
 tire of "interesting" colors; things don't
 match; people always end up buying green,
-anyway -- or beige or gray. The extraordinary disregard for these classic arguments
+anyway, or beige or gray. The extraordinary disregard for these classic arguments
 this year can only mean that there have been
 some new, and equally persuasive, arguments
 in favor of color. These arguments, as we see
@@ -2707,7 +2708,7 @@ most of the trends in 1955. They concern
 work and play, formality and informality,
 and waste.
 Work and play are almost hopelessly intertwined. Prosperity has a lot to do with this.
-Americans are better off than ever before--
+Americans are better off than ever before,
 not so prosperous that they can afford not to
 work at all, but sufficiently aware of good
 living to demand that work, at home or in
@@ -2731,14 +2732,14 @@ or that stainless flatware is less elegant than
 silver, or that a small car is less elegant than
 a big one, or that a big one is less sporting
 than a small one. So it is with nearly all
-products -- everything has some inherent
+products, everything has some inherent
 worth, and everything tends to get pleasureloving treatment. If this creates design in34
 terest in new areas (washing machines and
 garbage disposers are not the lowliest of the
 newly dressed up products) it stirs up problems elsewhere: How, if you are a Cadillac,
 do you manage to maintain a respectable
 gap between you and the next most expensive product?
-The product has new importance --
+The product has new importance,
 which is less permanence. The obvious evidence is seen in throwaway pans and barbecues which pay for their single use in
 sheer convenience. But beyond that, in areas
 formerly marked by cautious investment for
@@ -2749,7 +2750,7 @@ water heater as if it were a mate for life.
 For the fact of the matter is, a purchase is
 seldom for keeps. If the kitchen is primrose
 pink the housewife may grow tired of it, but
-in the back of her mind she knows that someday she'll get another one -- so why not?
+in the back of her mind she knows that someday she'll get another one, so why not?
 This brings us back to why not and its meaning in terms of color this year. If the product is brighter, or fancier, or better, or more
 spirited, why not like it and why not try it?
 She wants it to catch her fancy, and does not
@@ -2766,7 +2767,7 @@ but she certainly won't say, "Why not buy a
 car that's a good bet to break down in two
 years." The consumer has not gone berserk;
 she (or he) is just exercising a remarkable
-free spirit -- braced by tradition but increasingly willing to develop a new tradition
+free spirit, braced by tradition but increasingly willing to develop a new tradition
 when the old one rubs like a harness. It's
 the designer's job to read such trends and
 contribute to them creatively. It is as good
@@ -2775,14 +2776,14 @@ The last word about the state of design in
 1955 is easy to summarize and easy to relate
 to last year's trends. The new unshackled
 pleasure in the appearance of things is reflected in an increasingly high standard of
-design in any number of fields -- major appliances are one important example. But
+design in any number of fields, major appliances are one important example. But
 this happy abandon, this easy obsolescence,
 will have undoubtedly contributed to a sorry
 shortage of outstanding designs that will
 last and last and last. The best of this year's
 work is on a fairly high level, but fairly
 little of it stands to be remembered as truly
-outstanding--the editors.
+outstanding, the editors.
 *
 .
 #
@@ -2819,7 +2820,7 @@ rats)
 aoe
 » re
 7Y a
-» --&
+», &
 al
 ~
 all
@@ -3262,7 +3263,7 @@ sheet
 hood,
 stee!
 brass back panel
--- 9 (Alzak process);
+, 9 (Alzak process);
 perforated
 teel
 h
@@ -3316,7 +3317,7 @@ graceful as B
 dish. Only the deta:
 sy clip and loosely"
 ee. 4,7
-'type--detract from.
+'type, detract from.
 ¥
 Le
 handling of the total desi
@@ -3498,12 +3499,12 @@ space, including canisters in door.
 ee EE, ago
 IN| COMPLETE APPLIANCE
 =~
--------
+,, -
 y
 |
 ;
 $
-+ --meee ee
++, meee ee
 <<
 ve
 "|
@@ -3513,7 +3514,7 @@ z
 Lan
 °
 ~
---
+,
 ¢
 "
 storage
@@ -3645,11 +3646,11 @@ Income groups are shifting sharply. Newly defined "middle class," $4,000 to $10,
 already in transition. Fortune predicts number of families with more than $5000 will increase
 50% by 1959, to account for 60% of all expenditures; family units with $7,500 (33%) will constitute a new 1959 consumption norm.
 Color in appliances is proving itself faster than anyone expected. GE's Major Appliance Division
-reports 18% of total unit sales this year in color -- as high as 80% in cabinets, wall refrigerators,
+reports 18% of total unit sales this year in color, as high as 80% in cabinets, wall refrigerators,
 built-in ranges and hotplates; 10% in free-standing refrigerators and ranges, 28% in dishwashers. National favorite of five GE shades: Petal Pink.
-Home power tools did estimated $200,000,000--plus in 1955, according to Electrical Merchandising. Business Week reports 150,000 multi-purpose power tools sold between 1948 and 1954. Popular
+Home power tools did estimated $200,000,000, plus in 1955, according to Electrical Merchandising. Business Week reports 150,000 multi-purpose power tools sold between 1948 and 1954. Popular
 Mechanics 1955 reader survey showed 16.7% had $1,000 to $3,000 invested in home workshops.
-Hobby industry this year reached 200,000,000 gross at wholesale level--rising 2000% over 1945.
+Hobby industry this year reached 200,000,000 gross at wholesale level, rising 2000% over 1945.
 Model Railroader magazine reports circulation over 100,000; the average reader is 33 years old,
 college graduate, earning $6,222 a year.
 Station wagons are hitting a new stride, accounting for 2% of car sales in 1949, 6.3% in 1954, an
@@ -3657,7 +3658,7 @@ estimated 10% in 1955, and possible 15% in 1956. (Automotive Manufacturers' Asso
 THE BIG CHANGE IN LIVING HABITS, continued
 Hi Fi components industry rolled up an estimated $75,000,000 this year, 50% above 1954. Classical records now represent about 33% of disc industry's annual dollar volume. American Music
 Conference reports Americans spent more on concerts than baseball games last year.
-Music is booming. Retail Music Business--covering all instruments sold--estimated $357,000,000
+Music is booming. Retail Music Business, covering all instruments sold, estimated $357,000,000
 in 1955, 400% up over 1939. Piano sales in 1955 will be 20% above last year, with grand pianos
 gaining. Some 250,000 now play the recorder (instrument, not machine), barely known here in
 1941. 3,000,000 ukes sold since 1949.
@@ -3689,7 +3690,7 @@ rivet construction; #2 bright
 NEW PRODUCTS ARE THE BY-PRODUCT |
 of a society undergoing change. They reflect the needs of unaccustomed leisure
 time, the fading boundaries between work and play, between gracious living
-and easy living -- and present unfettered challenges to the product designer.
+and easy living, and present unfettered challenges to the product designer.
 and
 from,
 almost
@@ -3794,10 +3795,10 @@ The serious tools of this new
 work (54, 56, 57) are seriously
 often
 play
-designed for the amateur--not
+designed for the amateur, not
 as toys, but as practical professional implements.
 At the other end of the stick,
-work around the house comes extremely close to play--often social play--as soon as the drudgery is taken out of it by the
+work around the house comes extremely close to play, often social play, as soon as the drudgery is taken out of it by the
 tools of convenience. Implements
 like the outdoor cookers (50, 51,
 52) are eminently practical but
@@ -4129,9 +4130,9 @@ Henry Mittwer, Los Angeles,
 fesigner and producer
 Oak frame, natural finish; detachable
 legs; Japanese tatami covering
-For a number of complex reafurniture--the best of it,
+For a number of complex reafurniture, the best of it,
 sons,
-that is--is largely dedicated to
+that is, is largely dedicated to
 the solution of pure design problems and rarely to those of salesmanship and prestige. Because it
 is a relatively low-risk product
 area, furniture is fairer game for
@@ -4141,7 +4142,7 @@ which
 the characteristic modes
 style
 of expression on which excellence
-depends--can be more personal,
+depends, can be more personal,
 more inherently consistent, and
 more lasting than in many other
 product areas.
@@ -4383,20 +4384,20 @@ ji 3
 ti
 A)
 -.-
-----
+,
 fe
 it
 Hi
 -
 =
-----
------
+,
+, -
 a
---_
---
---
---'-
-----
+, _
+,
+,
+, '-
+,
 if a 'i
 60% OF PAINT AND PAPER SALES now direct-toconsumer; 40% of home accidents involve
 step ladders.
@@ -4428,7 +4429,7 @@ casings
 machined steel weldments
 shell
 and
-(Babcock G Wilcox) ;
+(Babcock G Wilcox);
 of austenitic steel.
 125,000
 Raytheon
@@ -4532,7 +4533,7 @@ we 12
 at
 }
 Ae,
-Bs YS TON. ,
+Bs YS TON.,
 ey
 al
 '
@@ -4844,7 +4845,7 @@ IBM console, by distinctive modelling of keyboard and switch
 areas.
 Oster Manufacturing Co., Cleveland
 Onnie Mankki, consultant designer
-Frame members, fork, cabinet--steel formed
+Frame members, fork, cabinet, steel formed
 press and arc-welded,
 blue;
 on
@@ -4885,7 +4886,7 @@ na black keyplate
 key
 |
 |
-(4;() ©
+(4; ©
 ooo tw
 Is
 C lector
@@ -4928,7 +4929,7 @@ Formica top
 ih
 |
 What did you buy this year and
-why? ID depth--interviews 5 readers in the role of
+why? ID depth, interviews 5 readers in the role of
 field
 of industrial
 design
@@ -4974,7 +4975,7 @@ not
 some _ interesting
 identical,
 are
-duplications--the GE refrigerator
+duplications, the GE refrigerator
 with
 revolving shelves, the Whirlpool washer
 and Artzberg porcelain were among the
@@ -5010,7 +5011,7 @@ consultant. In retailing he was controller
 and vice president at W. T. Grant Co.
 From RCA, he reports without
 hesitation that "design enters into every
-level of our operations"--and likewise,
+level of our operations", and likewise,
 into consumer Seidel's considerations.
 Austin Baer qualifies as an inventorconsumer, His new and unusual design
 business, Idea Technology, Inc., seeks to
@@ -5020,15 +5021,15 @@ Professor John Arnold at M.I.T., he
 invented the Eggomobile, and later, the
 famous finger scalpel for heart surgery.
 He is shown with a model of the baby's
-crib--convertible into a youth bed, a
-worktable, a bookcase, ete.---for which
+crib, convertible into a youth bed, a
+worktable, a bookcase, ete.-, for which
 he won a Hess Brothers "Versatility in
 Design" award this November.
 Paul McCobb is an independent designe)
 of independent convictions who opened
 up his own furniture and fabrics
 showroom, Directional, in 1950. He has
-also made his mark in other fields--hi-fi
+also made his mark in other fields, hi-fi
 cabinets for Bell & Howell, television
 and radio for CBS, He would like to design
 small appliances "which are really
@@ -5066,16 +5067,16 @@ cabinets and refinished the wide
 floor boards inside. They invested
 in some major appliances: a Rheem
 water heater,
-makes enough for three baths at a time.") ;
+makes enough for three baths at a time.");
 40 gallons ("It's good,
 a Bryant gas heater with a thermostat
-("Excellent--heats the whole house and
+("Excellent, heats the whole house and
 is worthy to stand in front of the
 fireplace."); a new Tappan range
 ("It's a small stove, but the oven is
-big at 36" and well-insulated.") ;
+big at 36" and well-insulated.");
 a Whirlpool washer and dryer; a
-Kitchenaid dishwasher ("easy to load'') ;
+Kitchenaid dishwasher ("easy to load'');
 and a Westinghouse refrigerator with
 a lefthand door. In furnishings they
 had to bear in mind the year-round
@@ -5086,7 +5087,7 @@ built-in couches along the walls."
 They have white Artzberg porcelain
 which doesn't "chip, crack or take on
 colors from the dishwasher," and a
-Harmony House kitchen clock--'"Not just
+Harmony House kitchen clock, '"Not just
 because our office designed it, but
 because it is readable and works well,
 and, at Sears Roebuck, a very economical
@@ -5123,7 +5124,7 @@ by Hank Parker
 Robert A. Seidel's policy is to buy
 the "best article made by the best
 manufacturer." Mr. Seidel is a thorough
-nvestigator of the market--and often
+nvestigator of the market, and often
 a critic. Last January, at the 44th Annual
 Convention of the National Retail Dry
 Goods Association, he picked out a
@@ -5142,7 +5143,7 @@ and Mr. Seidel wrote an authoritative
 criticism of his frustrating tour for Stores,
 On all his other purchasing tours this
 year, Mr. Seidel has been able to find
-the quality make which is his policy--
+the quality make which is his policy,
 some in Europe where he and Mrs. Seidel
 spent September and October: a set of
 Carl Zeiss 8 x 30 binoculars; and a
@@ -5166,7 +5167,7 @@ Spain. We bought several J. A. Henckels'
 is a curio from
 manicure sets for our frie nds -men''s
 and women's in leather cases. They are
-handsome gifts. The stee l ' dge Sare Su pe ; ----
+handsome gifts. The stee l ' dge Sare Su pe;,
 RO
 "Before we left for Europe we bought
 Kodak's new Stereo Camera, and it did
@@ -5261,8 +5262,8 @@ before finding a chair by
 Selig with an imported Danish frame
 that filled the bill. Robinson admits that
 some of his purchases are made for
-the pleasure of appearance--the Borg
-scale, below--and some for pure
+the pleasure of appearance, the Borg
+scale, below, and some for pure
 practicality:
 the Marlboro
 package
@@ -5314,7 +5315,7 @@ this crushproof
 hox won both of us
 over permane ntly
 investment this year was in photographic
-equipment. We went all out--bought a
+equipment. We went all out, bought a
 in
 Leica as well as movie equipment, a
 Bolex and a zoom lens which was a
@@ -5324,7 +5325,7 @@ with their new RCA 400 projector
 ("I saw it and said that's for me.'')
 their spacious Manhattan apartment.
 They have a way of collecting beautiful
-objects from odd places--for utility as
+objects from odd places, for utility as
 well as for ornament. The contemporary
 Italian corkscrew with the arms that
 swing out is a favorite, and, strictly
@@ -5336,7 +5337,7 @@ well-appointed shelves. "We do not collect
 antiques because they are old or for
 their period, but because of the interest
 they have within them, because of
-their design value--scale, proportion
+their design value, scale, proportion
 and form." They apply the same esthetic
 standards to gadgets, tools and
 appliances. They bought Ancien Maison
@@ -5354,16 +5355,16 @@ my ideas. I desperately need a clock
 radio, but I will not buy what's on
 the market now."
 Hank Parker
--- a =_
+, a =_
 ~A
 =
 a 4
 bbhh ibis
---
+,
 Wit
 \
 "We probably have a dozen countries represe nted on the table
-when it's finally set--Nils silver, or Swedish and Danish
+when it's finally set, Nils silver, or Swedish and Danish
 stainless, Artzberg porcelain as well as white Limoges. The two
 shorter vases on the left are Danish, the tall
 one is by McCobb. The French pottery for chocolate mousse
@@ -5383,21 +5384,21 @@ the year's
 trends
 photographs taken at Macy's by Hank Parker
 A best-selling product tells a lot about
-the market -- and also about Design 1955.
+the market, and also about Design 1955.
 We found this out when we asked Macy's
 to point out some of the most popular
 products in its block-sized arena on 34th
 Street and Sixth Avenue. Out of this
 veritable Circus Maximus of merchandising, we selected five articles representing
-a range of needs and tastes -- an appliance, a gadget, a luxury item, a necessity
-and a toy -- whose sales success relates
+a range of needs and tastes, an appliance, a gadget, a luxury item, a necessity
+and a toy, whose sales success relates
 sy?
 ie: al
 in some significant way to their design
 They also, interestingly enough, reflect
 some of this year's important trends: the
 increasing demand for contemporary appearance; elegance in utility articles; informality in home furnishings; more color
-in appliances; more demand for portability -- and even the influence of Automation upon the very young.
+in appliances; more demand for portability, and even the influence of Automation upon the very young.
 Farberware coffeemaker
 Three months ago Farberware introduced
 a new stainless steel coffeemaker with
@@ -5423,7 +5424,7 @@ small manufacturer that a neat profile
 and the look of being easy to clean could
 be his as well as his competitors.
 '
-is 3) --
+is 3),
 , which
 "Triumph" multi-basket
 The designers of the "Triumph,'
@@ -5480,10 +5481,10 @@ television set fits very well into
 more mobile and informal living habits.
 America's
 America's changed living habits are at
-the basis of Flair's success--Internationa)
+the basis of Flair's success, Internationa)
 Silver's new pattern in silverplate. The
-change--which involves function as wel]
-as style--has been gradual. Ever since
+change, which involves function as wel]
+as style, has been gradual. Ever since
 Towle's Contour sterling pattern made
 its mark in 1951 with longer handles, a
 radical shape and fewer pieces
@@ -5531,7 +5532,7 @@ Although other toys may be more
 complicated mechanically and more
 interesting to operate, Robert sells
 for $4.19 at the rate of two or three
-dozen a day at Macy's--and this is quite
+dozen a day at Macy's, and this is quite
 a momentum for such monotony.
 Seessse®
 or development will sum up 1955 for us ten years from now is not easy to say.
@@ -5565,7 +5566,7 @@ state of hibernation, as far as the public is concerned,
 while practical applications are investigated. This may
 take years, and when they are reintroduced, it may be
 just another step toward the full realization of the
-value of the development. These steps--from the spotlight into hibernation and back again--are important
+value of the development. These steps, from the spotlight into hibernation and back again, are important
 to notice because, even though they may not have an
 immediate or widespread effect, they tell us what is
 around the corner.
@@ -5574,7 +5575,7 @@ Battery developed by Bell Telephone Laboratories, has
 been known for many, many years. It was a big moment
 when, in 1954, Bell Labs announced the first Solar
 Battery. But more important from the viewpoint of
-most people was this year's development--the increase
+most people was this year's development, the increase
 in efficiency of the battery to 11 per cent and its first
 actual application outside the laboratory, when it was
 used to supply power for a telephone conversation in
@@ -5594,8 +5595,8 @@ wireless were inventions. They represent years and
 years of work by thousands and thousands of specialists
 coming to a momentary head; their impact is already
 broad, but they are still only on the threshold of their
-full realization. In ten or twenty or thirty years--when
-most homes are heated, lights are lit, and phones powered by nuclear energy and solar power--few people
+full realization. In ten or twenty or thirty years, when
+most homes are heated, lights are lit, and phones powered by nuclear energy and solar power, few people
 will shake their heads in wonder at such a startling
 advance. The change will have occurred slowly, if not
 invisibly, and by the time most of the engineering,
@@ -5623,7 +5624,7 @@ to any imagination, was opened. Science fiction suddenly
 lost its fictional flavor when the United States Government sanctioned a project straight from the pages of
 H. G. Wells.
 Exactly what shape the satellite will take is not
-known--at least not on this side of the security-barred
+known, at least not on this side of the security-barred
 doors in Washington. Some say that it will look like a
 basketball. Other reports speculate that it will be a
 cone, still others say a cylinder. One thing is certain:
@@ -5690,7 +5691,7 @@ November 4, 1954, was an historic day in aviation,
 The press gathered at Brown Naval Auxiliary Air Station
 in California to watch a strange aircraft perform a
 remarkable aerial feat. The airplane was the Convair
-XFY-1, affectionately known as the "Pogo"; ; a delta-wing,
+XFY-1, affectionately known as the "Pogo";; a delta-wing,
 turboprop-powered Navy fighter with contra-rotating
 propellers. For take off it sat on
 pointing straight up. As the stubby propellors whirled faster,
@@ -5713,9 +5714,9 @@ Magic manhole cover
 Perhaps the most spectacular development
 in aviation during 1955 is the Hiller flying
 "platform" or "manhole cover." This
-flying machine--its appearance makes the
+flying machine, its appearance makes the
 use of the term "airplane" out of the
-question--is a wingless platform which
+question, is a wingless platform which
 the pilot directs by simply shifting his
 weight. Conventional controls are virtually
 eliminated, and, it is claimed, it is so
@@ -5729,7 +5730,7 @@ the platform tilts and the direction of the
 stream of air is changed and the machine
 moves horizontally in the direction the
 pilot is leaning.
-Airplane or helicopter-- it's both
+Airplane or helicopter, it's both
 Another new aircraft that combines the vertical flight characteristics of a
 helicopter with the speed and range of a conventional fixed-wing
 in the
@@ -5926,7 +5927,7 @@ at the rate of 100 watts per square
 yard of effective surface.
 VAPOR CONTAINER \
 |
---
+,
 \
 \
 iS | a
@@ -5937,10 +5938,10 @@ ome \ =>
 -
 \ oor |
 a 'a
-\asonatory at \ .
+\asonatory at \.
 =
 ef
---
+,
 gir
 re
 FR
@@ -5954,7 +5955,7 @@ z
 )
 '
 AY |
---
+,
 woe atta
 '« 7h if Tan
 |
@@ -6002,7 +6003,7 @@ world symposium on solar energy in
 Tucson, Arizona, in November, is the best
 evidence that interest in the problems of
 harnessing the sun's power is strong and
-worldwide--previous meetings had drawn
+worldwide, previous meetings had drawn
 no more than thirty people. Thermal
 processes which capture the sun's heat
 with focusing mirrors include applications
@@ -6046,7 +6047,7 @@ The coldest yet
 A new type of refrigerator that will maintain lower temperatures than
 any previous apparatus has been developed at Arthur D. Little, Inc.
 Temperatures reached with the machine come within a few tenths of
-a degree of Absolute Zero (--459.6° F'). It is hoped that the ability to
+a degree of Absolute Zero (, 459.6° F'). It is hoped that the ability to
 maintain these extreme low temperatures will give scientists a better
 understanding of the basic properties of matter. The new refrigerator
 has no moving parts or flowing fluids. It uses a special salt in a 3-inch
@@ -6081,7 +6082,7 @@ inventions have a quality that can be
 called inventiveness, which implies an
 ingenious approach to an old problem to
 achieve function or visual improvement
-or --as in these designs -- both.
+or, as in these designs, both.
 For better stacking and joining
 A patented side hook is the ingenious key
 that permits continuous joining and high
@@ -6109,7 +6110,7 @@ medical men are encouraged by the development of a silicone rubber heart
 valve for humans proves a point worth making. The story is this: prosthetic
 heart valves are not new; they have been implanted in dogs for years, but
 certain characteristics have made them impossible for humans. It was the
-material--at least the difficulty in finding the proper material--rather than the
+material, at least the difficulty in finding the proper material, rather than the
 problem of making the mechanism itself that clipped the wings of progress.
 Previously, heart valves were made of acrylic plastic.
 It was found that the relatively hard plastic crushed
@@ -6146,7 +6147,7 @@ acrylic plastics may have as strong a socio-economic
 influence as nylon did when it practically revolutionized the clothing industry.
 The 1955 list of new uses and adaptations for materials is endless. Every day there is an announcement
 of some sort: a harder nylon, a softer styrene, a more
-rigid sheet, a more flexible solid ; that a metal, a plastic,
+rigid sheet, a more flexible solid; that a metal, a plastic,
 a wood is being used for something unheard of, or can
 be molded in a new manner, or can be finished with a
 new process. Recently, a synthetic felt was made from
@@ -6190,7 +6191,7 @@ new designations as "Standard Types" (a result of improved
 industry practices, the elimination of some government controls, and an effort to provide a wider degree of flexibility
 in working stainless), and a report from Princeton University's School of Architecture that made public the results
 of two years intensive research on the use of stainless
-steel--a project that was sponsored by the Committee of
+steel, a project that was sponsored by the Committee of
 Stainless
 Steel
 Institute.
@@ -6380,28 +6381,28 @@ Glass Company, a subsidiary of Owens-Illinois Glass Company, the new glass block
 light when the sun is 35 to 60 degrees altitude. Above and
 below this intense band, acceptance of light gradually increases, and the block is particularly efficient in transmitting
 cool ground-reflected light.
-Laminated panel--light as wood, strong as steel
+Laminated panel, light as wood, strong as steel
 A new weatherproof building panel named Porc-lin-ply, now
 being made by United States Plywood Corp., is a laminated
 facing panel which can be used both indoors and out.
 Weatherproof, Porc-lin-ply is the result of improved adhesives and techniques of manufacture of porcelainized steel.
 It consists of a porcelainized steel face laminated to exterior-grade Weldwood plywood. A zinc-coated steel backing
-of .010 Wierzen steel balances the panel and keeps it flat.
+of.010 Wierzen steel balances the panel and keeps it flat.
 Porcelain enameled aluminum foil
-The third diagram on the right shows a brand new product--
+The third diagram on the right shows a brand new product,
 porcelain-enameled aluminum foil. In fact, it is so new that
 there are no established applications for it yet. Made by
 Ferro Corporation of Cleveland, Ohio, the brightly colored
 foil has an inorganic finish which is glass and can be run
 in any color from glossy to matte surface. The porcelain
-enamel is about .003" thick and is applied continuously at
-975° F. The foil is .005" thick and can probably be increased
-to .016" or more. Possible uses for porcelain-enameled aluminum foil could be for table tops, for laminating wallboard
+enamel is about.003" thick and is applied continuously at
+975° F. The foil is.005" thick and can probably be increased
+to.016" or more. Possible uses for porcelain-enameled aluminum foil could be for table tops, for laminating wallboard
 or anything anybody might think up. The surface is washable, will not fade, is immune to heat, alkalies and most
 acids, and non-abrasive. The new material can be cut with
 ordinary household scissors, formed and drilled, and will
 not craze when lightly crumpled.
-Mylar polyester film--uses coming up
+Mylar polyester film, uses coming up
 Perhaps more attention has been given to Mylar than to
 any other material developed in recent years. There is no
 way of knowing whether Mylar is as much of a miracle
@@ -6410,7 +6411,7 @@ great deal of consideration and investigation. Developed in
 1952, but still in very limited use, Mylar is a polyester film
 that has a high dielectric, impact and tensile strength. It is
 water repellent, chemically resistant, and remains stable
-over a temperature range of from --60° to 150° C. Mylar can
+over a temperature range of from, 60° to 150° C. Mylar can
 be used as insulation, for packaging, or for laminations.
 Using special inks and a modified press, it can be printed.
 It is still expensive for mass packaging of low-cost products,
@@ -6521,7 +6522,7 @@ indestructable, is said to have two or three times the strength
 of any other glass on the market. In addition to its extraordinary strength, the new glass has an unusual stainproof
 quality. In a delightfully British manner, Jobling scientists
 dipped the glass into solutions of strong tea for months and
-found that it did not stain--unscientific as it sounds, a very
+found that it did not stain, unscientific as it sounds, a very
 rigid stain test.
 Wood has a big year
 Wood, probably man's oldest useful material, shows no sign
@@ -6536,7 +6537,7 @@ nothing indicates that the trend will lose impetus in the
 years to come. Each material, new or old, presents problems,
 but much more challenging, it presents new design possibilities, new concepts, and new avenues for expression in 1956.
 in the United States made more salesmen out of designers, and vice versa,
-than ever before. Lavishness and ingenuity were the distinguishing marks--
+than ever before. Lavishness and ingenuity were the distinguishing marks,
 not only in traditional packages but in displays for counter, window and lobby,
 in dispensers and shipping cartons, in promotional gimmicks pure and simple.
 Wherever a manufacturer could get into a customer's line of vision, design was
@@ -6554,7 +6555,7 @@ Glass
 ampoule vial
 Wheaton
 filled with material reser
-g ACTH--Cortisone,
+g ACTH, Cortisone,
 rubber-stoppered
 and
 aluminum
@@ -6813,7 +6814,7 @@ packaged in plastic.
 fittings
 ALEM sp,
 letrication ALEMITE
-SITTINGS rITTinen f . LEMITE
+SITTINGS rITTinen f. LEMITE
 Cellophane tape dispenser
 Cosom Industries, Inc.,
 Scharfenberg-Polivka, consultant designers
@@ -6956,7 +6957,7 @@ Jones G Co.)
 box
 overwrapped
 in heat-sealed,
-gold-colored aluminum foil (Reynolds) ;
+gold-colored aluminum foil (Reynolds);
 printed in blue and white
 "Clock of Tomorrow
 Westclox Division of General Time Cor
@@ -6967,7 +6968,7 @@ La Salle, Illinois
 cover
 and shoulder
 Base,
-Bartlett); platform (Lydall and Foulds) ;
+Bartlett); platform (Lydall and Foulds);
 fabric (Oberman Fabrics);
 missing Paper Co.):
 paper '(Wyo
@@ -7237,11 +7238,11 @@ tangibly geometrical. Pickering's
 package
 the
 hi-fi
-various components--pickup and
+various components, pickup and
 individually packaged neetwo
 knits
 (161
-dles--into a miniature showcase
+dles, into a miniature showcase
 that
 well as
 ola's
@@ -7295,7 +7296,7 @@ National
 demonstrating
 Some companies cater to specialized clienteles; others go out for
 one and all. On this spread are
-two family groups--one primarily tagged for professional use,
+two family groups, one primarily tagged for professional use,
 the other directed toward John Q.
 and Mary. Both are excellent
 programs,
@@ -7308,7 +7309,7 @@ product and meaningful to the
 prospective customer. The cans,
 boxes and letterheads which Saul
 Bass designed for Holmes Laboratories were calculated to appeal
-to people who have a vested interest in color--they submit color
+to people who have a vested interest in color, they submit color
 films to Holmes for duplication.
 The graphics had to be good,
 with an emphasis on color, and
@@ -7364,16 +7365,16 @@ Kaiser
 and
 plants,
 emerged as competitors. They
-proved to be enterprising upstarts--Reynolds especially went
+proved to be enterprising upstarts, Reynolds especially went
 straight to the consumers to sell
-their new metal--and Alcoa felt
+their new metal, and Alcoa felt
 the
 need,
 was
 finally,
 to identify their goods
 to builders and manufacturers
-and to housewives--not just as
+and to housewives, not just as
 "aluminum," but as "Alcoa Aluminum." This is where design
 entered the Alcoa picture.
 pull. There
@@ -7394,7 +7395,7 @@ latest manifestation of Alcoa's
 new consumer approach in advertising and promotion: a graphic
 design program that so far embraces labels, catalogs, books and
 match
-folders--with
+folders, with
 more.
 to
 come.
@@ -7435,7 +7436,7 @@ ALUM NUM |
 | ALUMINUM |
 ee dl)
 Aluminum Company
-Annual Design Review--The End
+Annual Design Review, The End
 At registration, new ASID
 Secretary Ken Van Dyck (right)
 with Ray Spilman,
@@ -7480,9 +7481,9 @@ panels touching on such divergent topics
 as automation and model-making techniques. The program, under conference
 chairman Whitney Stuart, attracted
 members and 40 wives, and in addition
-nearly 50 visitors--educators, designers,
+nearly 50 visitors, educators, designers,
 foreign
-and industrialists--who
+and industrialists, who
 were admitted for the first time this year.
 Here are a few of the highlights:
 visitors
@@ -7497,9 +7498,9 @@ distillation of all the creative and emotional aspirations of an age which is un
 own existence), he pointed out that a culture cannot flourish
 is
 properly nourished, and expressed the belief that "The works of industrial design
---tractors, refrigerators, filling stations,
-pots and pans--are today preparing the
-ground for a way of life . .. that will lead
+, tractors, refrigerators, filling stations,
+pots and pans, are today preparing the
+ground for a way of life... that will lead
 all men of good will out of the chaos of
 ugliness and into an era of refinement and
 machine-made elegance.
@@ -7518,14 +7519,14 @@ the freezing heights of Everest; and even
 if we do succeed, we must quickly return
 to the supporting warmth of the plains
 where we can live with work, with others
-of our own kind. .
-. .It is patently absurd
+of our own kind..
+..It is patently absurd
 to accuse anyone of not doing work that
 lacks the touch of genius, for this is hardly
 a matter of self-determination. It seems
 far better to go about planning and executing an intelligent design program for
 something quite humble and to remain
-modest in the doing. ..
+modest in the doing...
 ."
 by Dave
 moderated
@@ -7545,9 +7546,9 @@ time to realign a production line to a new
 product. I believe basic product thinking
 comes ahead of machine design; if it is
 done right, you will have a machine that
-product --
+product,
 not
-fountain pen caps or whatnot --but will
+fountain pen caps or whatnot, but will
 make lipstick covers and flashlight caps by
 a simple change of tools. Let us minimize
 the variable portion of the capital investment, and maximize the fixed portion, by
@@ -7555,7 +7556,7 @@ making the product design flexible."
 John Diebold, automation consultant: "The
 meaning of automation for industrial design is very clear. It is simply a change in
 the degree you think about how a product
-is made. ... It also allows you to do things
+is made.... It also allows you to do things
 you couldn't do before. You can design surfaces which could never be machined before,
 bacause you couldn't achieve the degree of
 coordination that can be had by electronic
@@ -7569,7 +7570,7 @@ values
 which
 are
 important in the product's effectiveness.
-"|. . From birth we are all subjected to
+"|.. From birth we are all subjected to
 influences which affect our actions and what
 is known as our 'taste.' Habit and resistance to change preserve certain likes and
 dislikes long after the original reason has
@@ -7581,7 +7582,7 @@ be shocked if they did know. We must, not
 only to convince our clients but to provide
 them with the proper designs, know more
 about how to predict the subjective reaction
-of people to design. .. ."
+of people to design...."
 there
 Industrial Design for Industrial Equipment pane/
 was introduced by Robert
@@ -7591,7 +7592,7 @@ approsithat
 mately 300 U. S.,
 firms
 manufacturing
-alone--an industry
+alone, an industry
 is the
 dustrial classification
 tools
@@ -7633,9 +7634,9 @@ the primary difference
 time
 -
 that the complexity of requirements demands that he understand intimately the
-limits--cost,
+limits, cost,
 or
-techniques--before
+techniques, before
 he starts.
 J. M. Little, going into the differences between
 design
@@ -7646,7 +7647,7 @@ and equipment
 consumer
 shortage of qualified designers is more
 acute than that of engineers in this field."
-What Can the Customer Tell Us?--Motivation Research in Industrial Design produced one of the liveliest panel sessions of
+What Can the Customer Tell Us?, Motivation Research in Industrial Design produced one of the liveliest panel sessions of
 the
 Anthony
 Morrow. Joel Harnett, manager of advertising sales for Look, introduced the subconference,
@@ -7678,13 +7679,13 @@ her
 class
 on
 of
-Through their purchased symbols--the latest shiny "miracle" appliances in badly
+Through their purchased symbols, the latest shiny "miracle" appliances in badly
 arranged kitchens, the inevitable chrome
 dinette set, the sentimental and unrelated
 by
 living room furnishings tied together
 expensive carpets and cheap cotton throw
-rugs--she pointed out the reactions common to this taste group. Finally, opinion
+rugs, she pointed out the reactions common to this taste group. Finally, opinion
 researcher James Vicary discussed motivation research as a logical development
 of consumer testing because it asks not
 merely who buys something but why:
@@ -7698,7 +7699,7 @@ their
 conscious attitudes that contradict
 stated opinions. The benchmark of the new
 MR is indirection. We use projective techniques
--- word association, sentence completion; the stimulus is in some way vague,
+, word association, sentence completion; the stimulus is in some way vague,
 and in order to answer the question the
 some basic
 has
@@ -7736,7 +7737,7 @@ here a picture in the mind of the consumer
 that can be appealed to. Contrarywise, if
 you are designing a bottle for the gift
 market, you might give some attention to
-the possibility of a longer neck... ."
+the possibility of a longer neck...."
 has
 four)
 (San Marco
@@ -7752,7 +7753,7 @@ nature of the surrounding styles and other
 objects in the visual environment.
 "In our own time, we have achieved the
 highest standard of living, but have produced some terribly ugly surroundings. We
-live like pigs. . .
+live like pigs...
 . There seems to be in
 this modern movement a certain vitamin
 ER deficiency. ER stands for External
@@ -7774,7 +7775,7 @@ building.
 "It is my feeling that the same deficiency
 exists
 in your profession, Think of the
-hours of modeling and sketching and planning you have done on the ice box--but
+hours of modeling and sketching and planning you have done on the ice box, but
 not until very recently was there one on
 the market that could be integrated with
 the community of objects that makes a
@@ -7784,9 +7785,9 @@ much egocentric concentration on the object itself. Perhaps the most important
 thing I learned from my father was that
 in any design problem look for its solution
 in the next largest thing. If the problem
-is an ash tray--how it relates to the table
+is an ash tray, how it relates to the table
 will influence its design. If the problem
-is a chair--look for its solution
+is a chair, look for its solution
 in its
 relation to the room cube. If it is a building, the townscape affects the solution...."
 important
@@ -7990,7 +7991,7 @@ at
 Design possibilities of light metals
 Frederick J. Close, Manager, Market Development Department, Aluminum Comzpany of America
 Mr. Close gave little attention to two of
-the three light metals--titanium and magnesium--but concentrated enthusiastically
+the three light metals, titanium and magnesium, but concentrated enthusiastically
 on aluminum. He presented interesting and
 useful
 information and announced that
@@ -8131,7 +8132,7 @@ the packaging contest
 of the year
 ? 2.
 gee @
-es --_*
+es, _*
 CORONET @
 su p.
 $
@@ -8164,8 +8165,8 @@ afe, and Coronet.
 and two of Heublein's.
 If the rash of decanters for Christmas '54 brought little
 cheer to the men behind the sales, the coming season promises still bigger headaches. For despite high costs to the
-distillers--averaging
-a _ bottle--and extra-stock
+distillers, averaging
+a _ bottle, and extra-stock
 problems to the dealer, the industry has re-opened the battle
 40 cents
 of the bottles in a big way, and once again the whiskey
@@ -8190,7 +8191,7 @@ a
 field traditionally bound to stalwart masculine appeal.
 Perhaps because sculptured form is more suited to modern
 glassmaking than cut and decorated surfaces, the majority
-of this year's designs follow O.F.'s approach--some carrying
+of this year's designs follow O.F.'s approach, some carrying
 Anwabitals..
 Categorical
 Vasculine entries ave 1. W.
@@ -8224,8 +8225,8 @@ ester as a lamp.
 tray; and Old Fo
 by
 it to lengths that border on a cosmetic approach. The question of how to make a svelte bottle convey aged-in-the-wood
-contents--as I. W. Harper and James Pepper do with their
-squarish forms--remains largely unanswered.
+contents, as I. W. Harper and James Pepper do with their
+squarish forms, remains largely unanswered.
 Old Forester, meanwhile, has converted its waistline into
 a glided neckline and widened its base; and, with its Lucite
 stopper which is also usable as a jigger, it has joined an
@@ -8235,7 +8236,7 @@ features a Do-It-Yourself manual for O.F. empties; Old
 Fitzgerald is one-up on the jigger trick with its metal cap
 that works as jigger or candleholder, with or without bottle.
 Heublein is among those offering a cocktail shaker, and
-Beam manages to disguise one of its bottles completely ;
+Beam manages to disguise one of its bottles completely;
 you turn the dented shape on its side and it's a porcelain
 tray
 for cocktails, shaving brushes, or peanuts. On the
@@ -8555,7 +8556,7 @@ gives your products
 *
 e@ Easily and economically molded
 to almost any design, "MOLDED FIBER GLASS"
-is often the difference between an idea--and
+is often the difference between an idea, and
 a reality.
 It's strong, lightweight, corrosion resistant,
 impact resistant. Has high dielectric strength,
@@ -8576,7 +8577,7 @@ United
 This Special Delivered
 in Less Than a Week!
 It was a rush job! A manufacturer needed this special hinge fast.
-He came to Stanley ... and he's glad
+He came to Stanley... and he's glad
 he did. Our Industrial Hardware
 Division was able to make and
 deliver a substantial quantity in Jess
@@ -8586,7 +8587,7 @@ for over 100 years. We have experience, facilities and personnel to do
 many jobs well. Send us your problem. Write Industrial Hardware
 Division, The Stanley Works, 27-D
 Lake St., New Britain, Conn., or the
-Indianapolis Office--Kahn Building,
+Indianapolis Office, Kahn Building,
 Hardware *
 Tools
 ®
@@ -8600,7 +8601,7 @@ Steel Strapping
 For Every Product from
 Gas Cylinders to Boats...
 )
-*--
+*,
 INpuUsTRIAL
 Desicn,
 published
@@ -8719,7 +8720,7 @@ hol
 :
 Para
 a
-ae --
+ae,
 ver
 whom
 fid
@@ -8757,7 +8758,7 @@ caltialh
 ses
 :
 here
-agp: BP age 4. oye oe :
+agp: BP age 4. oye oe:
 e company
 of
 the statements
@@ -8815,7 +8816,7 @@ identification
 will be seen to the
 company letterhead
 very best advantage by your custhis valuable fullfor
-tomers and your prospects ... make -- guide to every
+tomers and your prospects... make, guide to every
 sure you always specify Meyercord
 eueies goeseem 5
 marking, identificaDecals. Without obligation, let a
@@ -8844,7 +8845,7 @@ Dept.
 Technics, continued
 X-ray motion pictures are diagnostic aid
 First commercial availability of cinefluorography equipment important to medicine
-X-ray motion pictures--known technically as cinefluorography--are now commercially available. General Electric's
+X-ray motion pictures, known technically as cinefluorography, are now commercially available. General Electric's
 X-ray Department has announced that they will turn out
 the first x-ray motion picture apparatus to be manufactured in this country. Although there have been x-ray
 motion picture machines in use for several years at various
@@ -8887,15 +8888,15 @@ Electric
 package design:
 the force of visual selling
 by Ladislav Sutnar
-This book makes package design come alive--it outlines in pictures
+This book makes package design come alive, it outlines in pictures
 Company, Syracuse, New York.
 and brief commentaries the potentialities of package design for
-selling a product--It clarifies the expressive power and drama of the
+selling a product, It clarifies the expressive power and drama of the
 visual elements of the package, especially with regard to changing
-selling conditions--In evaluating the package as a forceful visual
+selling conditions, In evaluating the package as a forceful visual
 selling unit, the author, a designer of international repute, throws
 a spotlight on some 500 practical examples of package design from
-world-wide sources, from food packages to luxury products--$9.75
+world-wide sources, from food packages to luxury products, $9.75
 Design Building on the campus of I/T
 by Mies van der Rohe
 B.S. and M.S. degree courses in
@@ -8906,7 +8907,7 @@ Books
 tional Design Review, however, delimits its products to the
 Porcelain begins with the
 most domesticated of these.
-whitest--Holland's Bellefroid and Germany's Loffelhardt--
+whitest, Holland's Bellefroid and Germany's Loffelhardt,
 glassware with the clearest, from Austria and Germany.
 This includes
 Loffelhardt's ashtray in pressed colored
@@ -8926,16 +8927,16 @@ sensitively sculptural is his simplicity than Loffelhardt's)
 ultimate
 point
 and, somewhat belatedly, considering that it came out in
-1948, Eliot Noyes' IBM electric typewriter. Britain dominates the series of white boxes--home appliances--and
+1948, Eliot Noyes' IBM electric typewriter. Britain dominates the series of white boxes, home appliances, and
 these generally have an honest, albeit sometimes clumsy,
 look.
 Karl Otto's boiler for Rayburn stands out with its
 strong contrast between white enamel and the black top
 and pipe; in the end, however, the Japanese demonstrate
 a much neater approach to washers and refrigerators.
-The final section on lamps is severely limited to one "praying mantis" shape after another--from Finland, Italy,
+The final section on lamps is severely limited to one "praying mantis" shape after another, from Finland, Italy,
 Austria,
-redundancy prevails--and Noguchi's graceful lantern lamps
+redundancy prevails, and Noguchi's graceful lantern lamps
 are included, all hand-fabricated. The awkward angular
 designs are writ large in floor lamps, with the exception
 of one nicely erect model by Paul McCobb.
@@ -8953,7 +8954,7 @@ more venturesome than the so-called industrial designs,
 which have been compiled frankly on the basis of their
 relevance to the handicraft tradition.
 This excludes so
-many fields of industrial endeavor--transportation, machinery, electronic equipment, engines, water towers--as
+many fields of industrial endeavor, transportation, machinery, electronic equipment, engines, water towers, as
 to make the "ideas" as well as the prevailing third-generation Bauhaus esthetic seem very dull indeed.
 Excellent
 though a few of the examples may be, the ensemble only
@@ -8965,15 +8966,15 @@ an international style, and lacking an editorial] definition
 =),
 RE
 oy
-Special shapes -- exceptional sizes --
+Special shapes, exceptional sizes,
 laminates of selected woods, or of wood
 and other structural materials combined to
 precisely fit your design needs are the specialties of
 Discuss your needs
 and development engineers.
 Write or phone today.
---
-or problems -- with our design
+,
+or problems, with our design
 of course.
 No obligation,
 printed material
@@ -8991,7 +8992,7 @@ Books
 of purpose, the book avoids taking up any of the large)
 challenges of 1955. Far more provocative than the illustrations is the comprehensive design bibliography compiled
 by Bernard Karpel, librarian of the Museum of Modern
-Art, which appears in both volumes.--s.b.
+Art, which appears in both volumes., s.b.
 Sports cars surveyed
 SPORTS CARS, by John Wheelock Freeman. Photographs
 by Alexandre Georges. 190 pages, 215 illustrations. Random House, New York. $12.50.
@@ -9043,7 +9044,7 @@ write
 additional
 for
 CRONAME's quality leadership in decorative
-parts of all kinds assures you of craftsmanship--Ceramic decoration, cold color,
+parts of all kinds assures you of craftsmanship, Ceramic decoration, cold color,
 frosting, forming, bending, edge-lighting,
 and sand-blasting.
 Also tempered glass for all applications.
@@ -9127,76 +9128,79 @@ to be looked
 John Pile
 Index to Advertisers In This Issue
 The Arabol Manufacturing | Ee ee 19
+Agency, R. T. O'Connell Company
 Athol Manufacturing Company................3rd Cover
-Agency--Givaudan Adve rtising, Ine.
+Agency, Givaudan Adve rtising, Ine.
 Beck, Jackson Wolfgang, Associates............... 133
 Celanese Corporation of America...................
-Agency--Ellington & Company, Inc.
+Agency, Ellington & Company, Inc.
 AR ee 21
-Agency--DuF ine-Kaufman, Ine.
+Agency, DuF ine-Kaufman, Ine.
 prey GU WIN 6 oo
 eco
 danke'
 Sw mrewucuiee
-Agency--Charles L. Rumrill & Company, Inc.
+Agency, Charles L. Rumrill & Company, Inc.
 Cranbrook Academy of Art.................... <i
 eM MM ccc uidita ci siore pr avcie noo ra
 a sea ea ae
 DuPont, de Nemours, E. L., & Company, Inc.
 ces xeceales
 PUP PID sonvca ccnweecxcadene
-Agency--Batten, Barton, Durstine & Osborn, Ine
+Agency, Batten, Barton, Durstine & Osborn, Ine
 12, 13
 Eastman Chemical Products Corporation........
-Agency--F red Wittner Advertising
+Agency, F red Wittner Advertising
 Gamble Brothers, Inc.......
 Gave
 uvdie hiee wat eta weiets
-Agency--The Mullican Company
-Gould-Smith Associates .....................
+Agency, The Mullican Company
+Gould-Smith Associates.....................
 .
+Agency, PRS Associates/Advertising
 High Vacuum Metals, Ime...............ccccccvese
-Agency--Webb Associates, Ine.
-Seenewete COMMONy . «o.oo. ccc ccc cecccnce
+Agency, Webb Associates, Ine.
+Seenewete COMMONy. «o.oo. ccc ccc cecccnce
+Agency, R. T. O'Connell Company
 Illinois Institute of Technology......... eee rean
-Agency--The Fensholt Advertising Agency, Ine.
+Agency, The Fensholt Advertising Agency, Ine.
 oc ncn ccctacecucvccs
 aon
 nae
-Agency--Givaudan Advertising, Ine.
-Masonite Corporation ...................
+Agency, Givaudan Advertising, Ine.
+Masonite Corporation...................
 week
-Agency--The Buchen Company
+Agency, The Buchen Company
 The Meyercord Company (Nameplate Div.)..
-Agency--Harry Schneiderman, Ine.
+Agency, Harry Schneiderman, Ine.
 Molded Fiberglass Company................
-Agency--The Carpenter Advertising Company
-No-Sag Spring Company. .
+Agency, The Carpenter Advertising Company
+No-Sag Spring Company..
 Peer ere
 eer
-Agency--Patten-Gille-Beltaire, Ine.
+Agency, Patten-Gille-Beltaire, Ine.
 Reynolds Metals Company.........
-Agency--Clinton E. Frank, Ine.
+Agency, Clinton E. Frank, Ine.
 ey
 29, 30
 Rohm & Haas Company.........
 weeeee...
 ack Cover
 Age ney
-A ; ndt, Pre ston, Chapin, Lamb & Ke en,
+A; ndt, Pre ston, Chapin, Lamb & Ke en,
 lune.
 Shell Chemical Corporation........ ere
 .
-Agency--J. Walter Thompson Company
+Agency, J. Walter Thompson Company
 I I ia ida eae al we pie ye
 ;
-Agency--Wilson, Haight, Welch & Grover, Ine.
+Agency, Wilson, Haight, Welch & Grover, Ine.
 Sweet's Catalog Service................
-Agency--The Schuyler Hopper Company
+Agency, The Schuyler Hopper Company
 Textileather Div. of The General Tire & Rubber Co.
-Agency--D'Arcy Advertising Company
+Agency, D'Arcy Advertising Company
 United States Rubber Company (Royalite Div.)
-Agency--Fletcher D. Richards, Ine.
+Agency, Fletcher D. Richards, Ine.
 Coming in the February issue of
 New patterns for the New Haven
 A complete and colorful presentation of the
@@ -9243,7 +9247,7 @@ Ff
 i
 J
 Positions Wanted
-INDUSTRIAL Desicner--Capable with thorough knowledge of materials and processes. Successful experience in styling, engineering
+INDUSTRIAL Desicner, Capable with thorough knowledge of materials and processes. Successful experience in styling, engineering
 Desires
 and production.
 Supervisory or administrative ability.
@@ -9253,18 +9257,18 @@ Box
 INDUSTRIAL DesiGn, 18 E. 50th St., N.
 Help Wanted
 DesiGN
-Feper--A
+Feper, A
 personalized placement service for top level architects, designers,
 engineers, draftsmen, interior decorators, and home furnishing
 personnel.
 a confidential and professional manner. Interviews by appointment. 58 Park Ave., N. Y
 Selective contacts arranged in
 Hevten Hutcuins Personne
-Acency--Specialist Industrial, Architectural, Interior Design; Decorative Arts, Trades, Home Furnishings. Helen Hutchins' long association with a leading industrial
+Acency, Specialist Industrial, Architectural, Interior Design; Decorative Arts, Trades, Home Furnishings. Helen Hutchins' long association with a leading industrial
 design organization insures intelligent and individualized screening of all types of personnel for industrial designers. 767 LexingInterviews by appointment
 ton
 Ave., New York 21.
-INDUSTRIAL Desicners--We need designers who can produce and
+INDUSTRIAL Desicners, We need designers who can produce and
 grow with our well established office. Many opportunities ava lable to the right men. Excellent salaries. Write for interview.
 All
 applications held in strict confidence.
@@ -9315,7 +9319,7 @@ Attention: William A. Richards
 creative
 versatility
 ability and
-INDUSTRIAL DesiGNer--We are searching for an experienced designer
+INDUSTRIAL DesiGNer, We are searching for an experienced designer
 who possesses
 has been
 demonstrated by success in diversified field of product design.
@@ -9333,6 +9337,7 @@ that
 to
 a
 ware 7-2886
+Desi.N PARTNER WANTED, Free-lance industrial designer, 31, located
 in
 Y., seeks person in similar position, interested in joining
 St., N.
@@ -9374,10 +9379,10 @@ receive
 Bloomfield Hills.
 Mict
 It costs each American this many pennies a year
-for the United Nations--
+for the United Nations,
 World War IT cost each American
 almost 1000 times that much a year!
-This is the 10th Anniversary of the UN -- the
+This is the 10th Anniversary of the UN, the
 10th Anniversary of man's first completely
 organized search for peace
 Nobody has ever said that they were sure the United
@@ -9392,7 +9397,7 @@ people. In fact, a recent survey shows that only 7% of
 the American people are for quitting the United Nations.
 The rest believe, and rightfully so, that we can never find
 . unless we work for it.
-lasting peace unless we look for it .
+lasting peace unless we look for it.
 Above, you counted 54 pennies. That's what the UN
 costs each American per year. Look at just a few of the
 things that your 54¢ buys:
@@ -9413,9 +9418,9 @@ The UN's Food and Agriculture Organization
 helped farmers in Iran locate 50 new wells for
 irrigation,
 By attacking some of the underlying causes of war
---hunger, poverty and disease--the United Nations is helping prevent war. At every opportunity, support the United
+, hunger, poverty and disease, the United Nations is helping prevent war. At every opportunity, support the United
 Nations. You support it best by knowing what it's doing
---and by letting others know what it's doing. A better
+, and by letting others know what it's doing. A better
 understanding of the United Nations means a better chance
 of peace for the world!
 The United Nations works for you
@@ -9427,7 +9432,7 @@ liy by the Secretary of State
 816 21st St., N. W., Washington 6, D. C.
 For Your Calendar
 A distinguished Design Executive interprets the expanding
-role of design in industry ... how form, technique, and appearance have emerged as major factors in volume manufacturing and marketing.
+role of design in industry... how form, technique, and appearance have emerged as major factors in volume manufacturing and marketing.
 Through February 2). Built in Latin America. Museum of
 | Modern Art, New York.
 January 5-18. Winter Furniture Market. Waters and Exhibitors Buildings, Grand Rapids.
@@ -9495,7 +9500,7 @@ Libbey-Owens:Ford Glass Company
 Toledo, Ohio
 INDUSTRIAL DESIGN e.plores and reports every
 area of product development. Whether for materials
-or techniques, design innovations or trends--management and design executives, such as Mr. Doner,
+or techniques, design innovations or trends, management and design executives, such as Mr. Doner,
 turn to this single professional magazine concerned
 with total design.
 whi TNEY PUBLICATIONS
@@ -9541,7 +9546,7 @@ A. B. Boyd Co.
 SEATTLE * PORTLAND
 Tail Light Lens
 Refrigerator Nameplate
-Plexiglas ...the distinctive touch for fine
+Plexiglas...the distinctive touch for fine
 products
 Molded parts like those shown above combine
 functional value with gleaming beauty because

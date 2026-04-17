@@ -1,15 +1,14 @@
 Technical Communication Quarterly
-ISSN: 1057-2252 (Print) 1542-7625 (Online) Journal homepage: www.tandfonline.com/journals/htcq20
 Design for a Better World: Meaningful, Inclusive,
 and Humane
 by Donald Norman, Cambridge, MA, MIT Press, 2023, 320 pp., $29.95
 (hardcover), $29.95 (ebook), ISBN-13 978-0262548304. Publisher webpage:
-https://mitpress.mit.edu/9780262548304/design-for-a-better-world/
+
 Michael J. Salvo
 To cite this article: Michael J. Salvo (2025) Design for a Better World: Meaningful,
 Inclusive, and Humane, Technical Communication Quarterly, 34:2, 294-299, DOI:
 10.1080/10572252.2025.2450479
-To link to this article: https://doi.org/10.1080/10572252.2025.2450479
+To link to this article:
 Published online: 07 Jan 2025.
 Submit your article to this journal
 Article views: 168
@@ -17,25 +16,25 @@ View related articles
 View Crossmark data
 Citing articles: 1 View citing articles
 Full Terms & Conditions of access and use can be found at
-https://www.tandfonline.com/action/journalInformation?journalCode=htcq20
+
 Giberson, G., Schoen, M., & Weisser, C. (Eds.). (2022). Behind the curtain of scholarly publishing: Editors in writing
 studies. University Press of Colorado.
-Itchuaqiyaq, C. U., Jones, N. N., & Sano-Franchini, J. (2023, August 12). MMU scholar list. https://www.itchuaqiyaq.
+Itchuaqiyaq, C. U., Jones, N. N., & Sano-Franchini, J. (2023, August 12). MMU scholar list.
 com/mmu-bibliography
 Itchuaqiyaq, C. U., & Walton, R. (2021). Reviewer as activist: Understanding academic review through conocimiento.
-Rhetoric Review, 40(4), 378-394. https://doi.org/10.1080/07350198.2021.1963040
+Rhetoric Review, 40(4), 378-394.
 Söderlund, L., & Wells, J. (2019). A study of the practices and responsibilities of scholarly peer review in rhetoric and
-composition. College Composition and Communication, 71(1), 117-144. https://doi.org/10.58680/ccc201930297
+composition. College Composition and Communication, 71(1), 117-144.
 Stevens, H. L. (2024). Dismantling barriers to publishing: Identifying types of negative review experiences and strategies for
-mitigating them. Utah State University. https://doi.org/10.26076/a309-5a45
-Tham, J. (2023, November 25). Compiled journals. https://jasontham.com/journals/
+mitigating them. Utah State University.
+Tham, J. (2023, November 25). Compiled journals.
 Rosanna M. Vail
 Texas Tech University
-http://orcid.org/0000-0002-4311-7861
+
 rvail@ttu.edu
-https://doi.org/10.1080/10572252.2024.2449370
+
 Design for a Better World: Meaningful, Inclusive, and Humane, by Donald Norman,
-Cambridge, MA, MIT Press, 2023, 320 pp., $29.95 (hardcover), $29.95 (ebook), ISBN-13 9780262548304. Publisher webpage: https://mitpress.mit.edu/9780262548304/design-for-a-bet
+Cambridge, MA, MIT Press, 2023, 320 pp., $29.95 (hardcover), $29.95 (ebook), ISBN-13 9780262548304. Publisher webpage:
 ter-world/
 Summary
 In Design for a Better World: Meaningful, Inclusive, and Humane, Donald Norman argues that design
@@ -112,7 +111,7 @@ technorhetoricians, a revealing debate emerged. For instance, one engineering st
 recited π to 30 decimal places, while a technorhetorician referenced a historical moment when Indiana
 attempted to legislate π as "3." This discussion quickly moved beyond mathematics, touching on the
 philosophical implications of truth and the contexts in which precision is necessary. The discussion
-revolved around whether mathematics is discovered or invented: a useful exercise but not , ultimately,
+revolved around whether mathematics is discovered or invented: a useful exercise but not, ultimately,
 particularly productive.
 This exercise echoed Norman's mission: to encourage designers to view knowledge as contextdependent, a concept crucial for creating products that genuinely serve human needs. The experience
 in my classroom underscored Norman's call for designers to consider the cultural and emotional
@@ -237,5 +236,3 @@ Snow, C. P. (1959/2012). The two cultures (Reissue ed.). Cambridge University Pr
 salvo@purdue.edu
 Michael J. Salvo
 Purdue University
-http://orcid.org/0009-0002-4366-1303
-https://doi.org/10.1080/10572252.2025.2450479

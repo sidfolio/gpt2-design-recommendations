@@ -1,10 +1,7 @@
-﻿The Project Gutenberg eBook of Art-Studies from Nature, as Applied to Design
-
 This eBook is for the use of anyone anywhere in the United States and
 most other parts of the world at no cost and with almost no restrictions
 whatsoever. You may copy it, give it away or re-use it under the terms
-of the Project Gutenberg License included with this eBook or online
-at www.gutenberg.org. If you are not located in the United States,
+at If you are not located in the United States,
 you will have to check the laws of the country where you are located
 before using this eBook.
 
@@ -21,14 +18,11 @@ Most recently updated: October 23, 2024
 
 Language: English
 
-Other information and formats: www.gutenberg.org/ebooks/53624
+Other information and formats:
 
 Credits: Produced by Chuck Greif and the Online Distributed
-Proofreading Team at http://www.pgdp.net (This file was
+Proofreading Team at (This file was
 produced from images available at The Internet Archive)
-
-
-*** START OF THE PROJECT GUTENBERG EBOOK ART-STUDIES FROM NATURE, AS APPLIED TO DESIGN ***
 
 
 As applied to Design:
@@ -53,7 +47,7 @@ beauty, loveliest suggestions of colour, forms of infinite grace. A
 delight in the study of Nature, a desire to realise something of its
 grandeur, is a source of unbounded pleasure to its possessor, for to him
 no walk can be a weariness, no season of the year dreary, no soil so
-sterile as to be barren of interest:--
+sterile as to be barren of interest:,
 
 "The meanest flow'ret of the vale,
 The simplest note that swells the gale,
@@ -94,16 +88,16 @@ can be too petty for regard, nothing that the Creator has pronounced
 "very good" too insignificant for notice; for in Nature beauty is
 scattered with a lavish hand, and the fungus that passes through all the
 stages of its existence during a summer's night, and the snow-flake
-still more transient in its duration--
+still more transient in its duration,
 
 "Frail, but a work divine:
 Made so fairily well,
 So exquisitely minute,
-A miracle of design"--
+A miracle of design",
 
 have a charm of their own no less than the higher forms, while to give
 but one other example from the many that present themselves, the
-_Foraminifera_--animal remains met with in chalk cliffs--though only
+_Foraminifera_, animal remains met with in chalk cliffs, though only
 visible with high microscopic power, have the curves of their shells as
 graceful, designs as varied, markings as intricate, as perhaps any other
 natural objects whatsoever. We therefore appreciate the quaint fancy,
@@ -111,8 +105,8 @@ the studied thought of the designer who in some old glass that we have
 noticed at Ockham Church, in Surrey, while making some of his quarry
 designs of columbine, rose, and other lovely forms, chose for one of
 them a little fungus surrounded by cup moss, and springing from the
-turf; frail creatures of a day, meet emblems--like the withering grass,
-the fading flower--of the short estate of man, the transience of all
+turf; frail creatures of a day, meet emblems, like the withering grass,
+the fading flower, of the short estate of man, the transience of all
 his glory.
 
 In the endeavour to suggest something of these humbler types of beauty
@@ -177,7 +171,7 @@ that in Nature the rule seems to be that the lower forms shall be
 multi-symmetrical, made up of several similar parts, while the higher
 forms of life are bi-symmetrical: thus in the first class we get snow
 crystals, sea-anemones, star-fishes; and in the second, the more
-advanced forms of animal life--insects, birds, quadrupeds, and man
+advanced forms of animal life, insects, birds, quadrupeds, and man
 himself. There are numerous exceptions, however, to this: thus we have
 flowers multi-symmetrical, and their leaves only alike in their halves,
 though undoubtedly the flower, in view of its functions in vegetable
@@ -186,11 +180,11 @@ considered lower in the scale of creation than the leaf. The charm
 produced by the mere repetition of parts may be well seen in the
 kaleidoscope, where a series of irregular pieces of glass develop into
 various ornamental forms, owing to their symmetrical arrangement and
-radiation from one centre--an effect still more clearly and beautifully
+radiation from one centre, an effect still more clearly and beautifully
 seen in the crystals of snow, where the unit is itself of pleasing form.
 
 The influence of geometry upon design has in almost all periods of art
-been very marked--in some styles, as the Early English Gothic, and the
+been very marked, in some styles, as the Early English Gothic, and the
 Italian of the thirteenth century, much more so than in others; but in
 no style is it altogether ignored. Whether we study the examples of
 decorative art produced in our midst, the result of modern skill; or
@@ -202,8 +196,8 @@ that amidst much that is very marked and distinctive in comparing one
 period with another, or the handiwork of one race or nation with
 another, this one great principle of the adaptation of geometry to
 ornament is exhibited more or less prominently in all. Where a sense of
-flatness is desirable, as in designs for floor-coverings--as mosaic,
-tile-work, carpeting, &c.--the use of geometrical forms appears
+flatness is desirable, as in designs for floor-coverings, as mosaic,
+tile-work, carpeting, &c., the use of geometrical forms appears
 especially appropriate, since the feeling of flatness is easily
 obtainable, and yet, accompanying this essential feature, almost any
 degree of complexity and richness of effect. These remarks upon the use
@@ -215,7 +209,7 @@ forms, those based on animal or vegetable life. In a fourteenth-century
 diaper the part we admire is not the geometric basis of the design, but
 the delicate filling in of oak or maple, buttercup or ivy, though we
 unconsciously admire this the more on account of the enclosing straight
-lines--lines that we should at once miss if they were removed as
+lines, lines that we should at once miss if they were removed as
 superfluous.
 
 The fourth essay of our series deals with the suggestive ornamental
@@ -258,14 +252,14 @@ their use in the ornament of the past; and generally to add such details
 as may directly or indirectly tend to create an interest in the plant in
 question. We find, on looking back at the past history and practice of
 ornamental art, in the midst of many marked differences of style, one
-principle very generally observed--the use in the ornament of any given
+principle very generally observed, the use in the ornament of any given
 country of the plants familiar to the people. Hence, the Egyptians
 exclusively used in their ornament the plants of their own land; we see
 the palm branch, the papyrus, and the beautiful lily of the Nile
 constantly recurring. We find the Greeks and Romans employing the
 acanthus, olive, and vine; the Japanese, the light and graceful bamboo;
-and in our own Gothic styles and those of the Continent--French, German,
-or Spanish--we meet with more or less conventionalised representations
+and in our own Gothic styles and those of the Continent, French, German,
+or Spanish, we meet with more or less conventionalised representations
 in the carvings, paintings, illuminations, fabrics for dress, hangings,
 &c., of the familiar forms of our hedgerows, streams, and meadows, such
 as the wild rose, oak, maple, iris, buttercup, and many others. It is
@@ -286,7 +280,7 @@ revival going on around us.
 Botany, or the study of plants (Gr. _botane_, a plant), is capable of
 many subdivisions: thus we have one department which, from its dealing
 with the vital functions of the plant, we term physiology (Gr. _physis_,
-nature--_logos_, science); another which, from its more especially
+nature, _logos_, science); another which, from its more especially
 dealing with the organization and structure of the plant, is called
 organography, or structural botany; while a third great division,
 systematic botany, derives its name from its teaching how the
@@ -340,7 +334,7 @@ year, and many other disturbing causes.
 The following books are thus referred to, the illustrations in them
 being of a trustworthy character. After the name of each book is the
 abbreviation used in the present work when it is necessary to quote
-it:--
+it:,
 
 The Flora Londinensis of Curtis. First Edition F. L.
 Medical Botany. Woodville. First Edition M. B.
@@ -373,7 +367,7 @@ In the introduction of vegetable growth into any ornamental composition,
 we must be careful to remember that what is wanted is not so much a
 direct imitation of nature, which after all can only be faulty at the
 best, as a due adaptation of the natural form to the purpose of our
-design--a recognition of the impossibility of a close copy of nature,
+design, a recognition of the impossibility of a close copy of nature,
 together with a feeling of its undesirableness even if it could be
 accomplished. Our representations must therefore be more or less
 conventional: in a flower-painting we naturally expect to see a direct
@@ -383,7 +377,7 @@ offends us.
 "In the multitude of counsellors there is safety;" we will, therefore,
 here quote some few passages from the works of those whom we think we
 can all agree are entitled to speak with authority and to be heard with
-respect. Ruskin, in speaking on this subject, says,--"All noble
+respect. Ruskin, in speaking on this subject, says, "All noble
 ornamentation is the expression of man's delight in God's work;" and
 again, "Ornamentation should be natural, that is to say, should in some
 degree express or adopt the beauty of natural objects; it does not hence
@@ -404,7 +398,7 @@ imitation in the parts, as, for instance, a scroll may be composed of
 strictly natural parts, but as no plant would grow in an exactly spiral
 direction, the scroll form constitutes the ornamental or conventional
 arrangement; we may, however, have conventionalism of details as well as
-conventionalism of arrangement." Hudson says,--"There is a great
+conventionalism of arrangement." Hudson says, "There is a great
 difference between the terms applied and adapted; they, in fact, express
 the wrong and the right use of vegetable forms. All natural forms
 require certain modifications to adapt them for other than their own
@@ -416,7 +410,7 @@ of the term than writing is itself literature. Vegetable nature treated
 conventionally will not be found to be far removed from truth, but will
 be merely a natural form, or a series of natural forms, neither marred
 by blights nor disturbed by winds, adapted to the fulfilment of a
-special purpose, and suited to a particular position--for the most
+special purpose, and suited to a particular position, for the most
 perfect examples of what is usually termed conventionalised nature are
 those which express the intention of nature, if we may thus speak, or
 are manifestations of natural objects as undisturbed by surrounding
@@ -488,7 +482,7 @@ The ARROW-HEAD (_Sagittaria sagittifolia_), one of our most beautiful
 aquatic plants, must be so well known to our readers that any lengthened
 description of it will be superfluous. Its generic, specific, and
 English names all alike point out its leading characteristic, the
-beautiful arrow-headed shape of its leaves;--_sagitta_, Lat., an arrow.
+beautiful arrow-headed shape of its leaves;, _sagitta_, Lat., an arrow.
 The calyx and corolla are each composed of three parts, the petals being
 a brilliant white, with a pale pink irregular blotch at their bases. The
 forms of the flowers, fruit, and leaves are all equally adapted for
@@ -509,8 +503,8 @@ among the long grass and other herbage upon our hedge-banks. The plant
 will be found in flower during April and May; but from the mode of
 growth, and also from the pale green colour of the spathe surrounding
 the central organs, it is by no means conspicuous among the surrounding
-foliage. The upper portion of the central body or spadix--that part of
-it which is seen in our illustration--is generally of a dark crimson
+foliage. The upper portion of the central body or spadix, that part of
+it which is seen in our illustration, is generally of a dark crimson
 colour. The plant is far more likely to attract attention in the autumn
 and winter than during its season of flowering, as towards the close of
 the year the leaves of the arum die away, and the hedgerows also being
@@ -666,7 +660,7 @@ always courage." The borage, like the comfrey and forget-me-not, belongs
 to the order _Boraginaceæ_, and, in common with most of the species of
 that order, is marked by the gyrate or scorpoid arrangement of its
 flowers, the stem being coiled round like the mainspring of a watch. It
-may be met with occasionally in the ornament of the past--its large and
+may be met with occasionally in the ornament of the past, its large and
 striking-looking stellate (Latin, _stella_, a star) flowers, and the
 general growth of the plant, being admirably adapted to the purposes of
 design. As an example we may instance the MS. Hours of Henry VII. in the
@@ -675,9 +669,9 @@ one of the pages. Drawings of this plant will be found in E. B. 1114; M.
 B. 217; T. N. O. 98; and P. F. 36.
 
 In studying the application of natural vegetable forms to the various
-requirements of ornamental art--such, for instance, as the employment of
+requirements of ornamental art, such, for instance, as the employment of
 bold, vigorous plants to stone or wood carving, and the more graceful
-and delicate growths to such fabrics as muslin and lace--we speedily
+and delicate growths to such fabrics as muslin and lace, we speedily
 find that in some cases we are unable to treat the whole of the plant we
 have selected for our purpose, owing to the limitations placed upon us
 by the requirements of the work, the exigencies of manufacture, or the
@@ -744,12 +738,12 @@ heraldically; such, for example, are the rose, the shamrock, the broom,
 and the thistle. BROOM (_Sarothamnus scoparius_) is thus used as the
 badge of the Scottish clan Forbes, and, as all readers of history will
 remember, was also chosen as the device of the Plantagenets. A very good
-example of its use in past art--though scarcely, from its being found in
-a Tudor monument, having any heraldic meaning--will be seen in a glass
+example of its use in past art, though scarcely, from its being found in
+a Tudor monument, having any heraldic meaning, will be seen in a glass
 verbs, signifying a shrub, and to sweep. The English name has the same
 force of meaning. In an old work we have consulted, the author deems it
 useless to go into a long account of the plant, so well known was it in
-his time from this domestic use:--"To spend time in writing a
+his time from this domestic use:, "To spend time in writing a
 description hereof is altogether needless, it being so generally used by
 all the good housewives almost throughout this land to sweep their
 houses with, and, therefore, very well known to all sorts of people."
@@ -1058,7 +1052,7 @@ Well by reason men it call maie
 The Daisie, or else the Eye of the Daie."
 
 In France it is called _Marguerite_, from Lat. _margarita_, a
-pearl,--hence ladies of gentle birth, of that name, frequently chose it
+pearl, hence ladies of gentle birth, of that name, frequently chose it
 in the days of chivalry as their device. It may be seen carved in stone
 on the gateway of St. John's College, Cambridge, founded by Margaret,
 Countess of Richmond. It also occurs in carvings at Cubberley,
@@ -1085,7 +1079,7 @@ of country roads, blooming freely from April to October. Illustrations
 may be seen in E. B. 772; F. L. vol. i. 62; T. N. O. 76; P. F. 63.
 
 The DOG-ROSE (_Rosa canina_). This is one of the commonest of our
-numerous species of English wild rose--a family which, like the
+numerous species of English wild rose, a family which, like the
 brambles, willows, and others, has by some botanists been cut up into
 several species from more or less obvious botanical marks, frequently of
 a nature, however, which subjects them to be by other observers
@@ -1127,7 +1121,7 @@ heraldic use of the rose are very numerous; it may merely suffice to
 mention Hampton Court and Henry VII.'s Chapel at Westminster as
 abounding in illustrations. In the church at Hawton, Nottinghamshire, in
 a sculptured representation of the Resurrection, there is as a
-background a very elaborate and beautiful diaper of the rose--its
+background a very elaborate and beautiful diaper of the rose, its
 leaves, flowers, and buds being all employed; this, as the Rose of
 Sharon, may be considered as introduced in a symbolic sense, though we
 must here mention that the plant ordinarily known as the Rose of Sharon
@@ -1197,10 +1191,10 @@ hemlock, the water-dropwort, and the present plant. With very few
 exceptions, the flowers of the whole of the plants of this order are
 either white or yellow. The fool's parsley is so called from a slight
 resemblance which the plant bears to the common parsley of the
-kitchen-garden. Though the differences are not difficult to detect--the
+kitchen-garden. Though the differences are not difficult to detect, the
 flowers, for instance, of the fool's parsley being white, and those of
 garden-parsley yellow; the leaves of the first giving a disagreeable
-odour when bruised, and those of the second a rich aromatic scent--the
+odour when bruised, and those of the second a rich aromatic scent, the
 want of a little circumspection has frequently led to serious and even
 fatal results. The plant is the more dangerous from its being rarely met
 with except on cultivated ground. The generic name, _Æthusa_, is given
@@ -1258,7 +1252,7 @@ with which we are acquainted in the ornament of the past are in a small
 spandrel in one of the doorways at Rheims Cathedral, and on some of the
 flooring tiles from the ruins of the Abbey of Chertsey, Surrey. In the
 latter case the leaves are four in number, in a cruciform arrangement
-within a quatrefoil--a very simple yet true and effective treatment of
+within a quatrefoil, a very simple yet true and effective treatment of
 the plant; for as the leaves grow, as we have already mentioned, in
 pairs, and as each pair of leaves is placed upon the stem at right
 angles to the pairs immediately above and beneath it, the effect
@@ -1324,7 +1318,7 @@ that hath beene said shall suffice for hedge-nuts." The smaller twigs of
 the hazel afford an excellent charcoal for artistic purposes, and the
 long straight shoots, thrown up with such rapidity and vigour, are
 largely employed in the manufacture of the crates in which earthenware
-is packed--a use for which their size and flexibility combined with
+is packed, a use for which their size and flexibility combined with
 great strength admirably fit them, as the rods, when the wood is still
 green, may be bent almost double before they will give way. There is a
 pleasing appropriateness in its English name, hazel-nut, derived from
@@ -1335,7 +1329,7 @@ scales of the involucre. The generic name also, _Corylus_, refers to
 this peculiarity of growth, being derived from a Greek word signifying a
 covering for the head. The natural order to which the hazel belongs
 includes several trees of great value to man, either on account of their
-timber or their fruit--such, for example, as the beech, Spanish
+timber or their fruit, such, for example, as the beech, Spanish
 chestnut, and the oak; and in the olden time, when a belief in the use
 of the divining-rod, as an indicator of subterranean springs, was
 common, the mystic virtue was sought in the forked twigs of the hazel.
@@ -1354,7 +1348,7 @@ absurd, some appear to have ventured to doubt the efficacy of the
 medicine, bringing down upon themselves the scathing rebuke of the
 faculty, as we find in the following extract from an old medical work,
 where, after the setting forth of the benefits to be derived from the
-use of the hazel as a remedial agent, he goes on to say:--"And if this
+use of the hazel as a remedial agent, he goes on to say:, "And if this
 be true, as it is, then why should the vulgar so familiarly affirm that
 eating nuts causeth shortness of breath? than which nothing is falser.
 For how can that which strengthens the lungs cause shortness of breath?
@@ -1373,9 +1367,9 @@ hard, and will take a high polish; the generic name, _Cratægus_, from a
 Greek word signifying strength, being an allusion to this characteristic
 of the plant. Its use as a hedgerow plant in England dates, according to
 Sowerby, from the time of the Romans, and of this there can be but
-little doubt, as its most common name--hawthorn--is, literally,
+little doubt, as its most common name, hawthorn, is, literally,
 the hedge-thorn, from the Saxon word _hage_. The second
-name--white-thorn--has been given to it in contradistinction to the
+name, white-thorn, has been given to it in contradistinction to the
 black-thorn (_Prunus spinosa_), a somewhat similar, and, in a wild
 state, almost equally common plant; the
 
@@ -1397,7 +1391,7 @@ generally of a deep crimson colour, are sometimes of an intensely golden
 yellow. An old writer, Culpepper, in his "British Herbal," a treatise
 partly astrological and partly medicinal, having first stated that the
 plant is under the dominion of Mars, thus defines the medicinal
-properties of the hawthorn:--"The seeds in the berries, beaten to
+properties of the hawthorn:, "The seeds in the berries, beaten to
 powder, being drank in wine, are held singular good against the dropsy.
 The seed, cleared from the down, bruised and boiled in wine, and drank,
 is good for inward tormenting pains. If cloths and sponges be wet in the
@@ -1472,7 +1466,7 @@ F. 27; G. O. 95. The holly is indigenous to most parts of Europe. Its
 influence may be traced in the names of several places, as for example
 Holmwood, near Dorking; the holly by old writers being also termed Holm
 and Hulver. Though ordinarily met with as a hedgerow shrub, it will, if
-allowed to grow, attain to no inconsiderable height--often thirty to
+allowed to grow, attain to no inconsiderable height, often thirty to
 forty feet; while a particularly fine specimen at Claremont, in Surrey,
 is a little over eighty feet high, and has a trunk six feet in
 circumference. The growth is very slow, the timber close-grained and
@@ -1506,7 +1500,7 @@ with this curious result. The holly may also sometimes be met with
 having variegated leaves, the normal dark glossy green being blotched
 with a clear yellow or white. The lower leaves of the tree are edged
 with sharp spines, while the upper branches have the foliage quite free
-from these:--
+from these:,
 
 "Below, a circling fence, its leaves are seen
 Wrinkled and keen;
@@ -1658,7 +1652,7 @@ berries introduced with the leaves (in every case the leaf having five
 points) in a hollow moulding in the cloisters at Burgos in a
 particularly beautiful manner; and in Paris on one of the capitals of
 the Sainte Chapelle, and again in a similar position in the chancel of
-Notre Dame--the first of these being twelfth-century work, and curious
+Notre Dame, the first of these being twelfth-century work, and curious
 from the very acute form of leaf employed; the second dating from the
 fourteenth century. A very good English example may be seen in a
 spandrel in the Chapter-house, Southwell. In ancient art we find the
@@ -1735,7 +1729,7 @@ _campestre_, refers to the localities in which the plant may be found,
 the open fields; while the generic name, _Acer_, sharp or hard, in
 Celtic _ac_, has been bestowed upon it from the toughness of the wood.
 It was extensively used by the ancient Britons in the fabrication of
-weapons of war--spikes, spears, and lance handles. The English name
+weapons of war, spikes, spears, and lance handles. The English name
 evidently descends from the Saxon _mapul-dre_. We thus in these few
 words, _Acer campestre_, the maple, learn where the plant is to be
 found; one of its striking features, the hardness of the wood; and also,
@@ -1789,7 +1783,7 @@ Bristol Cathedral. The natural growth will be found portrayed in M. B.
 and its association with Christmas, seem features that render a
 knowledge of it desirable to the ornamentist. It appears to us a plant
 capable of very extensive use in the various developments of decorative
-art. We need only mention a few--the backs of playing-cards,
+art. We need only mention a few, the backs of playing-cards,
 earthenware, muslins, chintzes, wall-papers. Many other uses will, no
 doubt, readily suggest themselves to our readers.
 
@@ -1813,7 +1807,7 @@ trees every year, its use in medicine, the bark being a powerful
 astringent, and an infusion from the galls so frequently found upon the
 oak being an excellent antidote in cases of poisoning by the tartrate of
 antimony, are all points of interest or utility in connection with it.
-It has also been one of the favourite trees of the poets--Dryden, Pope,
+It has also been one of the favourite trees of the poets, Dryden, Pope,
 Cowper, Wordsworth, and many others, having referred to it in their
 writings; while to the artist the rugged majesty and vigour of the
 branches in winter, the brilliant bronze red of the early spring
@@ -1860,7 +1854,7 @@ at Fulbourne and Waterbeach Churches, in Cambridgeshire; and as a
 carving at the arch-springing at Southwell Minster, Nottinghamshire. On
 the Continent, in Burgos Cathedral, we meet with several exceedingly
 beautiful carvings of the maple, plane, vine, and many other
-plants--among them a square panel filled with oak, and a very graceful
+plants, among them a square panel filled with oak, and a very graceful
 running band of leaves and acorns round the tomb of Don Juan II.; and in
 Paris, in the Sainte Chapelle, we also find a hollow moulding filled
 with running oak foliage. In the South Kensington Museum many excellent
@@ -1872,7 +1866,7 @@ examples, of heraldic significance as the badge of the Dukes of Urbino.
 Representations of the natural growth of the oak may be seen in E. B.
 
 OX-EYE DAISY (_Chrysanthemum leucanthemum_). The impressions we at once
-derive on seeing the natural plant are--first, the size and brilliant
+derive on seeing the natural plant are, first, the size and brilliant
 star-like character of the flowers, as we view it growing amidst the
 long grass; secondly, the beautiful contrast of form, colour, and light
 and shade between the deep yellow, convex central portion and the
@@ -1896,7 +1890,7 @@ garden chrysanthemum is a Japanese allied species, considerably modified
 by cultivation. It may be seen painted on Japanese plates, screens, &c.
 So far as we are aware, the ox-eye seems to have been but little used in
 ornamental art, the following examples being the only cases of its
-occurrence with which we are acquainted:--On a label termination to one
+occurrence with which we are acquainted:, On a label termination to one
 of the windows in the presbytery, Winchester, where we find the flower
 in the centre of the boss very clearly and unmistakably rendered, but
 surrounded by the ordinary type of leaf of the Early English Gothic
@@ -1907,11 +1901,11 @@ Righteousness, the true Light of the world; again met with in the
 celebrated MS., "The Hours of Anne of Brittany," now in the
 _Bibliothèque du Roi_, Paris. This illumination dates from the close of
 the fifteenth century, the flowers introduced being very naturalistic in
-character, and with their shadows thrown upon a golden ground--a marked
+character, and with their shadows thrown upon a golden ground, a marked
 characteristic of the illumination of that time. It also occurs in a
 missal in the Library of the Arsenal, Paris, where, on a golden ground
 similar to that last cited, detached flowers are scattered over the
-borders--the pea, iris, heartsease, and many others being represented,
+borders, the pea, iris, heartsease, and many others being represented,
 and among them the ox-eye daisy. Drawings of the natural plant will be
 found in S. B. 158; E. B. 714; P. F. 42.
 
@@ -2114,7 +2108,7 @@ with in flower; many of these, as the dog-rose, blackberry, white
 bryony, comfrey, mallow, hawthorn, and silver-weed, being excellent for
 carving; while the bladder campion, forget-me-not, meadow cranesbill,
 ground-ivy, meadow vetchling, cinquefoil, oxalis, and honeysuckle, would
-be valuable for lighter work--muslins, papers, or lace. We cannot doubt
+be valuable for lighter work, muslins, papers, or lace. We cannot doubt
 that the interest thus evolved from a direct study of nature would be a
 growing one; that not only would the actual result in art-work be the
 better for it, but also that the enjoyment derived from the study would
@@ -2123,12 +2117,12 @@ have not yet experienced it can realise.
 
 "Happy is he who lives to understand,
 Not human nature only, but explores
-All natures--to the end that he may find
+All natures, to the end that he may find
 The law that governs each; and where begins
 The union, the partition where, that makes
 Kind and degree, among all visible beings;
 The constitutions, powers, and faculties,
-Which they inherit--cannot step beyond,
+Which they inherit, cannot step beyond,
 And cannot fall beneath; that do assign
 To every class its station and its office,
 Through all the mighty commonwealth of things;
@@ -2142,7 +2136,7 @@ It teaches less to love than to adore:
 If that be not indeed the highest love."
 
 
-As in the world of human life, so in the world of nature--from the
+As in the world of human life, so in the world of nature, from the
 humblest and meekest the greatest lessons may be learned; and there is
 often as much worthy of admiration and study in the neglected as in the
 known and appreciated. The pure metal lies not on the surface, but the
@@ -2166,8 +2160,8 @@ Around the huge rocks the perennial fringes of olive fuci undulate in
 graceful folds among the swelling waves, and the tall tangle bows its
 pliant stem as
 
-"The ocean old,--
-Centuries old,--
+"The ocean old,
+Centuries old,
 Strong as youth, and as uncontrolled,
 Paces restless to and fro,
 Up and down the sands of gold."
@@ -2177,17 +2171,17 @@ despised. The vilest epithet the polished Roman knew was _alga projecta
 vilior_. Horace, too, wrote _alga inutilis_; and there may yet be many
 to exclaim with the Scotch professor of the last century, "Pooh, pooh,
 sir! only a bundle of sea-weeds!" But when the apostle Peter slept at
-the house of Simon the tanner he dreamt a great dream--a dream memorable
-to the end of time--a dream that was a waking truth to be set in golden
+the house of Simon the tanner he dreamt a great dream, a dream memorable
+to the end of time, a dream that was a waking truth to be set in golden
 letters, and engraven on the hearts of rich and poor, wise and
-unwise--"There is nothing common nor unclean."
+unwise, "There is nothing common nor unclean."
 
 The Chinese believe there is one word expressive of all excellence, so
 exquisite that no one can pronounce it, although it can be written and
 perceived by the eyes. That word is stamped alike on "the vile sea-weed"
-and on the lovely flower. I do not claim for both an equal rank,--the
+and on the lovely flower. I do not claim for both an equal rank, the
 cottage may be charming, and not vie with the palace; and "the pride of
-the village" may want the grace of "the ladye of high degree,"--but I do
+the village" may want the grace of "the ladye of high degree,", but I do
 claim for the neglected vegetation of the seaside an elegance of form,
 and structure, a suggestiveness of mathematical designs, a poetry of
 association and typical expression, a simplicity and modest
@@ -2204,7 +2198,7 @@ penetrates but seldom in the year, on rocks and stones, and piers and
 piles, winter or summer, from the land of gold to the Canaries, from the
 soil of the Hottentot and Caffre to the ice-bound country of the Lapp,
 from the floating meadows of the tropics to the snowy regions of the
-poles--there grow the crisp sea-weeds--there may be gathered in endless
+poles, there grow the crisp sea-weeds, there may be gathered in endless
 variety the chastest patterns of simplicity. All the associations of the
 sea are grand and glorious, and the goddess of beauty came from the foam
 of its waves. In the sublime language of ancient mythology, the Ocean
@@ -2218,7 +2212,7 @@ and have the green and olive nurslings of the surge no affinity with the
 crystal phœnix that arose from their ashes in the Phœnicians'
 fire?
 
-There is a point whence life and vegetation seem to diverge--the simple
+There is a point whence life and vegetation seem to diverge, the simple
 cell; where the algæ meet the monads, and most mysterious processes and
 elaborations are carried on by means the simplest but most astounding.
 Of cell upon cell are the sea-weeds built, and by cells or spores cast
@@ -2235,7 +2229,7 @@ confervæ of our ponds are thus developed is well known; and it is not
 unusual to find loathsome pools, that were black at dawn with
 decomposing filth, covered at eve with a floating verdure rapidly and
 energetically extracting its nutriment out of the pollution, and
-liberating the gas of animal life--oxygen--into the atmosphere, in lieu
+liberating the gas of animal life, oxygen, into the atmosphere, in lieu
 of pestilential effluvia. The snow-plant, the _Protococcus nivalis_, is
 perhaps the best-known instance of the rapid development of cell-plants
 properly so called. In a few hours whole tracts of the white snow of
@@ -2251,21 +2245,21 @@ clouds.
 
 I have claimed for the sea-weeds the attractions of simplicity, and I
 claim beauty of outlines and gracefulness of forms even for the simplest
-of the simple--the cell-plants. Forms! outlines of cell-plants! Would
+of the simple, the cell-plants. Forms! outlines of cell-plants! Would
 not a single species content the naturalist? The ever-varying Hand that
 is traced in all around has touched these lowly objects with charms and
 wonders in the most exquisite modifications of form and the most
 delicate sculpture. The invisible is not the less beautiful that it is
-unseen; the physician owes much to these little things--why not the
+unseen; the physician owes much to these little things, why not the
 artist? Are there no laws of symmetry in natural objects, as there are
 of mechanics and of force? no sympathetic principles of harmony of
 colour with form, as of structure with locomotion or fixity? Even in
 these humble plants there are traces of that divine delicacy which may
-be observed and appreciated--an expression of that one word which cannot
+be observed and appreciated, an expression of that one word which cannot
 be spoken.
 
 For the present attention is confined to those forms of algæ which
-exhibit the second stage in the development of vegetation--the linking
+exhibit the second stage in the development of vegetation, the linking
 of these cells, or cell-plants, together, which is naturally effected by
 their self-division and growth, without actual separation of the parts.
 And here the transitions exhibit those almost insensible gradations
@@ -2277,9 +2271,9 @@ the means, are alike astounding, whether the monad or the cell were
 elaborated into the animal or the plant, or both were produced by a
 thought to fulfil their purposes in the economy of life. The globular
 membranous sacs or cells divide in a linear direction, and a string of
-the tiniest beads results. In the cylindrical cell--for the forms of the
+the tiniest beads results. In the cylindrical cell, for the forms of the
 cells are in themselves various, both naturally as well as by the
-exercise of mutual pressure and other influences--a transverse partition
+exercise of mutual pressure and other influences, a transverse partition
 is formed; the two ends are produced; in each of these again the same
 process is repeated, and a thread-like species is formed. Other globules
 adhere side by side, developing the membranous expansions of cellular
@@ -2306,8 +2300,8 @@ flowering plants and trees, and reach the summit of the second organic
 kingdom, where mind alone seems wanting to complete the conditions of
 life. Indeed, were it not for the perfection of all things around us, we
 might regard the formation of beautiful flowers and massive trees as
-arising from an imperfection--namely, the incomplete separation of the
-primitive cells in their self-division--and that Nature had turned the
+arising from an imperfection, namely, the incomplete separation of the
+primitive cells in their self-division, and that Nature had turned the
 hint to most admirable and wonderful account, that she had improved upon
 it, and not only joined firmly together the sides of the connected
 cells, but in many of the thread-like species had enclosed them, for
@@ -2323,11 +2317,11 @@ on floating planks drifting ashore
 
 in fleecy masses, or bearding with silky hairs the fronds of the
 sea-weeds themselves, we shall find abundant illustrations of such
-primitive types for our present purpose--that of slightly tracing some
+primitive types for our present purpose, that of slightly tracing some
 of the variations and adaptations of particular parts and organs by
 which Nature effects the beautification of the objects themselves. Nor
-as we regard these objects under the microscope--for it will require the
-high powers of that instrument to develop their minute structure--can we
+as we regard these objects under the microscope, for it will require the
+high powers of that instrument to develop their minute structure, can we
 avoid being struck with the elegance of the twistings and contortions,
 the lacings and interlacings, of even the most simple threads, as they
 congregate and combine to form those dense masses, velvety tufts, or
@@ -2336,8 +2330,8 @@ development of certain cells into spores, and the wonderful generative
 processes by which the algæ are propagated, belong, however interesting,
 more to the domains of natural history than to our present inquiry.
 Suffice it to say that, by the impregnation of the endochrome of one
-cell by that of another, the spores--or seeds, as for expressiveness
-they may here be termed--are produced by the granulation of the mixed
+cell by that of another, the spores, or seeds, as for expressiveness
+they may here be termed, are produced by the granulation of the mixed
 matter. Now, in the different aspects and conditions of these
 spore-cells arises that first divergence from the mere thread of beads
 by which Nature, while she retains the principle and object of the organ
@@ -2358,7 +2352,7 @@ leaves in the summer month of June. The rudimentary cells of its
 exquisite curved filaments are small cylinders, the spore capsules
 completely spherical, and the heterocysts subquadrate, inclining to
 oval. The colours vary in each, and are in the first of a translucent
-bluish green,--of course, therefore, the prevailing hue,--which is
+bluish green, of course, therefore, the prevailing hue, which is
 charmingly relieved by the deep brown of the second and the pale pink of
 the last.
 
@@ -2385,9 +2379,9 @@ _Magnified Transverse Section of Arthrocladia villosa._
 
 Of the few sections we have engraved as illustrations, the first is that
 of a pretty knotted sea-weed, rather rare, but still not uncommon on the
-southern coasts of our island in the summer and autumn seasons--the
+southern coasts of our island in the summer and autumn seasons, the
 _Arthrocladia villosa_. Around the tubular axis the larger rings are
-disposed,--to which circle upon circle of the smaller succeed to the
+disposed, to which circle upon circle of the smaller succeed to the
 verge of the periphery, yielding to the forms of the intermediate
 cavities in numerous appropriate shapes. In the second we have given a
 cross section of the compressed frond of the _Desmarestia ligulata_, an
@@ -2406,7 +2400,7 @@ ligulata._]
 of Fucus vesiculosus._]
 
 The third section is made across one of the spore-bearing receptacles
-which tip--as yellow warty excrescences--the flat olive fronds of the
+which tip, as yellow warty excrescences, the flat olive fronds of the
 common bladder-weed, _Fucus vesiculosus_, so common in dense meadows
 everywhere on our shores. The interior, filled with mucus, is traversed
 by a network of jointed fibres, which communicate with the spherical
@@ -2416,7 +2410,7 @@ intricate and beautiful any one can testify who has ever turned over the
 fine plates of Professor Harvey's "Phycologia Britannica," his
 admirable papers in the publications of the Smithsonian Society, or the
 noble folio volume of Postel and Ruprecht; but in these simple ones here
-given--and selected on that very account--we find Nature contriving
+given, and selected on that very account, we find Nature contriving
 elegant and pleasing devices by the mere repetition and combination of
 the circle, the hexagon, or the pentagon, and producing by such means a
 pleasing unity and richness of effect instead of a sameness or a
@@ -2424,7 +2418,7 @@ poverty. At any rate, whenever Nature does produce a beautiful object,
 we shall never be the worse for examining the principles by which she
 has worked, and it is in the least complicated that we must first hope
 to find the rudimentary laws of her beauty-building. With rule and
-compass we can excel her in accuracy--with reason, experience, and
+compass we can excel her in accuracy, with reason, experience, and
 remembrance, we can improve upon her labours in our artificial
 productions; but, notwithstanding the many exquisite objects of art
 produced by our modern jewellers, there is by far too much
@@ -2442,7 +2436,7 @@ then be found that a bronze setting would not only be more truthful,
 but more useful and chaste, than a hypocritical gilt surface, that
 reveals at every touch the baser metal beneath. And here, with these few
 words of explanation and suggestion, for the present let me leave this
-unworked vein--merely adding that the longitudinal sections are as
+unworked vein, merely adding that the longitudinal sections are as
 fanciful as the transverse, and in viewing the latter we may oftentimes
 imagine we are examining fairy ribands and laces of the most delicate
 texture.
@@ -2456,7 +2450,7 @@ studies they attain instinctively, as it were, a conceptive knowledge of
 the beautiful; they find Nature ever varying, and they find variety the
 source of beauty; they find that an object composed of lines contrasts
 pleasantly with circles; that the upraised hands of a speaker should be
-opposed by the folded arms of the listeners--the energetic by the
+opposed by the folded arms of the listeners, the energetic by the
 prostrate; and so they go on, acquiring a science by perception, of
 which the more ethereal portion has never yet been reduced to written
 rules, and is so subtle that perhaps it never will be. That designers
@@ -2464,7 +2458,7 @@ work more usually by their innate taste and their manual skill is
 evinced by the many elegant absurdities that one constantly meets.
 
 And now I would arrest the first objection that could be raised against
-the sea-weeds as objects of design--their inapplicability on the ground
+the sea-weeds as objects of design, their inapplicability on the ground
 of appropriateness. There is an appropriateness, the world will say,
 about flowers; they have a language of their own, in which they speak
 the rarest poetry; the saints of all the days of the year have their
@@ -2485,7 +2479,7 @@ attribute to the old lady who lived in the shoe? These are broad
 absurdities, although the objects themselves may be elegant and of
 costly ware: thus showing at once that the grace of natural objects is
 dependent upon the laws of mathematical form, for there is nothing in
-the subjects we have noticed to interest--no hidden allusion--and all
+the subjects we have noticed to interest, no hidden allusion, and all
 that is pleasing arises from the lines of contour. But there are more
 subtle misapplications, which ordinarily escape detection. Is it quite
 correct to bind the tendrils of the vine round the unpretending jugs
@@ -2523,7 +2517,7 @@ of the olive fuci; and the deep is the home of the red weeds, sometimes
 to be found at dead low water, and even higher on the shore, in like
 manner as algæ of vivid green are traced to depths of thirty, forty, and
 even fifty fathoms; for although the rules hold generally good, there
-are exceptions--as it is said there must be to all rules, to prevent
+are exceptions, as it is said there must be to all rules, to prevent
 their becoming axioms. Such, too, of olive, red, and green, is the
 artificial arrangement by which botanists have classified the algæ, the
 colours and characters being sufficiently associated and distinctive for
@@ -2547,13 +2541,13 @@ sea-weeds; such are no more than the bleared and withered mummies of
 Egyptian men to the fresh vigour of youth: it is while free and waving
 in the waters that we must search for the best elucidations of their
 habits and gracefulness. Years ago Ray wrote in his earnest and noble
-manner:--"Let us then consider the works of God, and observe the
+manner:, "Let us then consider the works of God, and observe the
 operations of his hands. Let us take notice of, and admire, his infinite
 wisdom and goodness in the formation of them: no creature in this
 sublunary world is capable of so doing besides man, and yet we are
 deficient herein: we content ourselves with the knowledge of the
 tongues, or a little skill in philology, or history perhaps, and
-antiquity, and neglect that which to me seems more material--I mean
+antiquity, and neglect that which to me seems more material, I mean
 natural history, and the works of creation. I do not discommend or
 derogate from those other studies; I should betray mine own ignorance
 and weakness should I do so: I only wish that _this_ might be brought
@@ -2579,7 +2573,7 @@ which all true men of science do labour, and ever have done, is the more
 rightly appreciated. The Merry Monarch's little spaniel has its collar
 of red morocco, with its silver plate, and the imprisoned songster of a
 warmer clime is confined in a pretty cage. The love of natural history
-is not the cherished taste of the poor--it is not bounded by the
+is not the cherished taste of the poor, it is not bounded by the
 circumscribed limits of the middle ranks, who find in a glass jar of
 living objects from the pond or sea a refreshing pastime from the heavy
 cares of daily bread, and a cooling relief from toil, or the feverish
@@ -2604,15 +2598,15 @@ have figured; such are mouldings, beadings, tracery, and cornices, and
 for the sculpture of mahogany and other dark woods; and in our progress
 through the more elaborate forms of sea-weeds we shall find very much to
 admire as elegant, and as applicable to manufactures and to the
-ornamentation of various objects--often of opposite purposes.
+ornamentation of various objects, often of opposite purposes.
 
 
 As one coming in a strange land for the first time, on a junction of
 many roads, finds himself bewildered, and hesitating in his choice which
 to take, being ignorant which leads to the fairest places, and not
 knowing what beauties he may miss by selecting the one or the other, so
-in displaying the attractions of sea-weeds for artistic purposes--a
-field where so little has been attempted--it is not easy to decide,
+in displaying the attractions of sea-weeds for artistic purposes, a
+field where so little has been attempted, it is not easy to decide,
 where so many courses appear to be open. It is not the difficulty of a
 beginning, for the start has been made; nor of the end, for a
 precipitate retreat has happened to more than one illustrious character;
@@ -2637,14 +2631,14 @@ the same or on different plants. They are propagated by spores, either
 developed externally, or singly, or in groups in proper conceptacles,
 each spore being enveloped in a pellucid skin called a perispore, and
 being in some cases simple, and in others ultimately dividing into two,
-four, or eight sporules. Antheridia--a term admitted as indicative only,
+four, or eight sporules. Antheridia, a term admitted as indicative only,
 and by courtesy in the case of algæ, the actual propriety of the term
-being still contested--appear in some; in others are transparent cells
+being still contested, appear in some; in others are transparent cells
 filled with orange-coloured vivacious corpuscles, possessed of free
 motion by means of vibratile cilia. The whole group is marine. If any
 take objection to the word "plants," the botanist will tell them that
 algæ have a double respiration, like their higher sisters of the
-land,--that by day they absorb carbonic-acid gas, and give out the
+land, that by day they absorb carbonic-acid gas, and give out the
 life-supporting oxygen, and that in the silent hours of the night they
 reverse the process, and emit carbonic-acid gas.
 
@@ -2658,8 +2652,8 @@ either distinctly or decisively the animal from the plant; and, as Dr.
 Lindley truly observes, "whatever errors of observation may have
 occurred, those very errors, to say nothing of the true ones, show the
 extreme difficulty, not to say impossibility, of pointing out the exact
-frontier of either kingdom." We commence our present division--and shall
-follow the like course with the others--with its higher forms, and,
+frontier of either kingdom." We commence our present division, and shall
+follow the like course with the others, with its higher forms, and,
 proceeding in descending order, shall in each conclude with those humble
 rudimentary forms in which the rigid divisions of classification are
 obliterated, and the only differences which can be assigned are, at
@@ -2667,8 +2661,8 @@ best, but little more than arbitrary.
 
 To me how welcome and how dear are the olive algals of the rocky shores!
 Born within sound of the surging waves, for ever singing "their unrhymed
-lyric lays"--from infancy to manhood living on the margin of the briny
-deep--how fresh and dear to me these much-neglected things! "What
+lyric lays", from infancy to manhood living on the margin of the briny
+deep, how fresh and dear to me these much-neglected things! "What
 pleasant visions haunt me" of childish hopes and fears; and as again I
 seem to
 
@@ -2678,7 +2672,7 @@ All my dreams come back to me."
 
 And in Fancy's realms my drooping thoughts pass on to those homeless
 wanderers over the face of the earth, for whom never more the scenes of
-their first homes will wear a charm--who, torn from all familiar ties,
+their first homes will wear a charm, who, torn from all familiar ties,
 and tossed and buffeted on the sea of life, may perish unregarded in
 some far-distant land. The surging crests of the great ocean's waves oft
 cast, to moulder on our shores, the weeds and plants of other climes. We
@@ -2687,8 +2681,8 @@ boisterous wanderings from the Azores to the eastern shores of the new
 world, across the wide Atlantic to our own boreal coasts of the old, has
 lost but little of its beauty. In the days of old adventure the matted
 cords of this charming species stopped the famous Spaniard's ships; and
-still the long and narrow floating isles of Gulf-weeds--shunned by the
-sailor--are the resting-places of myriads of crabs, and other hosts of
+still the long and narrow floating isles of Gulf-weeds, shunned by the
+sailor, are the resting-places of myriads of crabs, and other hosts of
 ocean's progenies hide and nestle in its watery bowers.
 
 But charming as the _Sargassum bacciferum_ is in its gracefulness, and
@@ -2704,13 +2698,13 @@ characteristic of the habits of the species.
 Next in the ranks, and foremost of the really British weeds, stands the
 common, but elegant, _Halidrys siliquosa_, already figured at page 110,
 distinguished from all other fuci by the compound structure of its
-air-vessels--a character peculiar to it, and to the beautiful _Fucus
+air-vessels, a character peculiar to it, and to the beautiful _Fucus
 osmundaceus_, of the western shores of North America. In the last the
 structure is slightly different, the vesicles being constricted at the
 joints like strings of beads. The air-vessels of the _Halidrys
 siliquosa_ are those pea-pod-like expansions of the frond, divided into
 chambers, which seem almost to take the place of leaves in the engraving
-(p. 110).
+.
 
 
 Intermediate between Halidrys and the true fuci is placed the genus
@@ -2763,7 +2757,7 @@ Or, if the natural history of the class were the object, one might with
 equal pleasure dwell on the marvellous exhibition of the strange
 animal-like motions of the troops of zoospores which issue from the
 thick yellow slime exuded from the ripe receptacles of the _Fucus
-serratus_--motions apparently so voluntary that it is difficult to
+serratus_, motions apparently so voluntary that it is difficult to
 consider them as concordant with mere vegetation.
 
 
@@ -2773,7 +2767,7 @@ with more elegance than our first-class ships, and in them no one will
 contend there is not a great and appropriate field for the display of
 the ornamental or decorative capabilities of sea-weeds. Here they are at
 once appropriate and reminiscent of those shores the voyagers have left
-behind--speaking to them, whilst gliding over the sea, of those lands
+behind, speaking to them, whilst gliding over the sea, of those lands
 whence they had departed, and of those other lands which they are
 seeking. Around and beneath figure-heads, as scrolls upon the bows or
 stern, bordering the panels of the cabin, and modelled to suit the
@@ -2817,7 +2811,7 @@ compression, and the spreading out of the object on a flat surface,
 gives an unnatural aspect, very different from their free condition. It
 may be well, therefore, to state that in some few experiments I have
 made I have found that pure glycerine will preserve even the more pulpy
-and plump sorts--if I may use that expressive adjective--without even
+and plump sorts, if I may use that expressive adjective, without even
 the slightest change for at least considerable periods. Some of my
 specimens have been kept in glycerine for more than eight months, and
 are as fresh in substance and in colour as when they were first
@@ -2835,12 +2829,12 @@ bright green and the want of strict attention to the natural model, are
 not so attractive as could have been desired. That sea-weeds, both
 painted or impressed upon china and earthenware, are capable of
 producing fine results, can scarcely be doubted; and although it cannot
-be written of me, as it was of an eminent statesman,--
+be written of me, as it was of an eminent statesman,
 
-"China's the passion of his soul--
+"China's the passion of his soul,
 A cup, a plate, a dish, a bowl,
 Can kindle wishes in his breast,
-Inflame with joy, or break his rest,"--
+Inflame with joy, or break his rest,",
 
 I shall not willingly give up the potter's art as intractable to my
 purpose.
@@ -2855,7 +2849,7 @@ example of its peculiar characters, which, in their pale olive-green and
 purple hues, could scarcely fail of showing to advantage on the white
 translucent ground of aluminous materials. We have plates of a
 particularly small size dedicated to the curdled produce of the
-dairy--in plain English, we have
+dairy, in plain English, we have
 
 
 cheese-plates, we have soup-tureens and vegetable-dishes, meat-plates
@@ -2905,8 +2899,8 @@ long and narrow form like that of the common tangle, I have contented
 myself with giving a figure of one of the roots, to show how applicable
 they are for art-purposes.
 
-The North American and Kamtschatkan species--the _Laminaria
-longicrucis_--has a frond as large as a table-cloth, and a stem of
+The North American and Kamtschatkan species, the _Laminaria
+longicrucis_, has a frond as large as a table-cloth, and a stem of
 proportionate length. The English species attain very frequently to six
 or eight feet, although in their native habitats they may be gathered of
 every size, and in every stage of growth; and to reduce such giants to
@@ -2941,15 +2935,15 @@ connection with its charms or its rarity, one
 
 
 member at least of the characteristic group, the _Dictyota atomaria_
-ought to be--as it really is--both rare and beautiful. The ancient
+ought to be, as it really is, both rare and beautiful. The ancient
 _nomen triviale_ of _Phasiana_ expresses well, in its allusion to the
 plumage of that handsome bird, the barred and zigzag markings caused by
-the scattering in the substance of the frond--almost as one would cast
-grains of sand or seeds by the hand--of the dark-coloured spores or
+the scattering in the substance of the frond, almost as one would cast
+grains of sand or seeds by the hand, of the dark-coloured spores or
 germs. The whole plant, too, exhibits those most delicate gradations of
 the primitive hue which are not the least remarkable characteristic of
-all sea-weeds. And in what are our designers more deficient--especially
-those employed in the decoration of our houses--than in simple and
+all sea-weeds. And in what are our designers more deficient, especially
+those employed in the decoration of our houses, than in simple and
 delicate contrasts, or more especially in those almost insensible
 gradations of colours which are so admirable in their effect, and which
 are so invariably presented to us alike in the sombre olive and in the
@@ -3001,8 +2995,8 @@ outline of this elegant family of sea-weeds.
 
 
 Oft beneath the warm and brilliant rays of summer's sun, in shallow
-skiff, I have glided on the calm and polished surface of the sea--the
-mirror of the glowing sky and heavens beyond--over the dark forests of
+skiff, I have glided on the calm and polished surface of the sea, the
+mirror of the glowing sky and heavens beyond, over the dark forests of
 tangle waving in the tide, and plucked the pellucid limpets browsing on
 their stems; and, peering down into the rugged dells below, have seen
 the star-fish crawl with sucker-arms along the rocks, where whelks drill
@@ -3012,9 +3006,9 @@ gardens of living flowers; and awkward crabs peep out from darksome
 nooks at glittering fish, then scramble sidelong back again into their
 holes.
 
-In winter, by the raging waves--when skaters swift o'er slippery ice
+In winter, by the raging waves, when skaters swift o'er slippery ice
 with rapid pace were gliding; when ears were tingling with the biting
-cold, and tender people roasting over blazing fires--I have paced along
+cold, and tender people roasting over blazing fires, I have paced along
 the congealed sands to see the shell-fish frozen hard and fast, glued to
 the rocks; and sea-weeds, crisp and rigid, recover life and elasticity
 in the flowing tide.
@@ -3023,7 +3017,7 @@ In time of spring I have hunted over the slippery meadows of our shores
 for the instinct-led travellers from the deep, coming to the shallow
 tidal zone to propagate their tribes. And in the golden season I have
 watched the sportive play, in rocky pools o'ershadowed by these graceful
-weeds, of iridescent annelide and cilia-paddled beroe--have tracked the
+weeds, of iridescent annelide and cilia-paddled beroe, have tracked the
 skipping shrimps along the silvery sands, or have patiently followed the
 _Patella vulgaris_ in its solemn march to graze upon the verdant ulvæ,
 and again returning at the change of tide to adjust its conical house
@@ -3032,7 +3026,7 @@ with stately nicety on its proper site.
 
 Snow, in the ordinary acceptation of the word, is suggestive of a soft
 flocculent matter of considerable opacity, falling in flakes, and, as
-compared with water, of little density--a foot of fresh-fallen snow
+compared with water, of little density, a foot of fresh-fallen snow
 producing but from a tenth to a twelfth part of water. Snow, however,
 does not always fall in flakes; under certain conditions of atmosphere
 and temperature it occasionally falls in groups of slender needle-like
@@ -3260,7 +3254,7 @@ attraction and corresponding area of surface.
 [Illustration: Fig. 33.]
 
 A very different order of figures are those of which Figs. 32, 33, 34,
-and 35 are types. The originals were exceedingly small--so minute,
+and 35 are types. The originals were exceedingly small, so minute,
 indeed, that the specks containing all these beauties of detail were
 almost inappreciable to the naked eye. It will readily be perceived that
 they differ greatly from the order arising out of the primitive star or
@@ -3290,7 +3284,7 @@ one of several observed during the cold weather, following upon the
 general thaw, which terminated the long-continued and severe frost of
 well defined; the prisms, on the contrary, were watery, almost rounded,
 and, as it seemed, on the verge of dissolution. The entire figure had
-the appearance of two distinct orders of formation--the prisms which
+the appearance of two distinct orders of formation, the prisms which
 belong to a very low temperature, and the spiculæ which are commonly
 formed at and about the freezing-point. Fig. 37 is another of the same
 class, and in a very intermediate state; the additions to the main radii
@@ -3352,12 +3346,12 @@ countries have constituted the truly beautiful in art.
 
 These are summed up briefly in the propositions contained in the opening
 chapter of Mr. Owen Jones's "Grammar of Ornament." We extract the
-following:--
+following:,
 
 should possess fitness, proportion, harmony, the result of all which is
 repose.
 
-"Proposition 5.--Decoration should never be purposely constructed: that
+"Proposition 5., Decoration should never be purposely constructed: that
 which is beautiful is true, that which is true is beautiful.
 
 construction.
@@ -3370,9 +3364,9 @@ contrast of the straight, the inclined, and the curved."
 
 [Illustration: Fig. 38.]
 
-Further on, from the same high authority, we receive as an axiom--"That
+Further on, from the same high authority, we receive as an axiom, "That
 there can be no perfect composition where either of the three primary
-elements is wanting--the straight, the inclined, and the curved, or
+elements is wanting, the straight, the inclined, and the curved, or
 where they are not so harmonized that the one preponderates over the
 other two." In the crystals of snow we perceive these last conditions
 are implicitly fulfilled, inasmuch as they include the varieties,
@@ -3387,7 +3381,7 @@ ratio, water crystallizing at an angle of 60°, a fact exemplified in the
 radial arms and the secondary and tertiary additions, which, always
 produced at the same angle, are characteristic of the greater number of
 these crystals. Thus they can be considered suggestive only of more
-complete designs--the centre, in fact, of a bordering or pattern-work,
+complete designs, the centre, in fact, of a bordering or pattern-work,
 to be completed round them according to the intended application, and
 with due reference to those ratios of number which are found most
 acceptable in composition.
@@ -3434,7 +3428,7 @@ monotonous according to the employment of contrasted effects or a
 limited and uniform range of colour, and is admirably illustrative of
 how the uniformity of the geometric figure may be broken up and
 destroyed, its very character changed, indeed, according to the system
-of colouring adopted--an illustration still further confirmed by a study
+of colouring adopted, an illustration still further confirmed by a study
 of the varied and evolved designs on a part of the encaustic pavement of
 the Byzantine Court at the Crystal Palace, which, described in shades of
 neutral tint throughout, upon a ground of the same colour, renders it
@@ -3473,7 +3467,7 @@ by Messrs. Minton & Co., of Stoke-upon-Trent.
 One great fault of the decorative designs of the present day is the
 want of "appropriate" ornament to the purposes in view, and the mixture
 of schools or styles of art, which characterize so many of the patterns
-commonly produced for domestic and even higher applications--a mixture
+commonly produced for domestic and even higher applications, a mixture
 too often involving the entire destruction of truth, fitness, and
 proportion, the three essential elements of beauty. In the magnificent
 work on the "Principles of Ornament," by Mr. Jones, we have an entire
@@ -3492,8 +3486,8 @@ rather with the genius of the South and the gorgeous taste of the East
 than with the less florid tone of more northern lands; and a thorough
 understanding of the conditions under which it so long assimilated with,
 and continued to constitute a dazzling feature in, the decoration of
-two, if not three, of the highest styles of architecture--the Moresque,
-Byzantine, and Arabian--is necessary to enable us to profit to the full
+two, if not three, of the highest styles of architecture, the Moresque,
+Byzantine, and Arabian, is necessary to enable us to profit to the full
 by its capabilities as an industrial agent. Nor do we forget that the
 rise of mosaic (we are speaking of its conventional varieties) was
 accompanied by, or was rather the result of, the decline of art, when
@@ -3545,7 +3539,7 @@ rendered it so perfect in itself, and in its relation to all surrounding
 things. Deprived of these bright influences of climate, we find it in
 our own country no less beautiful in itself, but wanting in a due
 harmonious relation to the tone of colour it is brought in contact with.
-To remedy this--to naturalise the art, in fact--the artist should be
+To remedy this, to naturalise the art, in fact, the artist should be
 content to trust rather to harmony of design than to chromatic effects;
 so that the eye, uncaught by a general sensation of brilliancy and
 glitter, may repose upon the quiet harmony of the design; and this
@@ -3602,7 +3596,7 @@ the introduction of the colours most commonly employed in this branch of
 manufacture.
 
 In regard to the figures of snow we have two distinct suggestive ideas
-in reference to their application,--the one, that of ingrafting them
+in reference to their application, the one, that of ingrafting them
 into different styles of ornament for their further extension into new
 forms; the other, that of their adoption to various decorative purposes
 now usurped by designs or patterns which, in part sanctioned by use, are
@@ -3620,12 +3614,12 @@ better-informed critics. In some instances his task has preceded, in
 others it has followed, that of his customers; but assuredly we do not
 now often see upon our walls the monstrous perpetrations which disgraced
 those of our childhood. If the paper-hanger will examine this collection
-of suggestions from Nature--from Nature as she exhibits only one phase
-of grace and beauty--we feel sure that he will be at once convinced that
+of suggestions from Nature, from Nature as she exhibits only one phase
+of grace and beauty, we feel sure that he will be at once convinced that
 their adoption will be of immense value to him.
 
 There is one application yet to mention, which we have reserved to this
-place as involving somewhat lengthy consideration--that of their
+place as involving somewhat lengthy consideration, that of their
 adaptation to the manufacture of earthenware and porcelain. The ungainly
 and unmeaning spots that are so often put upon plates, and the distorted
 ornament which so frequently degrades cups and saucers and jugs for
@@ -3729,7 +3723,7 @@ principles.
 It has ever been greatly against the very general adoption of
 geometrically constructed figures to the purposes of porcelain, that the
 unaided hand of the draftsman is insufficient to insure the requisite
-accuracy of outline--a difficulty which even at the present day limits
+accuracy of outline, a difficulty which even at the present day limits
 to a very great extent their employment in this department of art.
 Still, we are led to hope that the figures of snow may prove suggestive
 of a new basis on which to construct designs no less symmetrical than
@@ -3739,7 +3733,7 @@ us to hope that this difficulty before long may become less formidable,
 and that improvements in printing will enable manufacturers to repeat
 with tolerable cheapness patterns which have been confined to the more
 costly articles of luxury. Of modern applications one in particular
-occurs to us--it is that they may aid in the formation of a set of
+occurs to us, it is that they may aid in the formation of a set of
 ice-plates for the dessert or supper table. We can imagine the ground of
 the plates a clear light blue; in the centre may be the crystal,
 selecting in preference from those forms which are most crystalline and
@@ -3766,11 +3760,11 @@ Manchester. For those which are intended to clothe "the masses" there is
 usually little attempt at design. A simple form of a single colour is
 all that is sought for, and the puzzle is, how to obtain variety. Here
 is a book of patterns, no one of which has ever been used; leaf after
-leaf may be turned over, "and still find something new"--something that
+leaf may be turned over, "and still find something new", something that
 may be copied as it presents itself, something that will be suggestive.
 
 Our references have been made to but a few of the arts which may
-be--which must be--largely influenced by this power to
+be, which must be, largely influenced by this power to
 
 [Illustration: Fig. 44.]
 
@@ -3827,17 +3821,17 @@ forces which bind the atoms of matter into a mass, that a constant
 tendency is exhibited towards an arrangement which shall observe the
 utmost symmetry. In the inorganic world we have crystalline forms
 exhibiting an obedience to the most perfect geometrical laws; and in
-organic creation--from the lowly lichen to the stateliest tree, from the
-infusorial inhabitants of a drop of water up to man--we have molecule
+organic creation, from the lowly lichen to the stateliest tree, from the
+infusorial inhabitants of a drop of water up to man, we have molecule
 combining with molecule in a myriad ways, but in all of them producing
 results which charm by their adaptation to circumstances, and in the
 perfection of every organ.
 
 The efforts of man to convey to the canvas the resemblance of
-humanity--to impress, by the agency of a few colours upon his tablet, a
+humanity, to impress, by the agency of a few colours upon his tablet, a
 reflection of the mental operation as it is seen "breathing through the
 face" in love and sympathy, or disturbing the features with agony or
-sorrow--is but an exalted effort of that desire which moves the entire
+sorrow, is but an exalted effort of that desire which moves the entire
 race to copy the phenomena of Nature as they present themselves to our
 senses. It is the prevailing character, and, indeed, the distinguishing
 feature, of the human race, that it delights in imitation: the child in
@@ -3852,14 +3846,14 @@ commences to produce any of those aids to existence which are the
 earliest efforts of technical art, we still see he rudely attempts to
 copy some familiar natural form. Whether we select from Greece "those
 faultless productions whose very fragments are the despair of modern
-art," the almost breathing marbles of Phydias--whether we take the
+art," the almost breathing marbles of Phydias, whether we take the
 sun-baked pottery of ancient Egypt or of Central America, the
 "art-manufactures" of a primitive people, or those manifestations of an
 educated taste which Greece, Rome, and modern Europe afford, we shall
 find that in all alike the effort to imitate the works of Nature is the
 prevailing tendency. And, beyond this, we shall learn, too, that where
-the simple beauties of Nature have been approached--seldom have they
-been realised--the art-production has become the glory of the age and
+the simple beauties of Nature have been approached, seldom have they
+been realised, the art-production has become the glory of the age and
 the boast of the country to which it belongs. We sometimes find that
 human intellect, proud of its comparatively high achievements, quits
 that almost stern simplicity which distinguishes Nature, and aspires to
@@ -3914,8 +3908,8 @@ formations tell of the earth's mutations, and the remains which they
 hold, as histories of former ages, show that the beings which possessed
 the earth as a dwelling were as perfectly adapted to their conditions of
 existence as any living examples of creative intelligence can be. Nor
-were they wanting in beauty. A study of the cabinets of the curious--or
-of the metropolitan and many local museums--would at once carry
+were they wanting in beauty. A study of the cabinets of the curious, or
+of the metropolitan and many local museums, would at once carry
 conviction to the mind, that amidst the host of fossil remains with
 which we are now acquainted is to be found a new variety of forms
 admirably adapted, by their symmetry and general character, for the
@@ -3924,8 +3918,8 @@ purposes of ornament.
 It will be found that stored in the rocks are creations which lived and
 breathed ere yet the great mutations had occurred which give to the
 earth its present physical features. From the coral-like structures of
-the Laurentian rocks--probably the earliest evidences existing of any
-organized structure--we may pursue our studies over the infinite variety
+the Laurentian rocks, probably the earliest evidences existing of any
+organized structure, we may pursue our studies over the infinite variety
 of form which the Cambrian and the Silurian rocks preserve, until we
 arrive at that period when the Old Red Sandstone sea, teeming with life,
 washed the rock of that archipelago which has grown into the British
@@ -3961,15 +3955,15 @@ our tropical seas, is familiar to all. A large variety of molluscous
 animals of the same genera have existed through all time; and their
 remains found in the fossil state prove them to have been among the
 earliest inhabitants of the ancient ocean. In nearly all the rocks of a
-limestone character the remains of Ammonites--the ancient
-Nautilus--have been found. In the Oolite, the Lias, and the Chalk,
+limestone character the remains of Ammonites, the ancient
+Nautilus, have been found. In the Oolite, the Lias, and the Chalk,
 varieties of these elegant shells are constantly discovered, and nearly
 three hundred species have been named. From these we select a few, which
 will, we think, show that they are well adapted for ornamental purposes.
 
 [Illustration: Fig. 1.]
 
-The first we give is the _Ammonites Eudesianus_ (Fig. 1), which is found
+The first we give is the _Ammonites Eudesianus_, which is found
 in the inferior Oolite, a variety of the sandstone rocks; the specimen
 from which our illustration is taken being from the sandstone rocks of
 Caen, so well known in this country from the great quantity employed in
@@ -3986,13 +3980,13 @@ very symmetrical character to the architecture of this variety.
 
 [Illustration: Fig. 3.]
 
-The _Ammonites cristagalli_ (Fig. 3), in which we have an arrangement of
+The _Ammonites cristagalli_, in which we have an arrangement of
 the convolutions not very unlike the last-named species, differs from it
 in the disposition of those folds which form the supports of the arch of
 the shell, by which a very charming though simple character is
 obtained.
 
-The _Ammonites muticus_ (Fig. 4), found in great abundance in the marls
+The _Ammonites muticus_, found in great abundance in the marls
 of the Lias, is remarkable for the very curious arrangement of tubercles
 or spines, which are formed by the elongation of the folds of the shell.
 Notwithstanding the general defect which arises from the repetition of
@@ -4038,7 +4032,7 @@ and the waving lines by which the shells are banded.
 
 [Illustration: Fig. 6.]
 
-Among the Pectens--a class of shells common to the Sussex chalk--will
+Among the Pectens, a class of shells common to the Sussex chalk, will
 also be found a great number of forms which, although not unlike many
 modern species, differ from them in some striking features, and which,
 independently of their novelty, are so very elegant that they seem
@@ -4052,7 +4046,7 @@ favourable samples of their symmetry.
 [Illustration: Fig. 8.]
 
 The _Pecten quinquccostatus_ of Forbes, the _Janira Atava_ of D'Orbigny
-(Fig. 7), is a beautiful semicircular shell, with a regularly
+, is a beautiful semicircular shell, with a regularly
 denticulated edge, its surface being covered with fine transverse striæ.
 The woodcuts of the _Pecten_ or _Janira striatacostata_ and the _Pecten
 Dujardinii_ (Figs. 8 and 9), serve to exhibit other varieties of these
@@ -4073,7 +4067,7 @@ tubercles, and denticulated margin may be fully seen.
 In the _Cardita_ we have the same heart-shaped form, but the ornamental
 surface is in many respects different. The regular curved lines
 proceeding from the hinge of the shell, which is itself most delicately
-formed, present in the _Cardium mutonianum_ (Fig. 12), the _tuberculata_
+formed, present in the _Cardium mutonianum_, the _tuberculata_
 of Sowerby, a most pleasing arrangement of striations. The regularity of
 these, as shown in the woodcut, particularly recommends this specimen
 and others of its class as admirably adapted for ornamental purposes,
@@ -4081,7 +4075,7 @@ where very delicate and elaborate workmanship can be admitted.
 
 [Illustration: Fig. 12.]
 
-The _Opis Sabandiana_ (Fig. 13) is another of these elegant shells more
+The _Opis Sabandiana_ is another of these elegant shells more
 remarkable for the regular form of its outline than for any elaboration
 of the striæ which traverse it, in this respect standing in pleasing
 contrast with the preceding figure.
@@ -4134,8 +4128,8 @@ her more recent works, we shall find in them all that peculiar charm
 which
 
 "Can so inform
-The mind that is within us--so impress
-With quietness and beauty--and so feed
+The mind that is within us, so impress
+With quietness and beauty, and so feed
 With lofty thoughts,"
 
 that the results of that study will be the production of beautiful
@@ -4155,7 +4149,7 @@ moulded and painted on works of ornament and utensils for domestic use
 through all ages.
 
 Numerous and ever graceful as are the forms of the living vegetable
-world--and these have been extensively copied--there is a vast field
+world, and these have been extensively copied, there is a vast field
 within which diligent search will discover a great variety of plants,
 which are no less beautiful and far less common than their living
 analogues, in the bygone flora preserved so strangely in those strata
@@ -4204,7 +4198,7 @@ now form the known coal-fields, are often preserved with a delicacy
 which we could scarcely have expected from the conditions of
 putrefaction and rapid disintegration which must have gone on around
 them. And not unfrequently we have singularly beautiful remains of the
-dissected leaves of these plants (Fig. 19), this being effected
+dissected leaves of these plants, this being effected
 doubtless by the action of water on the softer portions of the leaf.
 
 [Illustration: Fig. 19.]
@@ -4214,14 +4208,14 @@ its fronds one of the most symmetrical forms to be found among this
 elegant class of plants, can scarcely be sufficiently exhibited in the
 space we are enabled to afford. It is abundant in the shales of the
 mines of Montrelais. In the same district is also found the _Neuropteris
-Heterophylla_ (Fig. 20), which is remarkable for the arrangement of its
+Heterophylla_, which is remarkable for the arrangement of its
 fleshy leaves and the regularity of its venations. It must be remembered
 that our drawing only represents one of the fronds. The grouping of the
 whole on the straight and slender stem is very beautiful.
 
 [Illustration: Fig. 20.]
 
-The _Pecopteris Whitbiensis_ (Fig. 21), which presents many differences
+The _Pecopteris Whitbiensis_, which presents many differences
 from the other forms, is copied from a specimen found in a nodule of
 argillaceous ironstone from the lower shale at Cloughton, and certainly
 it presents many points of interest.
@@ -4242,8 +4236,8 @@ the preservation of many of the beautiful markings by which the trunk
 must have been distinguished.
 
 In our selection from such as have been discovered we have given two
-striking varieties, the first the _Sigillaria elegans_ (Fig. 22), as it
-is figured by Brongniart, and the _Sigillaria Defrancii_ (Fig. 23) from
+striking varieties, the first the _Sigillaria elegans_, as it
+is figured by Brongniart, and the _Sigillaria Defrancii_ from
 St. Ambroise, both of them distinguished by the beauty of their
 markings. It will be evident upon examination that these strange
 vegetable wonders of an early world bear a relation to the recent
@@ -4256,7 +4250,7 @@ which are curious and ornamental.
 
 [Illustration: Fig. 22.]
 
-Having suggested--and we aim at nothing more--that the fossil flora
+Having suggested, and we aim at nothing more, that the fossil flora
 might furnish many tasteful ornaments to the art-manufacturer, we pass
 hastily to an equally brief and merely
 
@@ -4283,7 +4277,7 @@ graceful.
 
 [Illustration: Fig. 26.]
 
-The _Pleurodictyum problematicum_ (Fig. 26), from the ironstone bands on
+The _Pleurodictyum problematicum_, from the ironstone bands on
 the banks of the Rhine, is singularly elegant. The disposition of the
 denticulated channels presenting the appearance of a delicate bead-like
 tracery, marking out a series of leaf-shaped divisions, gives great
@@ -4293,8 +4287,8 @@ fossil. Indeed, the manner in which Serpylla dispose themselves over
 many of the corals is singularly graceful and capable of many
 applications.
 
-The following figures of the _Astræa geminata_ (Fig. 27) and the _Astræa
-rotula_ (Fig. 28), showing their external character and the radiations
+The following figures of the _Astræa geminata_ and the _Astræa
+rotula_, showing their external character and the radiations
 as exhibited in section, are only intended to display the novel and
 elegant character which prevails through an almost infinite variety of
 these coralline forms.
@@ -4339,12 +4333,12 @@ things.
 
 The elegance of these fossil remains is still further illustrated by
 the three cuts of the _Pentacrinites subangularis_, the sections of the
-_Pentacrinites dubius_, and of the _Encrinites moniliformis_ (Fig. 29).
+_Pentacrinites dubius_, and of the _Encrinites moniliformis_.
 
 [Illustration: Fig. 29.]
 
-An examination of the numerous _Cystideæ_--the class of fossils which
-are allied to the sea-urchins of our own seas--will convince any one of
+An examination of the numerous _Cystideæ_, the class of fossils which
+are allied to the sea-urchins of our own seas, will convince any one of
 the constant tendency towards the beautiful in all natural objects. The
 arrangements of the plates of the Cystideans, ornamented as they are
 with grooves, striæ, and pores, presenting a very highly ornamented
@@ -4377,11 +4371,11 @@ present a chain, each link of which is symmetrical in form and
 beautiful in its arrangement. If we commence our examination with these
 forms of the lowest organization, which appear to mark the dawn of
 vitality on this planet, and trace series after series through the
-distinguishing strata--each one marking a new epoch in the order of
-animal existence, and exhibiting new and constantly varied forms--we
+distinguishing strata, each one marking a new epoch in the order of
+animal existence, and exhibiting new and constantly varied forms, we
 shall find that order and elegance mark the whole. Many of those strange
-creations, the Trilobites--and indeed those monsters of that ocean which
-appears to have prevailed over the dry land, the Saurians--do not
+creations, the Trilobites, and indeed those monsters of that ocean which
+appears to have prevailed over the dry land, the Saurians, do not
 appear, upon the first inspection, to bear out this assertion; but an
 examination of their wonderful armour will at once show that Nature, in
 her works, never neglects to add to their adornment after she has
@@ -4423,10 +4417,10 @@ Of human thought or form."
 * * * *
 
 These essays were produced twenty-four years since. They were written to
-serve a special purpose--the subject of art manufacture; being, in 1848,
+serve a special purpose, the subject of art manufacture; being, in 1848,
 one which was engaging general attention. With a few verbal corrections
 the essays remain in the condition in which they were first published.
-They indicate, however--and they aim at nothing more--with sufficient
+They indicate, however, and they aim at nothing more, with sufficient
 clearness, a source from which the ingenious artist might multiply his
 forms for ornamentation. It must not be forgotten that during the past
 twenty-four years the science of geology has achieved wonders, and the
@@ -4456,12 +4450,12 @@ with Woodcuts, 12s.
 
 ORNAMENTAL ART. By EDWARD HULME, F.L.S., F.S.A.
 
-II.--SEAWEEDS AS OBJECTS OF DESIGN. By S. J. MACKIE, Esq., F.G.S.,
+II., SEAWEEDS AS OBJECTS OF DESIGN. By S. J. MACKIE, Esq., F.G.S.,
 
-III.--THE CRYSTALS OF SNOW AS APPLIED TO THE PURPOSES OF DESIGN. By
+III., THE CRYSTALS OF SNOW AS APPLIED TO THE PURPOSES OF DESIGN. By
 JAMES GLAISHER, Esq., F.R.S.
 
-IV.--SYMMETRICAL AND ORNAMENTAL FORMS OF ORGANIC REMAINS. By ROBERT
+IV., SYMMETRICAL AND ORNAMENTAL FORMS OF ORGANIC REMAINS. By ROBERT
 
 
 THEIR STYLES. By F. W. FAIRHOLT, F.S.A. Small 4to, with numerous
@@ -4503,17 +4497,17 @@ Policy, and the Era of Free Trade. By JOHN YEATS, LL.D., &c. Crown
 8vo, 5s.
 
 This forms Volume IV. of "The History of Commerce," and completes
-the work. The other volumes are:--
+the work. The other volumes are:,
 
 Comprising The Commercial Products of the Vegetable Kingdom; Ditto
 of The Animal Kingdom; Raw and Mineral Produce; and an Appendix,
 containing a Copious List of Commercial Terms, and their Synonyms
 in several Languages. Crown 8vo, Second Edition, with Chart, 5s.
 
-II.--THE TECHNICAL HISTORY OF COMMERCE; or, Skilled Labour Applied
+II., THE TECHNICAL HISTORY OF COMMERCE; or, Skilled Labour Applied
 to Production. Crown 8vo, with Chart, 5s.
 
-III.--THE GROWTH AND VICISSITUDES OF COMMERCE, from B.C. 1500 to
+III., THE GROWTH AND VICISSITUDES OF COMMERCE, from B.C. 1500 to
 A.D. 1789. Crown 8vo, with Chart, 5s.
 
 * * * *
@@ -4567,7 +4561,7 @@ Stoke Newington, London. 3s. 6d.
 By the Rev. T. PELHAM DALE, M.A. Illustrated by Biographical
 Examples. With a Frontispiece by J. D. Watson. 3s. 6d.
 
-Simeon--Henry Kirke White--Henry Martyn, and Frederick Mackenzie.
+Simeon, Henry Kirke White, Henry Martyn, and Frederick Mackenzie.
 
 
 AND OTHER STUDIES OF CHRISTIAN CHARACTER. By Mrs. W. R. LLOYD. With
@@ -4627,7 +4621,7 @@ Toned Paper. Small crown 8vo, 3s. 6d.
 A Comprehensive Summary of Arctic Exploration, Discovery, and
 Adventure, including Experiences of CAPTAIN PENNY, the Veteran
 Whaler, _now first published_. By JOHN TILLOTSON. Crown 8vo, with
-Kane--Dr. Isaac I. Hayes--and Fourteen other Illustrations, 3s. 6d.
+Kane, Dr. Isaac I. Hayes, and Fourteen other Illustrations, 3s. 6d.
 
 
 By the Author of "Lives of Eminent Men," &c. With Portraits of Dr.
@@ -4653,8 +4647,8 @@ Army," &c. With Eight Illustrations by C. A. Doyle, printed on
 Toned Paper, 3s. 6d.
 
 
-Thomas Gresham--Sir Hugh Myddelton--Sir Josiah Child--Paterson,
-Founder of the Bank of England--Coutts, the Banker--and Seventeen
+Thomas Gresham, Sir Hugh Myddelton, Sir Josiah Child, Paterson,
+Founder of the Bank of England, Coutts, the Banker, and Seventeen
 other Illustrations. By H. R. FOX BOURNE, Author of "Merchant
 Princes of England," &c. Small crown 8vo, 3s. 6d.
 
@@ -4710,29 +4704,29 @@ _PREAMBLE._ By the EDITOR. With Two Illustrations.
 
 Holsby," "Spenser's Wife," &c., &c. With Four Illustrations.
 
-=Poem.=--_MAMMY'S AIN BAIRN._ By MATTHIAS BARR. With an Illustration.
+=Poem.=, _MAMMY'S AIN BAIRN._ By MATTHIAS BARR. With an Illustration.
 
-=Sketch.=--_PICKED UP ON THE COAST: A LITTLE PICTURE IN WORDS._ By an
+=Sketch.=, _PICKED UP ON THE COAST: A LITTLE PICTURE IN WORDS._ By an
 Obscure Artist. With Two Illustrations.
 
-=Story.=--_UNCLE ARCHIE'S BANKRUPTCY: THE STORY OF A YEAR'S
+=Story.=, _UNCLE ARCHIE'S BANKRUPTCY: THE STORY OF A YEAR'S
 Charge," &c., &c. With Two Illustrations.
 
-=Humorous Poem.=--_MY SCHOOLFELLOWS._ By J. D. P.
+=Humorous Poem.=, _MY SCHOOLFELLOWS._ By J. D. P.
 
-=Essay.=--_SOME MOONLIGHT REFLECTIONS--OF TREES, STEEPLES, AND MEN._
+=Essay.=, _SOME MOONLIGHT REFLECTIONS, OF TREES, STEEPLES, AND MEN._
 A RIGMAROLE. By SAWER KRAWT, Author of a Considerable Quantity of
 Unpublished MSS. With Three Illustrations.
 
-=Poem.=--_NIGHT ADVENTURE._ By J. D. P.
+=Poem.=, _NIGHT ADVENTURE._ By J. D. P.
 
-=Story.=--_TRUE STORY OF CINDERELLA--WITHOUT THE GLASS SLIPPER._ By
+=Story.=, _TRUE STORY OF CINDERELLA, WITHOUT THE GLASS SLIPPER._ By
 G. J. PROCTOR. With Two Illustrations.
 
-=Poem.=--_A VISION OF TOYS._ By ASTLEY H. BALDWIN. With an
+=Poem.=, _A VISION OF TOYS._ By ASTLEY H. BALDWIN. With an
 Illustration.
 
-=Sketch.=--_A MERRIE CHRISTMAS: A VERY SMALL-BEER CHRONICLE FOR THE
+=Sketch.=, _A MERRIE CHRISTMAS: A VERY SMALL-BEER CHRONICLE FOR THE
 YOUNGSTERS._ By an ELDER BROTHER. With Two Illustrations.
 
 _THE CALENDAR_, comprised within TWELVE pages, with beautifully
@@ -4745,10 +4739,7 @@ designed and engraved Borders, illustrating the Months.
 _Memoirs of the Geological Survey of Great Britain, &c._, vol. ii.
 
 
-*** END OF THE PROJECT GUTENBERG EBOOK ART-STUDIES FROM NATURE, AS APPLIED TO DESIGN ***
-
-
-Updated editions will replace the previous one--the old editions will
+Updated editions will replace the previous one, the old editions will
 be renamed.
 
 Creating the works from print editions not protected by U.S. copyright
@@ -4757,69 +4748,47 @@ so the Foundation (and you!) can copy and distribute it in the United
 States without permission and without paying copyright
 royalties. Special rules, set forth in the General Terms of Use part
 of this license, apply to copying and distributing Project
-Gutenberg™ electronic works to protect the PROJECT GUTENBERG™
-concept and trademark. Project Gutenberg is a registered trademark,
 and may not be used if you charge for an eBook, except by following
 the terms of the trademark license, including paying royalties for use
-of the Project Gutenberg trademark. If you do not charge anything for
 copies of this eBook, complying with the trademark license is very
 easy. You may use this eBook for nearly any purpose such as creation
 of derivative works, reports, performances and research. Project
-Gutenberg eBooks may be modified and printed and given away--you may
+Gutenberg eBooks may be modified and printed and given away, you may
 do practically ANYTHING in the United States with eBooks not protected
 by U.S. copyright law. Redistribution is subject to the trademark
 license, especially commercial redistribution.
 
 
-THE FULL PROJECT GUTENBERG™ LICENSE
-
-
-To protect the Project Gutenberg™ mission of promoting the free
 distribution of electronic works, by using or distributing this work
 (or any other work associated in any way with the phrase "Project
 Gutenberg"), you agree to comply with all the terms of the Full
-Project Gutenberg License available with this file or online at
-www.gutenberg.org/license.
 
-Section 1. General Terms of Use and Redistributing Project Gutenberg
+
 electronic works
 
-1.A. By reading or using any part of this Project Gutenberg
 electronic work, you indicate that you have read, understand, agree to
 and accept all the terms of this license and intellectual property
 (trademark/copyright) agreement. If you do not agree to abide by all
 the terms of this agreement, you must cease using and return or
-destroy all copies of Project Gutenberg electronic works in your
 possession. If you paid a fee for obtaining a copy of or access to a
-Project Gutenberg electronic work and you do not agree to be bound
 by the terms of this agreement, you may obtain a refund from the person
 or entity to whom you paid the fee as set forth in paragraph 1.E.8.
 
-1.B. "Project Gutenberg" is a registered trademark. It may only be
 used on or associated in any way with an electronic work by people who
 agree to be bound by the terms of this agreement. There are a few
-things that you can do with most Project Gutenberg electronic works
 even without complying with the full terms of this agreement. See
 paragraph 1.C below. There are a lot of things you can do with Project
 Gutenberg electronic works if you follow the terms of this
-agreement and help preserve free future access to Project Gutenberg
 electronic works. See paragraph 1.E below.
 
-1.C. The Project Gutenberg Literary Archive Foundation ("the
 Foundation" or PGLAF), owns a compilation copyright in the collection
-of Project Gutenberg electronic works. Nearly all the individual
 works in the collection are in the public domain in the United
 States. If an individual work is unprotected by copyright law in the
 United States and you are located in the United States, we do not
 claim a right to prevent you from copying, distributing, performing,
 displaying or creating derivative works based on the work as long as
-all references to Project Gutenberg are removed. Of course, we hope
-that you will support the Project Gutenberg mission of promoting
-free access to electronic works by freely sharing Project Gutenberg
 works in compliance with the terms of this agreement for keeping the
-Project Gutenberg name associated with the work. You can easily
 comply with the terms of this agreement by keeping this work in the
-same format with its attached full Project Gutenberg License when
 you share it without charge with others.
 
 1.D. The copyright laws of the place where you are located also govern
@@ -4828,28 +4797,20 @@ in a constant state of change. If you are outside the United States,
 check the laws of your country in addition to the terms of this
 agreement before downloading, copying, displaying, performing,
 distributing or creating derivative works based on this work or any
-other Project Gutenberg work. The Foundation makes no
 representations concerning the copyright status of any work in any
 country other than the United States.
 
-1.E. Unless you have removed all references to Project Gutenberg:
 
 1.E.1. The following sentence, with active links to, or other
-immediate access to, the full Project Gutenberg License must appear
-prominently whenever any copy of a Project Gutenberg work (any work
-on which the phrase "Project Gutenberg" appears, or with which the
-phrase "Project Gutenberg" is associated) is accessed, displayed,
 performed, viewed, copied or distributed:
 
 This eBook is for the use of anyone anywhere in the United States and most
 other parts of the world at no cost and with almost no restrictions
 whatsoever. You may copy it, give it away or re-use it under the terms
-of the Project Gutenberg™ License included with this eBook or online
-at www.gutenberg.org. If you
+at If you
 are not located in the United States, you will have to check the laws
 of the country where you are located before using this eBook.
 
-1.E.2. If an individual Project Gutenberg electronic work is
 derived from texts not protected by U.S. copyright law (does not
 contain a notice indicating that it is posted with permission of the
 copyright holder), the work can be copied and distributed to anyone in
@@ -4857,20 +4818,15 @@ the United States without paying any fees or charges. If you are
 redistributing or providing access to a work with the phrase "Project
 Gutenberg" associated with or appearing on the work, you must comply
 either with the requirements of paragraphs 1.E.1 through 1.E.7 or
-obtain permission for the use of the work and the Project Gutenberg
 trademark as set forth in paragraphs 1.E.8 or 1.E.9.
 
-1.E.3. If an individual Project Gutenberg electronic work is posted
 with the permission of the copyright holder, your use and distribution
 must comply with both paragraphs 1.E.1 through 1.E.7 and any
 additional terms imposed by the copyright holder. Additional terms
-will be linked to the Project Gutenberg License for all works
 posted with the permission of the copyright holder found at the
 beginning of this work.
 
-1.E.4. Do not unlink or detach or remove the full Project Gutenberg
 License terms from this work, or any files containing a part of this
-work or any other work associated with Project Gutenberg.
 
 1.E.5. Do not copy, display, perform, distribute or redistribute this
 electronic work, or any part of this electronic work, without
@@ -4881,55 +4837,44 @@ Gutenberg License.
 1.E.6. You may convert to and distribute this work in any binary,
 compressed, marked up, nonproprietary or proprietary form, including
 any word processing or hypertext form. However, if you provide access
-to or distribute copies of a Project Gutenberg work in a format
 other than "Plain Vanilla ASCII" or other format used in the official
-version posted on the official Project Gutenberg website
-(www.gutenberg.org), you must, at no additional cost, fee or expense
+( you must, at no additional cost, fee or expense
 to the user, provide a copy, a means of exporting a copy, or a means
 of obtaining a copy upon request, of the work in its original "Plain
 Vanilla ASCII" or other form. Any alternate format must include the
-full Project Gutenberg License as specified in paragraph 1.E.1.
 
 1.E.7. Do not charge a fee for access to, viewing, displaying,
-performing, copying or distributing any Project Gutenberg works
 unless you comply with paragraph 1.E.8 or 1.E.9.
 
 1.E.8. You may charge a reasonable fee for copies of or providing
-access to or distributing Project Gutenberg electronic works
 provided that:
 
-You pay a royalty fee of 20% of the gross profits you derive from the use of Project Gutenberg works calculated using the method you already use to calculate your applicable taxes. The fee is owed to the owner of the Project Gutenberg trademark, but he has agreed to donate royalties under this paragraph to the Project
+You pay a royalty fee of 20% of the gross profits you derive from you already use to calculate your applicable taxes. The fee is owed agreed to donate royalties under this paragraph to the Project
 Gutenberg Literary Archive Foundation. Royalty payments must be paid
 within 60 days following each date on which you prepare (or are
 legally required to prepare) your periodic tax returns. Royalty
 payments should be clearly marked as such and sent to the Project
 Gutenberg Literary Archive Foundation at the address specified in
-Section 4, "Information about donations to the Project Gutenberg
 Literary Archive Foundation."
 
-You provide a full refund of any money paid by a user who notifies you in writing (or by e-mail) within 30 days of receipt that s/he does not agree to the terms of the full Project Gutenberg™
+You provide a full refund of any money paid by a user who notifies you in writing (or by e-mail) within 30 days of receipt that s/he
 License. You must require such a user to return or destroy all
 copies of the works possessed in a physical medium and discontinue
-all use of and all access to other copies of Project Gutenberg™
 works.
 
 You provide, in accordance with paragraph 1.F.3, a full refund of any money paid for a work or a replacement copy, if a defect in the electronic work is discovered and reported to you within 90 days of receipt of the work.
 
-You comply with all other terms of this agreement for free distribution of Project Gutenberg™ works.
+You comply with all other terms of this agreement for free
 
 
 1.E.9. If you wish to charge a fee or distribute a Project
 Gutenberg™ electronic work or group of works on different terms than
 are set forth in this agreement, you must obtain permission in writing
-from the Project Gutenberg Literary Archive Foundation, the manager of
-the Project Gutenberg™ trademark. Contact the Foundation as set
 forth in Section 3 below.
 
 
-1.F.1. Project Gutenberg volunteers and employees expend considerable
 effort to identify, do copyright research on, transcribe and proofread
 works not protected by U.S. copyright law in creating the Project
-Gutenberg™ collection. Despite these efforts, Project Gutenberg™
 electronic works, and the medium on which they may be stored, may
 contain "Defects," such as, but not limited to, incomplete, inaccurate
 or corrupt data, transcription errors, a copyright or other
@@ -4972,53 +4917,38 @@ remaining provisions.
 
 1.F.6. INDEMNITY - You agree to indemnify and hold the Foundation, the
 trademark owner, any agent or employee of the Foundation, anyone
-providing copies of Project Gutenberg™ electronic works in
 accordance with this agreement, and any volunteers associated with the
-production, promotion and distribution of Project Gutenberg™
 electronic works, harmless from all liability, costs and expenses,
 including legal fees, that arise directly or indirectly from any of
 the following which you do or cause to occur: (a) distribution of this
-or any Project Gutenberg work, (b) alteration, modification, or
-additions or deletions to any Project Gutenberg work, and (c) any
 Defect you cause.
 
-Section 2. Information about the Mission of Project Gutenberg
 
-Project Gutenberg is synonymous with the free distribution of
 electronic works in formats readable by the widest variety of
 computers including obsolete, old, middle-aged and new computers. It
 exists because of the efforts of hundreds of volunteers and donations
 from people in all walks of life.
 
 Volunteers and financial support to provide volunteers with the
-assistance they need are critical to reaching Project Gutenberg's
-goals and ensuring that the Project Gutenberg collection will
 remain freely available for generations to come. In 2001, the Project
 Gutenberg Literary Archive Foundation was created to provide a secure
-and permanent future for Project Gutenberg and future
-generations. To learn more about the Project Gutenberg Literary
 Archive Foundation and how your efforts and donations can help, see
-Sections 3 and 4 and the Foundation information page at www.gutenberg.org.
+Sections 3 and 4 and the Foundation information page at
 
-Section 3. Information about the Project Gutenberg Literary Archive Foundation
 
-The Project Gutenberg Literary Archive Foundation is a non-profit
 501(c)(3) educational corporation organized under the laws of the
 state of Mississippi and granted tax exempt status by the Internal
 Revenue Service. The Foundation's EIN or federal tax identification
-number is 64-6221541. Contributions to the Project Gutenberg Literary
 Archive Foundation are tax deductible to the full extent permitted by
 U.S. federal laws and your state's laws.
 
 The Foundation's business office is located at 41 Watchung Plaza #516,
 Montclair NJ 07042, USA, +1 (862) 621-9288. Email contact links and up
 to date contact information can be found at the Foundation's website
-and official page at www.gutenberg.org/contact
+and official page at
 
-Section 4. Information about Donations to the Project Gutenberg
 Literary Archive Foundation
 
-Project Gutenberg™ depends upon and cannot survive without widespread
 public support and donations to carry out its mission of
 increasing the number of public domain and licensed works that can be
 freely distributed in machine-readable form accessible by the widest
@@ -5033,7 +4963,7 @@ considerable effort, much paperwork and many fees to meet and keep up
 with these requirements. We do not solicit donations in locations
 where we have not received written confirmation of compliance. To SEND
 DONATIONS or determine the status of compliance for any particular state
-visit www.gutenberg.org/donate.
+visit
 
 While we cannot and do not solicit contributions from states where we
 have not met the solicitation requirements, we know of no prohibition
@@ -5044,29 +4974,23 @@ International donations are gratefully accepted, but we cannot make
 any statements concerning tax treatment of donations received from
 outside the United States. U.S. laws alone swamp our small staff.
 
-Please check the Project Gutenberg web pages for current donation
 methods and addresses. Donations are accepted in a number of other
 ways including checks, online payments and credit card donations. To
-donate, please visit: www.gutenberg.org/donate.
+donate, please visit:
 
-Section 5. General Information About Project Gutenberg electronic works
 
 Professor Michael S. Hart was the originator of the Project
 Gutenberg concept of a library of electronic works that could be
 freely shared with anyone. For forty years, he produced and
-distributed Project Gutenberg eBooks with only a loose network of
 volunteer support.
 
-Project Gutenberg eBooks are often created from several printed
 editions, all of which are confirmed as not protected by copyright in
 the U.S. unless a copyright notice is included. Thus, we do not
 necessarily keep eBooks in compliance with any particular paper
 edition.
 
 Most people start at our website which has the main PG search
-facility: www.gutenberg.org.
+facility:
 
-This website includes information about Project Gutenberg,
-including how to make donations to the Project Gutenberg Literary
 Archive Foundation, how to help produce our new eBooks, and how to
 subscribe to our email newsletter to hear about new eBooks.

@@ -1,10 +1,7 @@
-﻿The Project Gutenberg eBook of Japanese Colour-Prints and Their Designers
-
 This eBook is for the use of anyone anywhere in the United States and
 most other parts of the world at no cost and with almost no restrictions
 whatsoever. You may copy it, give it away or re-use it under the terms
-of the Project Gutenberg License included with this eBook or online
-at www.gutenberg.org. If you are not located in the United States,
+at If you are not located in the United States,
 you will have to check the laws of the country where you are located
 before using this eBook.
 
@@ -18,10 +15,7 @@ Most recently updated: June 15, 2020
 
 Language: English
 
-Other information and formats: www.gutenberg.org/ebooks/42811
-
-
-*** START OF THE PROJECT GUTENBERG EBOOK JAPANESE COLOUR-PRINTS AND THEIR DESIGNERS ***
+Other information and formats:
 
 
 [HARUNOBU. Lovers walking in Snow.]
@@ -97,8 +91,8 @@ than it has ever reached.
 
 In the Japanese modifications of the ancient Chinese art its traditions
 and aesthetic ideals were sedulously preserved. With only rare exceptions,
-the artists--and under this head it is necessary to include potters,
-lacquerers, metal-workers, swordsmiths, and others--were drawn from the
+the artists, and under this head it is necessary to include potters,
+lacquerers, metal-workers, swordsmiths, and others, were drawn from the
 upper classes. Many of them were in the service of the daimyo, and did not
 sell their productions, but received from their noble patrons regular
 stipends in koku of rice. Seldom did any of their works find their way
@@ -179,9 +173,9 @@ and a rather wiry but strong and expressive outline.
 
 About 1670 Moronobu began to issue large single-sheet prints which could
 be affixed to screens or mounted as kakemono. These prints, which were
-impressions in black from one block only, are known as sumi-yé--_sumi_
-being the Japanese name for Chinese--or, as we incorrectly call it,
-India--ink. They were designed to be coloured by hand, and apparently a
+impressions in black from one block only, are known as sumi-yé, _sumi_
+being the Japanese name for Chinese, or, as we incorrectly call it,
+India, ink. They were designed to be coloured by hand, and apparently a
 part of the edition was so coloured before being placed on sale by the
 publishers. At first this colouring consisted of a few touches of
 yellow-green crudely laid on; later it became more elaborate, and
@@ -204,7 +198,7 @@ Kiyonobu's portraits of the first DanjuÌroÌ. During the Genroku period
 (1688-1704) the people developed a passion for the theatre that amounted
 to veritable madness. In the first quarter of the eighteenth century this
 reached a height that sorely troubled the Tokugawa rulers. To check it
-various expedients--among them the exclusion of women from the stage--were
+various expedients, among them the exclusion of women from the stage, were
 tried. They only added fuel to the flame. Certain gross practices were
 abolished. This helped to purify the theatre, but also to perpetuate it by
 removing the seeds of what must inevitably have meant its early decay.
@@ -250,8 +244,8 @@ to persons of refined taste.
 
 Our vision not being hampered by the canons of the Kano academy, we can
 appreciate the distinguished character of these compositions.
-Unquestionably the brush-work of a Sesshu, a Motonobu, or a Tanyu--to name
-a few only of the most eminent of the Japanese painters--has a precious
+Unquestionably the brush-work of a Sesshu, a Motonobu, or a Tanyu, to name
+a few only of the most eminent of the Japanese painters, has a precious
 quality not to be found in any printed line.(2) Nevertheless the primitive
 Ukiyoé prints have a freshness and vital force peculiarly their own. The
 word "primitive" as applied to these prints calls for a word of
@@ -263,7 +257,7 @@ however, entirely or even principally because of its technique. The art of
 the classical schools is deeply imbued with poetic feeling and usually is
 dignified in subject. Ukiyoé art, on the contrary, is flippant, whimsical,
 comic. Except when it deals with portraits, landscapes, or birds and
-flowers--subjects that are not strictly Ukiyoé--it is seldom that the things
+flowers, subjects that are not strictly Ukiyoé, it is seldom that the things
 depicted are intended to be taken quite seriously. In nearly every picture
 there is some joke, open or cleverly hidden, some amusing fantasy in the
 shape of a modern analogue or travesty of popular myth, well-known tale,
@@ -319,7 +313,7 @@ Kosé, the Yamato, the Sesshu, or the Kano, would furnish an excellent
 illustration, though in studying these movements it would be necessary to
 follow them back to their Chinese antecedents. The Ukiyoé school affords a
 particularly striking example. In the works of the earlier
-artists--Moronobu, Kiyonobu, Kiyomasu, and the KwaigetsudoÌ group--we find
+artists, Moronobu, Kiyonobu, Kiyomasu, and the KwaigetsudoÌ group, we find
 superabundant vigour, swift inspiration, and splendid though sometimes
 brutal force. The note of prophecy that these works contain is found also
 in those of the next generation of artists, foremost among whom was
@@ -549,7 +543,7 @@ Torii line and the culminating figure in the history of the Popular
 School. He conquered by the rugged strength and marvellous quality of his
 brush-strokes, by the richness of his colouring and the ripe mastery he
 displayed over all the resources of his craft. But also he created a new
-type of design--that which found expression in the great diptychs and
+type of design, that which found expression in the great diptychs and
 triptychs that stand as the triumphs of colour-printing. At the height of
 his power his influence over his contemporaries was so great that, without
 exception, the younger men among them copied his style as closely as they
@@ -588,7 +582,7 @@ their merit. This is true of all the prints, but particularly true of
 Hiroshige's. Between the best impressions and the very good ones the
 difference is really astonishing. But the best are so extremely rare as to
 make it probable that because of the difficulty and the cost of printing,
-very few of them were issued--the publishers finding cheaper editions more
+very few of them were issued, the publishers finding cheaper editions more
 profitable.
 
 Though classed as Ukiyoé artists, Hokusai and Hiroshige really represent a
@@ -602,8 +596,8 @@ the more salient features have been touched upon. Of the prints themselves
 it is not too much to say that the finest of them are the most beautiful
 specimens of printing that have been done in any land at any time.
 
-Yet none but the most primitive methods--or what from our point of view may
-seem such--were employed. The most wonderful among all the prints is but a
+Yet none but the most primitive methods, or what from our point of view may
+seem such, were employed. The most wonderful among all the prints is but a
 "rubbing" or impression taken by hand from wood blocks. The artist having
 drawn the design with the point of a brush in outline upon thin paper, it
 was handed over to the engraver, who began his part of the work by pasting
@@ -691,7 +685,7 @@ the change took place within a comparatively short time, as in the case of
 the lovely blue used by Harunobu and ShunshoÌ chiefly as a colour for sky
 and water. It appears to have been a compound tint formed of blue mixed
 with some other colour to modify its intensity. In the change which
-followed--possibly a chemical one--the blue disappeared in whole or in part,
+followed, possibly a chemical one, the blue disappeared in whole or in part,
 leaving in its stead a buff hue having peculiar depth and a soft, velvety
 texture. To our eyes the modified colour is often far more beautiful than
 the original, but the variation, it may safely be asserted, was not
@@ -715,8 +709,8 @@ appear dull and lifeless.
 Colour-prints were made for many purposes. To some extent they were used
 as advertisements. Incidentally they served as fashion plates. Some were
 regularly published and sold in shops. Others were designed expressly upon
-orders from patrons, to whom the entire edition--sometimes a very small
-one--was delivered. The number struck from any block, or set of blocks,
+orders from patrons, to whom the entire edition, sometimes a very small
+one, was delivered. The number struck from any block, or set of blocks,
 varied widely. Of the more popular prints many editions were printed, each
 one, as might be expected, inferior to those that preceded it. Not
 infrequently the Yedo publishers removed from their out-of-date blocks the
@@ -789,8 +783,8 @@ really choice specimens are very rare. Of many of the most important only
 two or three copies in good condition are known. Even at the time of their
 issue the number of those in what may be called the "proof" state could
 not have been large. The best printing, as has already been pointed out,
-was not only difficult and relatively expensive--perhaps prohibitively
-expensive in many instances except for a small number of impressions--but
+was not only difficult and relatively expensive, perhaps prohibitively
+expensive in many instances except for a small number of impressions, but
 when the blocks had worn so that the edges of the finest lines had lost
 their sharpness, it was quite impossible. Collections of prints were
 rarely made. Literary men often saved such as were inscribed with odes of
@@ -891,8 +885,8 @@ of, but distinct from, the Ukiyoé art that reached its apogee under
 Kiyonaga.
 
 While the present exhibition includes specimens of most of the different
-kinds of prints--some of them, more especially the earlier ones, of extreme
-rarity--historical completeness has not been attempted. The aim has been
+kinds of prints, some of them, more especially the earlier ones, of extreme
+rarity, historical completeness has not been attempted. The aim has been
 rather to show such prints of exceptional quality and beauty as are
 available in New York.
 
@@ -1425,10 +1419,7 @@ Ichimura theatre, upon which and upon the tea-house across the way
 are tall signs advertising plays and actors.
 
 
-*** END OF THE PROJECT GUTENBERG EBOOK JAPANESE COLOUR-PRINTS AND THEIR DESIGNERS ***
-
-
-Updated editions will replace the previous one--the old editions will
+Updated editions will replace the previous one, the old editions will
 be renamed.
 
 Creating the works from print editions not protected by U.S. copyright
@@ -1437,69 +1428,47 @@ so the Foundation (and you!) can copy and distribute it in the United
 States without permission and without paying copyright
 royalties. Special rules, set forth in the General Terms of Use part
 of this license, apply to copying and distributing Project
-Gutenberg™ electronic works to protect the PROJECT GUTENBERG™
-concept and trademark. Project Gutenberg is a registered trademark,
 and may not be used if you charge for an eBook, except by following
 the terms of the trademark license, including paying royalties for use
-of the Project Gutenberg trademark. If you do not charge anything for
 copies of this eBook, complying with the trademark license is very
 easy. You may use this eBook for nearly any purpose such as creation
 of derivative works, reports, performances and research. Project
-Gutenberg eBooks may be modified and printed and given away--you may
+Gutenberg eBooks may be modified and printed and given away, you may
 do practically ANYTHING in the United States with eBooks not protected
 by U.S. copyright law. Redistribution is subject to the trademark
 license, especially commercial redistribution.
 
 
-THE FULL PROJECT GUTENBERG™ LICENSE
-
-
-To protect the Project Gutenberg™ mission of promoting the free
 distribution of electronic works, by using or distributing this work
 (or any other work associated in any way with the phrase "Project
 Gutenberg"), you agree to comply with all the terms of the Full
-Project Gutenberg License available with this file or online at
-www.gutenberg.org/license.
 
-Section 1. General Terms of Use and Redistributing Project Gutenberg
+
 electronic works
 
-1.A. By reading or using any part of this Project Gutenberg
 electronic work, you indicate that you have read, understand, agree to
 and accept all the terms of this license and intellectual property
 (trademark/copyright) agreement. If you do not agree to abide by all
 the terms of this agreement, you must cease using and return or
-destroy all copies of Project Gutenberg electronic works in your
 possession. If you paid a fee for obtaining a copy of or access to a
-Project Gutenberg electronic work and you do not agree to be bound
 by the terms of this agreement, you may obtain a refund from the person
 or entity to whom you paid the fee as set forth in paragraph 1.E.8.
 
-1.B. "Project Gutenberg" is a registered trademark. It may only be
 used on or associated in any way with an electronic work by people who
 agree to be bound by the terms of this agreement. There are a few
-things that you can do with most Project Gutenberg electronic works
 even without complying with the full terms of this agreement. See
 paragraph 1.C below. There are a lot of things you can do with Project
 Gutenberg electronic works if you follow the terms of this
-agreement and help preserve free future access to Project Gutenberg
 electronic works. See paragraph 1.E below.
 
-1.C. The Project Gutenberg Literary Archive Foundation ("the
 Foundation" or PGLAF), owns a compilation copyright in the collection
-of Project Gutenberg electronic works. Nearly all the individual
 works in the collection are in the public domain in the United
 States. If an individual work is unprotected by copyright law in the
 United States and you are located in the United States, we do not
 claim a right to prevent you from copying, distributing, performing,
 displaying or creating derivative works based on the work as long as
-all references to Project Gutenberg are removed. Of course, we hope
-that you will support the Project Gutenberg mission of promoting
-free access to electronic works by freely sharing Project Gutenberg
 works in compliance with the terms of this agreement for keeping the
-Project Gutenberg name associated with the work. You can easily
 comply with the terms of this agreement by keeping this work in the
-same format with its attached full Project Gutenberg License when
 you share it without charge with others.
 
 1.D. The copyright laws of the place where you are located also govern
@@ -1508,28 +1477,20 @@ in a constant state of change. If you are outside the United States,
 check the laws of your country in addition to the terms of this
 agreement before downloading, copying, displaying, performing,
 distributing or creating derivative works based on this work or any
-other Project Gutenberg work. The Foundation makes no
 representations concerning the copyright status of any work in any
 country other than the United States.
 
-1.E. Unless you have removed all references to Project Gutenberg:
 
 1.E.1. The following sentence, with active links to, or other
-immediate access to, the full Project Gutenberg License must appear
-prominently whenever any copy of a Project Gutenberg work (any work
-on which the phrase "Project Gutenberg" appears, or with which the
-phrase "Project Gutenberg" is associated) is accessed, displayed,
 performed, viewed, copied or distributed:
 
 This eBook is for the use of anyone anywhere in the United States and most
 other parts of the world at no cost and with almost no restrictions
 whatsoever. You may copy it, give it away or re-use it under the terms
-of the Project Gutenberg™ License included with this eBook or online
-at www.gutenberg.org. If you
+at If you
 are not located in the United States, you will have to check the laws
 of the country where you are located before using this eBook.
 
-1.E.2. If an individual Project Gutenberg electronic work is
 derived from texts not protected by U.S. copyright law (does not
 contain a notice indicating that it is posted with permission of the
 copyright holder), the work can be copied and distributed to anyone in
@@ -1537,20 +1498,15 @@ the United States without paying any fees or charges. If you are
 redistributing or providing access to a work with the phrase "Project
 Gutenberg" associated with or appearing on the work, you must comply
 either with the requirements of paragraphs 1.E.1 through 1.E.7 or
-obtain permission for the use of the work and the Project Gutenberg
 trademark as set forth in paragraphs 1.E.8 or 1.E.9.
 
-1.E.3. If an individual Project Gutenberg electronic work is posted
 with the permission of the copyright holder, your use and distribution
 must comply with both paragraphs 1.E.1 through 1.E.7 and any
 additional terms imposed by the copyright holder. Additional terms
-will be linked to the Project Gutenberg License for all works
 posted with the permission of the copyright holder found at the
 beginning of this work.
 
-1.E.4. Do not unlink or detach or remove the full Project Gutenberg
 License terms from this work, or any files containing a part of this
-work or any other work associated with Project Gutenberg.
 
 1.E.5. Do not copy, display, perform, distribute or redistribute this
 electronic work, or any part of this electronic work, without
@@ -1561,55 +1517,44 @@ Gutenberg License.
 1.E.6. You may convert to and distribute this work in any binary,
 compressed, marked up, nonproprietary or proprietary form, including
 any word processing or hypertext form. However, if you provide access
-to or distribute copies of a Project Gutenberg work in a format
 other than "Plain Vanilla ASCII" or other format used in the official
-version posted on the official Project Gutenberg website
-(www.gutenberg.org), you must, at no additional cost, fee or expense
+( you must, at no additional cost, fee or expense
 to the user, provide a copy, a means of exporting a copy, or a means
 of obtaining a copy upon request, of the work in its original "Plain
 Vanilla ASCII" or other form. Any alternate format must include the
-full Project Gutenberg License as specified in paragraph 1.E.1.
 
 1.E.7. Do not charge a fee for access to, viewing, displaying,
-performing, copying or distributing any Project Gutenberg works
 unless you comply with paragraph 1.E.8 or 1.E.9.
 
 1.E.8. You may charge a reasonable fee for copies of or providing
-access to or distributing Project Gutenberg electronic works
 provided that:
 
-You pay a royalty fee of 20% of the gross profits you derive from the use of Project Gutenberg works calculated using the method you already use to calculate your applicable taxes. The fee is owed to the owner of the Project Gutenberg trademark, but he has agreed to donate royalties under this paragraph to the Project
+You pay a royalty fee of 20% of the gross profits you derive from you already use to calculate your applicable taxes. The fee is owed agreed to donate royalties under this paragraph to the Project
 Gutenberg Literary Archive Foundation. Royalty payments must be paid
 within 60 days following each date on which you prepare (or are
 legally required to prepare) your periodic tax returns. Royalty
 payments should be clearly marked as such and sent to the Project
 Gutenberg Literary Archive Foundation at the address specified in
-Section 4, "Information about donations to the Project Gutenberg
 Literary Archive Foundation."
 
-You provide a full refund of any money paid by a user who notifies you in writing (or by e-mail) within 30 days of receipt that s/he does not agree to the terms of the full Project Gutenberg™
+You provide a full refund of any money paid by a user who notifies you in writing (or by e-mail) within 30 days of receipt that s/he
 License. You must require such a user to return or destroy all
 copies of the works possessed in a physical medium and discontinue
-all use of and all access to other copies of Project Gutenberg™
 works.
 
 You provide, in accordance with paragraph 1.F.3, a full refund of any money paid for a work or a replacement copy, if a defect in the electronic work is discovered and reported to you within 90 days of receipt of the work.
 
-You comply with all other terms of this agreement for free distribution of Project Gutenberg™ works.
+You comply with all other terms of this agreement for free
 
 
 1.E.9. If you wish to charge a fee or distribute a Project
 Gutenberg™ electronic work or group of works on different terms than
 are set forth in this agreement, you must obtain permission in writing
-from the Project Gutenberg Literary Archive Foundation, the manager of
-the Project Gutenberg™ trademark. Contact the Foundation as set
 forth in Section 3 below.
 
 
-1.F.1. Project Gutenberg volunteers and employees expend considerable
 effort to identify, do copyright research on, transcribe and proofread
 works not protected by U.S. copyright law in creating the Project
-Gutenberg™ collection. Despite these efforts, Project Gutenberg™
 electronic works, and the medium on which they may be stored, may
 contain "Defects," such as, but not limited to, incomplete, inaccurate
 or corrupt data, transcription errors, a copyright or other
@@ -1652,53 +1597,38 @@ remaining provisions.
 
 1.F.6. INDEMNITY - You agree to indemnify and hold the Foundation, the
 trademark owner, any agent or employee of the Foundation, anyone
-providing copies of Project Gutenberg™ electronic works in
 accordance with this agreement, and any volunteers associated with the
-production, promotion and distribution of Project Gutenberg™
 electronic works, harmless from all liability, costs and expenses,
 including legal fees, that arise directly or indirectly from any of
 the following which you do or cause to occur: (a) distribution of this
-or any Project Gutenberg work, (b) alteration, modification, or
-additions or deletions to any Project Gutenberg work, and (c) any
 Defect you cause.
 
-Section 2. Information about the Mission of Project Gutenberg
 
-Project Gutenberg is synonymous with the free distribution of
 electronic works in formats readable by the widest variety of
 computers including obsolete, old, middle-aged and new computers. It
 exists because of the efforts of hundreds of volunteers and donations
 from people in all walks of life.
 
 Volunteers and financial support to provide volunteers with the
-assistance they need are critical to reaching Project Gutenberg's
-goals and ensuring that the Project Gutenberg collection will
 remain freely available for generations to come. In 2001, the Project
 Gutenberg Literary Archive Foundation was created to provide a secure
-and permanent future for Project Gutenberg and future
-generations. To learn more about the Project Gutenberg Literary
 Archive Foundation and how your efforts and donations can help, see
-Sections 3 and 4 and the Foundation information page at www.gutenberg.org.
+Sections 3 and 4 and the Foundation information page at
 
-Section 3. Information about the Project Gutenberg Literary Archive Foundation
 
-The Project Gutenberg Literary Archive Foundation is a non-profit
 501(c)(3) educational corporation organized under the laws of the
 state of Mississippi and granted tax exempt status by the Internal
 Revenue Service. The Foundation's EIN or federal tax identification
-number is 64-6221541. Contributions to the Project Gutenberg Literary
 Archive Foundation are tax deductible to the full extent permitted by
 U.S. federal laws and your state's laws.
 
 The Foundation's business office is located at 41 Watchung Plaza #516,
 Montclair NJ 07042, USA, +1 (862) 621-9288. Email contact links and up
 to date contact information can be found at the Foundation's website
-and official page at www.gutenberg.org/contact
+and official page at
 
-Section 4. Information about Donations to the Project Gutenberg
 Literary Archive Foundation
 
-Project Gutenberg™ depends upon and cannot survive without widespread
 public support and donations to carry out its mission of
 increasing the number of public domain and licensed works that can be
 freely distributed in machine-readable form accessible by the widest
@@ -1713,7 +1643,7 @@ considerable effort, much paperwork and many fees to meet and keep up
 with these requirements. We do not solicit donations in locations
 where we have not received written confirmation of compliance. To SEND
 DONATIONS or determine the status of compliance for any particular state
-visit www.gutenberg.org/donate.
+visit
 
 While we cannot and do not solicit contributions from states where we
 have not met the solicitation requirements, we know of no prohibition
@@ -1724,29 +1654,23 @@ International donations are gratefully accepted, but we cannot make
 any statements concerning tax treatment of donations received from
 outside the United States. U.S. laws alone swamp our small staff.
 
-Please check the Project Gutenberg web pages for current donation
 methods and addresses. Donations are accepted in a number of other
 ways including checks, online payments and credit card donations. To
-donate, please visit: www.gutenberg.org/donate.
+donate, please visit:
 
-Section 5. General Information About Project Gutenberg electronic works
 
 Professor Michael S. Hart was the originator of the Project
 Gutenberg concept of a library of electronic works that could be
 freely shared with anyone. For forty years, he produced and
-distributed Project Gutenberg eBooks with only a loose network of
 volunteer support.
 
-Project Gutenberg eBooks are often created from several printed
 editions, all of which are confirmed as not protected by copyright in
 the U.S. unless a copyright notice is included. Thus, we do not
 necessarily keep eBooks in compliance with any particular paper
 edition.
 
 Most people start at our website which has the main PG search
-facility: www.gutenberg.org.
+facility:
 
-This website includes information about Project Gutenberg,
-including how to make donations to the Project Gutenberg Literary
 Archive Foundation, how to help produce our new eBooks, and how to
 subscribe to our email newsletter to hear about new eBooks.

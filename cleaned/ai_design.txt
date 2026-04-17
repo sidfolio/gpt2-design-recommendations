@@ -30,8 +30,7 @@ The Impact on Creativity
 and Team Collaboration
 L'opera, comprese tutte le sue parti, è tutelata dalla legge sul diritto d'autore. L'Utente nel momento in cui effettua il download dell'opera accetta tutte le condizioni della licenza d'uso
 dell'opera previste e comunicate sul sito
-https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it
-Contents
+
 Introduction
 should join Forces
 Problems
@@ -145,7 +144,7 @@ This manner of addressing problems is at the base of the lateral
 thinking approach defined by De Bono (1967). In opposition to the
 predictable step-by-step vertical thinking, lateral thinking enables the
 designer to observe any problem from different perspectives, leading
-to creative, original, and out-of-the-box solutions (fig. 1).
+to creative, original, and out-of-the-box solutions.
 As said, design often expands beyond its boundaries and draws
 knowledge and expertise from adjacent fields. Consequently, design
 thrives on contaminations, which may come from other disciplines towards design, but may also go from design towards other disciplines.
@@ -159,7 +158,7 @@ thinking encompasses several practises, which are often grouped into
 the five phases of empathising, defining, ideating, prototyping, and
 testing (Plattner et al., 2011). It helps to analyse any problem from
 different perspectives and develop a creative and effective solution
-(fig. 2).
+.
 Today, design thinking is regularly employed by professionals outside the design field to solve issues of diverse nature such as engineering, health, economics, and management.
 Fig. 2 - Design thinking. Adapted from Plattner et al. (2011).
 What also makes design unique is the kind of problems faced by
@@ -328,7 +327,7 @@ and opaque, thus leaving a research gap that needs to be filled.
 As widely acknowledged, changes in the early design process are
 the most critical ones compared to the later stages, where the design
 choices are often reduced to details (Wang et al., 2002). Therefore,
-AI's impact on the process outputs can increase exponentially if applied in the early phases (fig. 3).
+AI's impact on the process outputs can increase exponentially if applied in the early phases.
 We chose to focus on the idea development activities rather than
 the executive ones for all these reasons.
 It is now helpful to describe the main features of this technology to
@@ -337,7 +336,7 @@ process. However, given our focus, it is not necessary to investigate
 the technical aspects of AI extensively: a basic idea of the subject will
 be enough to facilitate comprehension1.
 First, it is good to know which fields of science we are dealing with
-(fig. 1): moving from broad to specific, we first enter the almost
+: moving from broad to specific, we first enter the almost
 boundless world of computer science, which includes any topics related to the design and use of computers. Next, within computer science, we encounter the field of data science, which provides for all the
 systems and models that can be used to extract relevant information
 from data. Finally, inside this area, we find AI that focuses on making
@@ -370,7 +369,7 @@ information to identify patterns and improve performances over time.
 This technology is so interesting because the learning process is not
 explicitly programmed. So, instead of an input command, a device is
 provided with input data, which are then processed through a model
-into an output (fig. 2). Therefore, thanks to machine learning, we can
+into an output. Therefore, thanks to machine learning, we can
 train a device to make autonomous decisions, adapt and modify assumptions based on provided data and on encountered errors, in the
 same manner human beings learn from their experience.
 Fig. 2 - Input command vs Input data.
@@ -405,7 +404,7 @@ The same applies to challenge-response tests and pedestrian path prediction in s
 are challenging to handle by standard models, can be exponentially
 simplified when analysed by a deep number of layers.
 A typical neural network comprises three layers: an input layer, a
-hidden layer, and an output layer (fig. 3). The hidden layer - defined
+hidden layer, and an output layer. The hidden layer - defined
 as such because it is not possible to see explicitly inside it - is where
 the input is transformed into output. The most relevant consequence is
 that, although it is possible to get outputs, it is often impossible to fully
@@ -462,7 +461,7 @@ an instrument (the computational tool) that acts as a facilitator of the
 intentions of the instrumentalist (the human being). Instead, we have
 two teammates establishing a continuous and productive exchange between them. Indeed, both the designer and the machine can receive
 input and send output to the counterpart, generating a cycle of backand-forth that ends only when one of the two parties is satisfied with
-the result achieved (Lubart, 2005) (fig. 1).
+the result achieved (Lubart, 2005).
 Fig. 1 - The back-and-forth cycle established in a human-AI collaboration.
 This substantial change in the creative dynamics within the design
 group is a turning point for the design discipline: the human user is no
@@ -494,13 +493,13 @@ it potentially reshuffles the values at stake and allows the designer to
 reframe the problem and find new ways forward.
 The work of Liapsis et al. (2016) shows that AI, through proactive
 actions, has a remarkable ability in providing to the human agents precisely these random stimuli, able to trigger lateral thinking. In particular, how human users interact with four different software that implement AI functionalities with other purposes and timings was analysed
-(Sentient Sketchbook, Sentient World, Iconoscope, 4Scribe) (fig. 2).
+(Sentient Sketchbook, Sentient World, Iconoscope, 4Scribe).
 This permitted us to verify that, even when AI suggestions are not explicitly followed, significant changes in the final output still occur.
 Furthermore, recalling the concept of MI-CC, as AI affects the designer's creativity, the designer strongly affects the output of AI,
 achieving a collaborative exchange.
 This exchange becomes clear when we consider a practical example
 such as sketch-rnn (Ha & Eck, 2018), a recurrent neural network
-(RNN) capable of conducting stroke-based drawings of everyday objects. The neural network can identify several solutions to an incomplete illustration and complete it (fig. 3). This result is possible thanks
+(RNN) capable of conducting stroke-based drawings of everyday objects. The neural network can identify several solutions to an incomplete illustration and complete it. This result is possible thanks
 to the dataset used for AI training: QuickDraw, composed of the innumerable vector drawings from Quick, Draw!, an online game in which
 a human user is asked to draw a predefined object in twenty seconds.
 Fig. 2 - The user interfaces of Sentient Sketchbook. On the right, we can see the AI
@@ -634,7 +633,7 @@ on a product structure and distinguished modules to support the product variabil
 To conclude, data mining is a field of research in continuous development, where new applications and functionalities that can be combined with AI are launched every year. In general, data mining is able
 to process and analyse a large amount of data and information, enabling the generation of new knowledge otherwise impossible to obtain.
 As already mentioned, AI is more focused on predicting possible
-future scenarios compared to data mining (fig. 1). This feature is undoubtedly considering the widespread uncertainty of today's society:
+future scenarios compared to data mining. This feature is undoubtedly considering the widespread uncertainty of today's society:
 now more than ever, it is necessary for creative people to try to decipher and comprehend what is to come (Cooper, 2019).
 Fig. 1 - Data mining vs Artificial intelligence.
 The critical feature brought into play by AI is the ability to recognise and predict people's emotions and behaviours through the analysis of data (Kern et al., 2016). This AI capability becomes even more
@@ -650,7 +649,7 @@ trends within the market space. This is possible thanks to the introduction of a
 mining (PTM), capable of classifying product's attributes relevance
 over time, thus guiding the development of the new product's
 architecture by indicating when certain features should be included or
-excluded in the next product's generations (fig. 2).
+excluded in the next product's generations.
 Via its proactive and predictive intervention, AI directly influences
 the renewal and innovation of the products, highlighting future trends
 and guidelines that should be followed to satisfy the users' needs better. From the research phase, companies obtain a high level of
@@ -678,7 +677,7 @@ is one of the most recurrent challenges designers face during the design process
 This is particularly pronounced, for example, when considering distinct geographical areas, where different cultural backgrounds can significantly alter individuals' aesthetic tastes. As a possible solution to
 this design uncertainty, the proposed approach takes as input 2D design images and associated labels, customer data corresponding to heterogeneous market segments, and the perceptions of these customers
 across aesthetic design attributes to visually identify the salient design
-regions on a product (fig. 3). In this manner, it is possible to highlight
+regions on a product. In this manner, it is possible to highlight
 the link between a feature's aesthetics and a market segment, which is
 «an incredibly important information to designers as they relate physical design details to psychological customer reactions» (Pan et al.,
 2017, p. 1968). Despite needing further development to overcome certain limitations, this approach predicted the design attributes sporty,
@@ -747,7 +746,7 @@ from a dataset composed of images of existing people. This is done by
 coupling a generator, which generates new data, to a discriminator,
 which distinguishes the generated data into true and false: if the data
 produced by the generator is considered true by the discriminator, then
-the result obtained is maintained or it is discarded (fig. 1). Building
+the result obtained is maintained or it is discarded. Building
 from this basic model, researchers and professionals have already
 found further developments to improve and specialise the performance
 of GANs.
@@ -758,20 +757,20 @@ dataset, can provide the designer with new visual material explicitly
 generated for a design project.
 In this context, the best-known example is the Chair Project (Four
 classics) (Schmitt & Weiß, 2018), where Schmitt & Weiß successfully
-trained a DCGAN with 600 images of iconic chairs from the 20th century to generate pictures of new chairs. Given the relatively small dataset employed, the resulting AI-generated images (fig. 2) are pretty
+trained a DCGAN with 600 images of iconic chairs from the 20th century to generate pictures of new chairs. Given the relatively small dataset employed, the resulting AI-generated images are pretty
 interesting since, excluding those that are unrecognizable, they combine the identity elements of the chair archetype with a certain level of
 non-definition, resulting in a set of «engaging, semi-abstract visual
 prompts» (Schmitt & Weiß, 2018, p. 1) that can inspire designers.
 Fig. 2 - AI-Generated designs (Schmitt, n.d.).
 In the case of the Chair Project, Schmitt transformed a selection of
-four images into physical prototypes (fig. 3), resulting in an art exhibition (fig. 4) which demonstrates the practical impact of AI systems
+four images into physical prototypes, resulting in an art exhibition which demonstrates the practical impact of AI systems
 on human creativity and product development.
 Fig. 3 - The process from image to physical prototype (Schmitt, n.d.).
 Fig. 4 - The final four chairs (Schmitt, n.d.).
 Francesco Isgrò (2020), inspired by the Chair Project, defined a
 new design tool for his master's thesis at Politecnico di Milano: the
 Augmented Moodboard, i.e., a mood board consisting of a selection of
-images generated through AI. He proposed a mood board of AI-generated images of lamps (fig. 5) to three designers asking them to sketch
+images generated through AI. He proposed a mood board of AI-generated images of lamps to three designers asking them to sketch
 lamp ideas. The designers responded with highly positive feedback,
 certifying the tool as a powerful stimulant for human creativity in the
 idea development phase of the design process.
@@ -781,7 +780,7 @@ et al. (2017) showed that a generative adversarial network, while generating dat
 learn a generic implicit representation, which allows it to smoothly morph between different object views or object instances with all intermediate images being meaningful (Dosovitskiy et al., 2017, p. 703).
 Thus, having defined two distinct images as reference, for instance,
 a chair and an armchair, the model can generate various interpolation
-steps, each with its own and specific representation (fig. 6). Compared
+steps, each with its own and specific representation. Compared
 to the previous application, it is possible to considerably reduce the
 number of parameters involved, which are now mainly dictated by the
 two reference images, thereby obtaining much more specific and targeted results if needed.
@@ -789,15 +788,15 @@ Fig. 6 - Example of morphing different chairs (Dosovitskiy et al., 2017).
 An approach that lies halfway between the twos mentioned above
 is proposed by Chen et al. (2019), who used a GANs model to generate
 images that synthesize the archetypes of spoon and leaf to create a set
-of novel images (fig. 7):
+of novel images:
 able to produce semantic and visual stimuli for ideation, and improve the quantity, variety, and novelty of ideas generated (Chen et al., 2019, p. 20).
 Vizcom, a company that specialised in the development of AI design tools, has released Generator, a tool that, interpolating a small
 number of selected images provided by the user, can synthesise a new
 image, which the designer can use as a starting point for their work
-(fig. 8).
+.
 Fig. 7 - Randomly AI-synthesized images from training dataset of spoons and leaves
 (Chen et al., 2019).
-Fig. 8 - Vizcom Generator (https://www.vizcom.co).
+Fig. 8 - Vizcom Generator (
 Moving to more specific functionalities of AI applications, with the
 neural style transfer method it is possible to generate a new image
 through interpolating the style of one image, the style image, with the
@@ -806,13 +805,13 @@ one of the first successful applications of image style transfer using
 convolutional neural networks. The system generates new images by
 manipulating the content and style images. The result is that random
 photos (content image) are given the appearance of famous works of
-art (style image) (fig. 9).
+art (style image).
 Fig. 9 - Neural style transfer (Gatys et al., 2016).
 This AI capability acquires new relevance if applied to the concept
 phase of product design, as demonstrated in the model proposed by
 Quan et al. (2018), where Kansei Engineering and a neural style transfer system cooperate to achieve a ready-made product autonomously.
 Here the first system identifies the users' preferences, and based on
-these, the second one generates the final image (fig. 10).
+these, the second one generates the final image.
 Fig. 10 - Examples of Style transfer applied to products (Quan et al., 2018).
 The presented GANS applications and similar (Chai et al., 2018)
 can generate a detailed product idea without human intervention,
@@ -840,13 +839,13 @@ artistic and technical shortcomings of the user, who may not complete
 the same work manually with equally good outputs.
 In the method Zhang et al. (2018) proposed, we can find another AI
 application that incorporates a different input type: it generates photographic images from the textual input of semantic image descriptions.
-The model analyses the text provided by the user recognises the semantic elements that should be present in the final scene, and synthesises a new image accordingly (fig. 12).
+The model analyses the text provided by the user recognises the semantic elements that should be present in the final scene, and synthesises a new image accordingly.
 Fig. 12 - AI-generated images based on the textual input «This little bird has a white
 breast and belly, with a grey crown and black secondaries» (Z. Zhang et al., 2018).
 The AI program Dall-e, although developed by OpenAI
-(https://openai.com) recently, has already demonstrated incredible potential, generating images of non-existing things by combining very
+( recently, has already demonstrated incredible potential, generating images of non-existing things by combining very
 distant concepts, contents, and styles, such as the Avocado armchair
-(fig. 13).
+.
 Such tools can provide the designer with specific material to be employed in several ways throughout the concept phase, such as inspirational material, sketches, aesthetic and chromatic tests, and scene
 building. These cases are particularly significant because the designer
 is no longer expected to translate their ideas through purely visual
@@ -856,7 +855,7 @@ Lastly, Reed et al. (2016) proposed a new model, the Generative
 Adversarial What-Where Network (GAWWN), which combines the
 text-based input of the image's semantic description with a topological
 input, associating what should be displayed with the location in which
-it should be displayed (fig. 14). In this way, the user is given greater
+it should be displayed. In this way, the user is given greater
 control and consequently a more comprehensive range of possible uses
 over the output generated.
 Fig. 13 - AI-generated images based on the textual input «An avocado-shaped chair»
@@ -886,12 +885,12 @@ of simple visual concepts. Humans and AI draw a line alternately until
 the drawing is complete.
 The case study shows that collaboratively completed drawings
 maintain the recognisability of the drawn object thanks to the maintenance of its semantic properties, which are attributable neither exclusively to humans nor machines, but to the effort of both, establishing
-AI as a thinking companion in the creative process (fig. 15).
+AI as a thinking companion in the creative process.
 In another collaborative sketching tool, proposed by Davis et al.
 (2016) and called Drawing Apprentice, AI can recognise the semantic
 information contained in the input drawing provided by the user and,
 based on that, draw from scratch either identical or complementary
-objects (fig. 16). For example, when the user draws an aircraft, in the
+objects. For example, when the user draws an aircraft, in the
 first case, the AI responds by drawing another plane, while in the second case, the AI responds by drawing clouds.
 Fig. 15 - Collabdraw (Fan et al., 2019).
 Fig. 16 - Drawing modes using sketch recognition to draw similar (top) and complimentary (bottom) objects next to the user's most recently drawn object. The agent
@@ -938,7 +937,7 @@ Through AI, Dreamcatcher receives the criteria established by the designer on th
 weight limits, stress, materials, cost, and reference models, and synthesises them into coherent proposals. In this way, within a short time,
 the designer has at her disposal a large number of ready-made models,
 which are formally correct and with unique solutions, to choose from
-(fig. 17).
+.
 Fig. 17 - Autodesk Dreamcatcher (Williamson, 2017).
 Throughout the iterative process, Dreamcatcher performs the myriad
 calculations needed to ensure that each proposed design meets the specified
@@ -947,7 +946,7 @@ Daugherty, 2018, p. 6).
 Another framework conceptually similar to Dreamcatcher, which
 considers both engineering performance and aesthetics simultaneously, has been proposed by Oh et al. (2019). From a simple input
 provided by the user, the model can autonomously generate several
-topologically optimised solutions of varying complexity (fig. 18).
+topologically optimised solutions of varying complexity.
 The next step in the technology will be to recognise the engineering
 and aesthetic properties mentioned above and the semantic properties.
 In this way, the designer will provide AI with both quantitative inputs,
@@ -963,21 +962,21 @@ used in the multimedia field, such as communication design, photography, graphic
 industrial product development, given the broad spectrum of activities
 included in the design process.
 Among the most popular systems is Adobe Sensei. Adobe embedded artificial intelligence in its software, predicting the user's intentions and related input commands to speed up specific actions, such as
-selecting a tool (fig. 19), segmenting an image, auto-adjusting parameters, and searching for ideas for mood boards.
+selecting a tool, segmenting an image, auto-adjusting parameters, and searching for ideas for mood boards.
 Fig. 19 - Adobe Sensei subject select tool (Crewe, 2020).
-Fig. 20 - Sketch2Render (https://www.vizcom.co)
+Fig. 20 - Sketch2Render (
 Further on, a particularly significant type of application for the concept phase concerns AI models capable of generating colour palettes
 in line with user input, such as Coolors.co, Colourlab AI and Khroma.
 Sketch2Render (S2R), a software developed by Vizcom, detects the
 sketch provided by the user and generates an output that simulates the
-rendering of a 3D model (fig. 20).
+rendering of a 3D model.
 For this type of AI application, we are not talking about fundamental changes in the design process, but rather speeding up everyday and
 iterative actions, which in the long run considerably reduce the human
 resources employed, or instead, optimise their allocation.
 Camburn et al. (2020) presented a method of automatic evaluation
 of design concepts through ML-based creativity metrics from a large
 set of crowdsourced design ideas using a machine learning-based approach. The system is a concept benchmarking tool, capable of analysing many design proposals, evaluating them according to the parameters of Novelty and Level of Detail, and ranking them from best
-to worst (fig. 21).
+to worst.
 Fig. 21 - AI-Ranked distribution (Camburn et al., 2020).
 Similar tools would allow designers to generate, evaluate, and select a more significant number of design ideas, thus expanding the pool
 from which drawing for their concept, improving the overall design
@@ -1017,7 +1016,7 @@ According to Salas et al. (1992), a group is:
 a distinguishable set of two or more people who interact dynamically, interdependently and adaptively towards a common and valued goal/objective/ mission,
 who have each been assigned specific roles or functions to perform, and who
 have a limited life span of membership (Salas et al., 1992, p. 4).
-While for Bratman (1992), the key factors that define a group are: the commitment to mutual support and the overall activity; the responsiveness of the members to each other's needs; the meshing of the team members' individual plans into a joint program. Reading both definitions, it might be argued that the definition of a group is strictly related with the description of the interrelation between its members. Therefore, in our view, the nature of the intelligence of the group members might be different (i.e., human or artificial), as their identification as a group is more related to how they are involved and how they mutually relate with each other. For this reason, these two definitions might still be valid if the group includes nonhuman agents as well (i.e., AI systems). It follows that to achieve the status of group, both parties must fulfil their duties as teammates, and in particular: not only does the machine have to relate to and accommodate human wants and needs, but also, to some extent, the human is called to reciprocate (Degani et al., 2017, p. 1). To do this, however, a human must acquire a greater awareness of the subject through a deeper understanding of machines' limits and capabilities. Pandya et al. (2019) and Zhang et al. (2021) demonstrated that, so far, human-machine collaboration can achieve better outcomes when the paired machine performs (slightly) better than the human. On the contrary, it is likely to achieve poorer results if the machine performs the same or worse than the human. In other words, when the human-AI collaboration is implemented to execute a certain task, the AI should provide outputs that consistently increase the team's performance. For example, Zhang et al. (2021) tested the impact of AI on human design teams through a human subject study, which consisted in designing a bridge in accordance with specific criteria. The results showed that «AI boosts the initial performance of low-performing teams only but always hurts the performance of high-performing teams» (G. Zhang et al., 2021, p. 21). We defined this principle as the AI>human rule which means that, in order to achieve optimal results for a specific task, AI agents should be more performing than human agents. The AI>human principle determines a series of relevant consequences that can provide a better understanding of how to employ AI more effectively in a given specific activity (fig. 1). The first consequence is the acknowledgment of the AI's predisposition in performing simple and repetitive tasks, which do not require complex cognitive skills of problem-solving. In such tasks, AI is usually more efficient than humans, especially for the speed of execution and management of big data. In addition, a redistribution of activities within the design process that streamlines the number of alienating and repetitive tasks allows humans to concentrate on activities that are more suited to their capacities, enhancing them (Rajpurohit et al., 2020). This leads to the second consequence, namely the importance of complementarity in collaboration with the machine. Indeed, although humans and AI can establish a collaborative relationship, they have (still) distinct capabilities and characteristics, meaning that the correct allocation of tasks and competencies is crucial for the work's success. As stated earlier, improper use of AI in a field of action where it does not reach the same level of human performance would lower the quality of the whole phase, thus being counterproductive. Fig. 1 - The main consequences of the rule AI>Human. Finally, the last consequence concerns the tendency of AI to improve the quality of work of low-performing teams (Pandya et al., 2019; G. Zhang et al., 2021). Low-performing human teams expand the possibilities of using the machine, which can eventually compensate for the team's shortcomings. Although this may seem of little interest, AI could guarantee a minimum level of performance for a team, stabilising the quality of output and avoiding or limiting design failures. On the other hand, in the context of a high-performing team and at the current state of the technology, AI should be employed carefully, within fewer fields of action such as iterative or AI-exclusive activities, since the possibility of worsening the overall performance of the team becomes higher. Understanding the human and machine's limits is crucial for proper human-AI collaboration. It makes it possible to define the forces in play according to the AI>Human rule, allowing a conscious redistribution of the team's resources to ensure improved performance. Based on this, it is recommended to carefully plan who will carry out a given activity: only the AI system if the human agents could hinder it; only the human agents if the AI system could slow them; or both if combining efforts would lead to greater efficiency and better results. It is essential to clarify that these assumptions apply as long as the design process is linear. Group dynamics may be altered when unforeseen or unexpected events occur, such as the redefinition of the problem addressed in the project. The study by Demir et al. (2019) indeed shows that groups formed by both human and non-human agents referred to as synthetic groups exhibit a high level of stability, which also leads to a high level of rigidity. Therefore, a synthetic group presents a double face: on the one hand the group is highly efficient when operating in a stable environment; on the other hand, due to the low adaptability caused by rigidity, the group's efficiency may vary and be impaired when operating in a highly dynamic environment. However, the work of McNeese et al. (2021), which builds upon the research of Demir et al. mentioned above, also reveals that in contrast to groups composed entirely of human agents, synthetic groups can significantly improve their efficiency - described as coordinated awareness of the situation by teams (CAST), over time. The potential conflicts caused by a contingency in the design process may result from the human agents' inexperience to work alongside non-human agents under certain circumstances. This implies that conflicts may possibly be lessened due to the human-machine dynamic and that: developing coordination and team situation awareness (TSA) in human-machine teams is feasible depending on the context in which the teamwork is taking place" (McNeese et al., 2021, p. 11). In conclusion, the integration of AI within project teams may present some challenges and require a certain degree of awareness to be positively employed. It will be far more intuitive and safer in the future, thanks to the constant development of technology paired with the continuous learning of human agents in interacting with it.
+While for Bratman (1992), the key factors that define a group are: the commitment to mutual support and the overall activity; the responsiveness of the members to each other's needs; the meshing of the team members' individual plans into a joint program. Reading both definitions, it might be argued that the definition of a group is strictly related with the description of the interrelation between its members. Therefore, in our view, the nature of the intelligence of the group members might be different (i.e., human or artificial), as their identification as a group is more related to how they are involved and how they mutually relate with each other. For this reason, these two definitions might still be valid if the group includes nonhuman agents as well (i.e., AI systems). It follows that to achieve the status of group, both parties must fulfil their duties as teammates, and in particular: not only does the machine have to relate to and accommodate human wants and needs, but also, to some extent, the human is called to reciprocate (Degani et al., 2017, p. 1). To do this, however, a human must acquire a greater awareness of the subject through a deeper understanding of machines' limits and capabilities. Pandya et al. (2019) and Zhang et al. (2021) demonstrated that, so far, human-machine collaboration can achieve better outcomes when the paired machine performs (slightly) better than the human. On the contrary, it is likely to achieve poorer results if the machine performs the same or worse than the human. In other words, when the human-AI collaboration is implemented to execute a certain task, the AI should provide outputs that consistently increase the team's performance. For example, Zhang et al. (2021) tested the impact of AI on human design teams through a human subject study, which consisted in designing a bridge in accordance with specific criteria. The results showed that «AI boosts the initial performance of low-performing teams only but always hurts the performance of high-performing teams» (G. Zhang et al., 2021, p. 21). We defined this principle as the AI>human rule which means that, in order to achieve optimal results for a specific task, AI agents should be more performing than human agents. The AI>human principle determines a series of relevant consequences that can provide a better understanding of how to employ AI more effectively in a given specific activity. The first consequence is the acknowledgment of the AI's predisposition in performing simple and repetitive tasks, which do not require complex cognitive skills of problem-solving. In such tasks, AI is usually more efficient than humans, especially for the speed of execution and management of big data. In addition, a redistribution of activities within the design process that streamlines the number of alienating and repetitive tasks allows humans to concentrate on activities that are more suited to their capacities, enhancing them (Rajpurohit et al., 2020). This leads to the second consequence, namely the importance of complementarity in collaboration with the machine. Indeed, although humans and AI can establish a collaborative relationship, they have (still) distinct capabilities and characteristics, meaning that the correct allocation of tasks and competencies is crucial for the work's success. As stated earlier, improper use of AI in a field of action where it does not reach the same level of human performance would lower the quality of the whole phase, thus being counterproductive. Fig. 1 - The main consequences of the rule AI>Human. Finally, the last consequence concerns the tendency of AI to improve the quality of work of low-performing teams (Pandya et al., 2019; G. Zhang et al., 2021). Low-performing human teams expand the possibilities of using the machine, which can eventually compensate for the team's shortcomings. Although this may seem of little interest, AI could guarantee a minimum level of performance for a team, stabilising the quality of output and avoiding or limiting design failures. On the other hand, in the context of a high-performing team and at the current state of the technology, AI should be employed carefully, within fewer fields of action such as iterative or AI-exclusive activities, since the possibility of worsening the overall performance of the team becomes higher. Understanding the human and machine's limits is crucial for proper human-AI collaboration. It makes it possible to define the forces in play according to the AI>Human rule, allowing a conscious redistribution of the team's resources to ensure improved performance. Based on this, it is recommended to carefully plan who will carry out a given activity: only the AI system if the human agents could hinder it; only the human agents if the AI system could slow them; or both if combining efforts would lead to greater efficiency and better results. It is essential to clarify that these assumptions apply as long as the design process is linear. Group dynamics may be altered when unforeseen or unexpected events occur, such as the redefinition of the problem addressed in the project. The study by Demir et al. (2019) indeed shows that groups formed by both human and non-human agents referred to as synthetic groups exhibit a high level of stability, which also leads to a high level of rigidity. Therefore, a synthetic group presents a double face: on the one hand the group is highly efficient when operating in a stable environment; on the other hand, due to the low adaptability caused by rigidity, the group's efficiency may vary and be impaired when operating in a highly dynamic environment. However, the work of McNeese et al. (2021), which builds upon the research of Demir et al. mentioned above, also reveals that in contrast to groups composed entirely of human agents, synthetic groups can significantly improve their efficiency - described as coordinated awareness of the situation by teams (CAST), over time. The potential conflicts caused by a contingency in the design process may result from the human agents' inexperience to work alongside non-human agents under certain circumstances. This implies that conflicts may possibly be lessened due to the human-machine dynamic and that: developing coordination and team situation awareness (TSA) in human-machine teams is feasible depending on the context in which the teamwork is taking place" (McNeese et al., 2021, p. 11). In conclusion, the integration of AI within project teams may present some challenges and require a certain degree of awareness to be positively employed. It will be far more intuitive and safer in the future, thanks to the constant development of technology paired with the continuous learning of human agents in interacting with it.
 The educational issue gains a renewed relevance since designers
 can learn and improve over time to collaborate with AI agents. Proper
 training on the implementation and usage of AI systems would expand
@@ -1055,7 +1054,7 @@ to assess for humans, increasing the risk of trusting non-humans too
 much or too little. Over-trust can condition human agents into complacent states and misuse, leading to costly mistakes. Under-trust, on
 the other hand, «can cause inefficient monitoring and unbalanced
 workload, leading to disuse of a machine or the avoidance of a person»
-(de Visser et al., 2020, p. 460) (fig. 2).
+(de Visser et al., 2020, p. 460).
 This type of criticality derives from the person's predispositions,
 which manifest mainly as biases, intended as preconceived opinions
 based on personal convictions and general assumptions that can
@@ -1209,12 +1208,12 @@ questions:
 «To what extent and in which way do you feel AI has influenced your creativity? »,. «In terms of trust, how do you feel about the AI suggestions during the workshop? ».
 John Helou, Francesco Lamperti, Célian Le Bolloch, Mika Lessmann, Michela Moretti,
 Francesca Piazzo, Nicolle Ruiz, Fulvio Seva, Alessia Stifano, Riccardo Tonin, JulianMalte Wenning.
-The AI systems Google, Sketch-rnn and Coolors.co (fig. 1) were
+The AI systems Google, Sketch-rnn and Coolors.co were
 selected according to three criteria.
 Ease of use. given the short timeframe of the workshop, participants needed to interface with the machine immediately and intuitively. The aim was to ensure that the development of the humanAI relationship, which was the proper focus of the investigation, was not hindered by critical issues associated with using the AI systems. Moreover, the selection of familiar tools allowed participants to see how AI is already present and often hidden in everyday digital systems.
 Fig. 1 - In order: Google, Sketch-rnn and Coloors.co.
 Affinity with the design phase. the selected AI systems needed to fit coherently into the three design phases of research, sketching, and colour selection, and to assist the participants in generating the final outputs. Different human-AI relationships. different AI systems were chosen in terms of familiarity, efficiency, and purpose, to investigate the collaborative relationships established. Google, familiar and efficient, was selected to play the role of professor within the groups, i.e., an extremely competent figure who is easily trusted and hardly questioned. Sketch-rnn, engaging but still limited, plays the role of a non-expert teammate in sketching. Coloors.co, specialised in colour palettes, is much closer to the figure of an expert teammate in the knowledge of chromatic matching.
-The results of the workshop were collected with a qualitative approach by analysing (fig. 2):
+The results of the workshop were collected with a qualitative approach by analysing:
 the participants' responses to the form A and B; the workshop outcomes provided by the design activity; the results of the focus group run by two facilitators at the end of the design activity. Hereafter, all the results are described according to the specific phase of the design activity. Fig. 2 - Data collected from the workshop.
 Fig. 3 - In red: participants who have worsened their view; in green: participants who
 have improved their view.
@@ -1335,12 +1334,12 @@ we can affirm that simultaneous groups operated within a well-defined
 working space, where humans and AI share common working practices, intentions, and goals, generating an efficient environment. However, the same environment risks being limited and favouring a convergent rather than a divergent thinking. This is because the established collaboration between humans and AI, although allowing group
 members to be aligned, is the result of an intrusive and unidirectional
 action of the AI towards the human agents, forced to comply with the
-needs of the machine without any possibility of negotiation (fig. 4).
+needs of the machine without any possibility of negotiation.
 Fig. 4 - AI forces its constrictions to the simultaneous team.
 In the case of delayed groups, instead, the participants' development of the project idea without AI significantly increases the risk of
 generating a contrast when AI is introduced into the creative process.
 This happens because the initial concept, born from the work of the
-two human agents, must be submitted to Sketch-rnn, implying a realignment (fig. 5) with its limits and functionalities.
+two human agents, must be submitted to Sketch-rnn, implying a realignment with its limits and functionalities.
 Fig. 5 - Process of realignment.
 The realignment is simple if the initial idea matches the AI needs
 by coincidence or planning. It is complex if the initial idea requires
@@ -1361,7 +1360,7 @@ not interpret the frog-sofa in a purely formal dimension like AI is
 meant to do (i.e., a sofa that reminds a frog). Instead, they based their
 design idea on the way of seating (i.e., a sofa that makes you sit like a
 frog), generating a fracture between human and non-human agent objectives. Said fracture compromised any collaboration attempt in the
-team (fig. 6).
+team.
 We can also observe that the participants in delayed groups, since
 they did not have to come to terms with the AI systems at the beginning of the sketching phase, had greater freedom of thought, resulting
 in sketches that were often more complex, detailed, and original than
@@ -1391,7 +1390,7 @@ struggles to find a balance for both simultaneous and delayed groups,
 showing excessive intrusiveness of the AI in the first case and the human in the second.
 Fig. 7 - Colour palettes from simultaneous groups.
 Participants from the simultaneous groups built colour palettes that
-were very similar to each other and, to some extent, almost monochromatic (fig. 7). On the contrary, after defining their colour palette autonomously, the human agents of the delayed groups hardly made any
+were very similar to each other and, to some extent, almost monochromatic. On the contrary, after defining their colour palette autonomously, the human agents of the delayed groups hardly made any
 change following the suggestions of the AI system, often limiting its
 usage to obtaining a copy-paste result of the initial palette. This indicates a creative process heavily cantered on the human agent, where
 human-machine collaboration never occurs.
@@ -1400,7 +1399,7 @@ imposition of the machine's intentions upon the participants. In the
 specific case of coolors.co, this imposition concerns considering the
 chromatic dimension as the only criterion for colour selection: simultaneous groups, immediately having come into contact with the AI,
 were induced unconsciously to adopt this criterion without putting it
-into question (fig. 8).
+into question.
 Fig. 8 - Colour palettes from delayed groups. Outputs without AI on the left and outputs with AI on the right.
 On the other hand, the delayed groups, having some time to work
 before introducing AI, were free to consider different dimensions related to colour, such as the semantic value, material, or context. The
@@ -1495,7 +1494,7 @@ Fig. 9 - Discriminating factors that can affect the balance of trust in a Human-
 The human-AI relationship must consider the balance of trust between the parts involved. During the workshop, participants followed
 Google and Coolors. co's suggestions more frequently than Sketchrnn ones, showing how groups adopted a more or less open stance towards the three AI systems used.
 The main factors that can significantly affect the balance of trust in
-a collaborative Human-AI relationship are (fig. 9):
+a collaborative Human-AI relationship are:
 analyses, and evaluates the AI system's work repeatedly and gradually increases her understanding of the machine. This process establishes the designer's judgment on the level of AI competence
 and the consequent trust she is comfortable granting. This can lead
 to over-trust when AI provides numerous useful outputs and under-trust when not. An example of this last phenomenon is the participants' progressive rejection of Sketch-rnn's suggestions.
@@ -1594,250 +1593,236 @@ safe relationships in human-AI collaborations by guaranteeing efficiency for the
 References
 Agard, B., & Kusiak, A. (2004). Data-mining-based methodology for the design of
 product families. International Journal of Production Research, 42(15),
-2955-2969. https://doi.org/10.1080/00207540410001691929
+2955-2969.
 Alhaji, B., Beecken, J., Ehlers, R., Gertheiss, J., Merz, F., Müller, J. P., Prilla, M.,
 Rausch, A., Reinhardt, A., Reinhardt, D., Rembe, C., Rohweder, N.,
 Schwindt, C., Westphal, S., & Zimmermann, J. (2020). Engineering Human
 Machine Teams for Trusted Collaboration. Big Data and Cognitive
-Computing, 4(35). https://doi.org/10.3390/bdcc4040035
+Computing, 4(35).
 Bansal, G., Zhou, J., Fok, R., Ribeiro, M. T., & Weld, D. S. (2021). Does the
 Whole Exceed its Parts? The Effect of AI Explanations on Complementary
 Team Performance. In Proceedings of the 2021 CHI Conference on Human
-Factors in Computing Systems (p. 16). Association for Computing
-Machinery. https://dl.acm.org/doi/10.1145/3411764.3445717
+Factors in Computing Systems. Association for Computing
+Machinery.
 Barsade, S. G., & Gibson, D. E. (2007). Why does affect matter in organizations?
 Academy of Management Perspectives, 21(1), 36-59.
-https://doi.org/10.5465/AMP.2007.24286163
-Beaney, M. (2005). Imagination and Creativity. Open University Worldwide.
+
 Bonnardel, N., & Zenasni, F. (2010). The Impact of Technology on Creativity in
 Design: An Enhancement? Creativity and Innovation Management, 19(2),
-180-191. https://doi.org/10.1111/j.1467-8691.2010.00560.x
+180-191.
 Brand, R., & Rocchi, S. (2011). Rethinking value in a changing landscape and
 business transformation. In Philips Design.
 Bratman, M. E. (1992). Shared Cooperative Activity. The Philosophical Review,
-101(2), 327-341. https://www.jstor.org/stable/2185537
-Brown, T. (2009). Change by design: How design thinking transforms
+101(2), 327-341.
 organizations and inspires innovation. HarperBusiness.
 Bürdek, B. E. (2015). Design: History, Theory and Practice of Product Design
 (2nd ed.). Birkhäuser Verlag GmbH.
 Camburn, B., He, Y., Raviselvam, S., Luo, J., & Wood, K. (2020). Machine
 learning-based design concept evaluation. Journal of Mechanical Design,
-Transactions of the ASME, 142(3), 1-15. https://doi.org/10.1115/1.4045126
+Transactions of the ASME, 142(3), 1-15.
 Cautela, C., Mortati, M., Dell'Era, C., & Gastaldi, L. (2019). The impact of
 artificial intelligence on design thinking practice: Insights from the
 ecosystem of startups. Strategic Design Research Journal, 12(1), 114-134.
-https://doi.org/10.4013/sdrj.2019.121.08
+
 Chai, C., Liao, J., Zou, N., & Sun, L. (2018). A one-to-many conditional
 generative adversarial network framework for multiple image-to-image
 translations. Multimedia Tools and Applications, 77(17), 22339-22366.
-https://doi.org/10.1007/s11042-018-5968-7
+
 Chen, L., Wang, P., Dong, H., Shi, F., Han, J., Guo, Y., Childs, P. R. N., Xiao, J.,
 & Wu, C. (2019). An artificial intelligence based data-driven approach for
 design. Journal of Visual Communication and Image Representation,
-61(1047-3203), 10-22. https://doi.org/10.1016/j.jvcir.2019.02.009
+61(1047-3203), 10-22.
 Churchman, C. W. (1967). Guest Editorial: Wicked Problems. Management
-Science, 14(4), B141-B142. //www.jstor.org/stable/2628678
-Cooper, R. (2019). Design research - Its 50-year transformation. Design Studies,
-65, 6-17. https://doi.org/10.1016/j.destud.2019.10.002
+Science, 14(4), B141-B142. //
+65, 6-17.
 Crewe, D. J. (2020). First Update to Photoshop for iPad Released - Includes
 Adobe Sensei AI Powered Subject Select Tool.
-https://www.slrlounge.com/first-update-to-photoshop-for-ipad-releasedincludes-adobe-sensei-ai-powered-subject-select-tool/
+
 Davis, N., Hsiao, C.-P., Singh, K. Y., & Magerko, B. (2016). Co-Creative Drawing
 Agent with Object Recognition. The Twelfth AAAI Conference on Artificial
-Intelligence and Interactive Digital Entertainment (AIIDE-16), October, 915. www.aaai.org
+Intelligence and Interactive Digital Entertainment (AIIDE-16), October, 915.
 De Bono, E. (1967). The use of lateral thinking.
 de Visser, E. J., Pak, R., Shaw, T. H., Peeters, M. M. M., Neerincx, M. A., Jung,
 M. F., & Kohn, S. (2020). Towards a Theory of Longitudinal Trust
 Calibration in Human - Robot Teams. International Journal of Social
-Robotics, 12(2), 459-478. https://doi.org/10.1007/s12369-019-00596-x
+Robotics, 12(2), 459-478.
 Degani, A., Goldman, C. V., Deutsch, O., & Tsimhoni, O. (2017). On humanmachine relations. Cognition, Technology and Work, 19(2-3), 211-231.
-https://doi.org/10.1007/s10111-017-0417-3
+
 Demir, M., Likens, A. D., Cooke, N. J., Amazeen, P. G., & McNeese, N. J. (2019).
 Team coordination and effectiveness in human-autonomy teaming. IEEE
 Transactions on Human-Machine Systems, 49(2), 150-159.
-https://doi.org/10.1109/THMS.2018.2877482
+
 Djajadiningrat, T., Wensveen, S., Frens, J., & Overbeeke, K. (2004). Tangible
 products: Redressing the balance between appearance and action. Personal
-and Ubiquitous Computing, 8(5), 294-309. https://doi.org/10.1007/s00779004-0293-8
+and Ubiquitous Computing, 8(5), 294-309.
 Dosovitskiy, A., Springenberg, J. T., Tatarchenko, M., & Brox, T. (2017).
-Learning to Generate Chairs , Tables and Cars with Convolutional Networks.
+Learning to Generate Chairs, Tables and Cars with Convolutional Networks.
 IEEE Transactions on Pattern Analysis and Machine Intelligence, 39(4),
 692-705.
-Fan, J. E., Dinculescu, M., & Ha, D. (2019). collabdraw : An Environment for
+Fan, J. E., Dinculescu, M., & Ha, D. (2019). collabdraw: An Environment for
 Collaborative Sketching with an Artificial Agent. Proceedings of the 2019 on
 Creativity and Cognition, 556-561.
-https://doi.org/10.1145/3325480.3326578
-Findeli, A. (2001). Rethinking Design Education for the 21st Century: Theoretical,
+
 Methodological, and Ethical Discussion. Design Issues, 17(1), 5-17.
-https://doi.org/10.1162/07479360152103796
+
 Gatys, L. A., Ecker, A. S., & Bethge, M. (2016). Image Style Transfer Using
 Convolutional Neural Networks. IEEE Conference on Computer Vision and
 Pattern Recognition (CVPR), 2099-2104.
-https://doi.org/10.1109/ICRIEECE44171.2018.9008937
+
 Ha, D., & Eck, D. (2018). A neural representation of sketch drawings. 6th
 International Conference on Learning Representations, ICLR 2018 -
 Conference Track Proceedings.
 Ha, D., Jongejan, J., & Johnson, I. (2017). Draw Together with a Neural Network.
-https://magenta.tensorflow.org/sketch-rnn-demo
-Heskett, J. (1980). Industrial Design. Thames and Hudson.
+
 Isgrò, F. (2020). Artificial Intelligence in Design [Politecnico di Milano].
-https://www.politesi.polimi.it/handle/10589/165335
+
 Johansson-Sköldberg, U., Woodilla, J., & Çetinkaya, M. (2013). Design thinking:
 Past, present and possible futures. Creativity and Innovation Management.
-https://doi.org/10.1111/caim.12023
+
 Jung, M. F., Šabanović, S., Eyssel, F., & Fraune, M. (2017). Robots in groups and
 teams. In CSCW 2017 - Companion of the 2017 ACM Conference on
-Computer Supported Cooperative Work and Social Computing (pp. 401407). Association for Computing Machinery.
-https://doi.org/10.1145/3022198.3022659
+Computer Supported Cooperative Work and Social Computing. Association for Computing Machinery.
+
 Karras, T., Aila, T., Laine, S., & Lehtinen, J. (2018). Progressive growing of GANs
 for improved quality, stability, and variation. 1-26.
 Karras, T., Laine, S., & Aila, T. (2019). A style-based generator architecture for
 generative adversarial networks. Proceedings of the IEEE Computer Society
-Conference on Computer Vision and Pattern Recognition, 2019-June, 43964405. https://doi.org/10.1109/CVPR.2019.00453
+Conference on Computer Vision and Pattern Recognition, 2019-June, 43964405.
 Kern, M. L., Park, G., Eichstaedt, J. C., Schwartz, H. A., Sap, M., Smith, L. K., &
 Ungar, L. H. (2016). Gaining insights from social media language:
 Methodologies and challenges. Psychological Methods, 21(4), 507-525.
 Krämer, N. C., Pütten, A. M. Von Der, & Eimler, C. (2012). Human-Computer
 Interaction: The Agency Perspective. 396(January), 263-285.
-https://doi.org/10.1007/978-3-642-25691-2
-Krippendorff, K. (2006). The semantic turn: A new foundation for design.
+
 CRC/Taylor & Francis.
 Lei, X., & Rau, P. P. (2021). Should I Blame the Human or the Robot? Attribution
 Within a Human - Robot Group. International Journal of Social Robotics,
-13(2), 363-377. https://doi.org/10.1007/s12369-020-00645-w
+13(2), 363-377.
 Liao, J., Hansen, P., & Chai, C. (2020). A framework of artificial intelligence
 augmented design support. Human-Computer Interaction, 35(5-6), 511-544.
-https://doi.org/10.1080/07370024.2020.1733576
+
 Liapis, A., Yannakakis, G. N., Alexopoulos, C., & Lopes, P. (2016). Can
 computers foster human users' creativity? Theory and praxis of mixedinitiative co-creativity. Digital Culture & Education, 8(2).
-https://www.um.edu.mt/library/oar/bitstream/123456789/29476/1/Can_comp
+
 uters_foster_human_users_creativity_theory_and_praxis_of_2016.pdf
 Lopez, C. E., Miller, S. R., & Tucker, C. S. (2019). Exploring Biases Between
 Human and Machine Generated Designs. Journal of Mechanical Design,
-Transactions of the ASME, 141(2). https://doi.org/10.1115/1.4041857
-Lubart, T. (2005). How can computers be partners in the creative process :
+Transactions of the ASME, 141(2).
 Classification and commentary on the Special Issue. International Journal of
 Human Computer Studies, 63(4-5 SPEC. ISS.), 365-369.
-https://doi.org/10.1016/j.ijhcs.2005.04.002
-Luhmann, N. (2018). Trust and Power. John Wiley and Sons.
+
 Mayer, R. C., Davis, J. H., & Schoorman, F. D. (1995). An Integrative Model of
 Organizational Trust. The Academy of Management Review, 20(3), 709-734.
 McNeese, N. J., Demir, M., Cooke, N. J., & She, M. (2021). Team Situation
 Awareness and Conflict: A Study of Human-Machine Teaming. Journal of
 Cognitive Engineering and Decision Making.
-https://doi.org/10.1177/15553434211017354
+
 Mortati, M., & Bertola, P. (2021). Saperi indisciplinati nell'era digitale. In Diid
 disegno industriale. Vol. 70-71-72: Design 2030: saperi Formazione
-pratiche (pp. 135-141).
+pratiche.
 Neerincx, M. A., Waa, J. Van Der, & Kaptein, F. (2018). Using Perceptual and Cognitive
 Explanations for Enhanced Human-Agent Team Performance. In Lecture Notes in
 Computer Science (including subseries Lecture Notes in Artificial Intelligence and
 Lecture Notes in Bioinformatics) (Vol. 1, pp. 204-214). Springer International
-Publishing. https://doi.org/10.1007/978-3-319-91122-9
+Publishing.
 Oh, S., Jung, Y., Kim, S., Lee, I., & Kang, N. (2019). Deep Generative Design:
 Integration of Topology Optimization and Generative Models. Journal of
 Mechanical Design, 141(11).
-https://asmedigitalcollection.asme.org/mechanicaldesign/article/141/11/1114
+
 05/955342/Deep-Generative-Design-Integration-of-Topology
 Óhéigeartaigh, S. S., & Liu, Z. (2020). Overcoming Barriers to Cross-cultural
 Cooperation in AI Ethics and Governance. Philosophy and Technology,
 33(4), 571-593.
-Oxman, R. (2006). Theory and design in the first digital age. Design Studies, 27(3),
-229-265. https://doi.org/10.1016/j.destud.2005.11.002
+229-265.
 Pan, Y., Burnap, A., Hartley, J., Gonzalez, R., & Papalambros, P. Y. (2017). Deep
 design: Product aesthetics for heterogeneous markets. Proceedings of the
 ACM SIGKDD International Conference on Knowledge Discovery and Data
 Mining, Part F1296(1), 1961-1970.
-https://doi.org/10.1145/3097983.3098176
+
 Pandya, R., Huang, S. H., Hadfield-menell, D., & Dragan, A. D. (2019). HumanAI Learning Performance in Multi-Armed Bandits. AAAI/ACM Conference
 on AI, Ethics, and Society (AIES '19), 369-375.
 Park, T., Liu, M. Y., Wang, T. C., & Zhu, J. Y. (2019). Semantic image synthesis
 with spatially-adaptive normalization. Proceedings of the IEEE Computer
-Society Conference on Computer Vision and Pattern Recognition, 2019June, 2332-2341. https://doi.org/10.1109/CVPR.2019.00244
+Society Conference on Computer Vision and Pattern Recognition, 2019June, 2332-2341.
 Plattner, H., Christoph Meinel, & Larry Leifer. (2011). Design Thinking
 Understand - Improve - Apply. Springer.
-https://doi.org/10.1007/978-3-642-13757-0
-Poetz, M. K., & Schreier, M. (2012). The Value of Crowdsourcing : Can Users
+
+Poetz, M. K., & Schreier, M. (2012). The Value of Crowdsourcing: Can Users
 Really Compete with Professionals in Generating New Product Ideas?.
-29(2), 245-256. https://doi.org/10.1111/j.1540-5885.2011.00893.x
+29(2), 245-256.
 Quan, H., Li, S., & Hu, J. (2018). Product Innovation Design Based on Deep
 Learning and Kansei Engineering. Applied Sciences, 8(2397).
-https://doi.org/10.3390/app8122397
+
 Rajpurohit, N., Saxena, M., Yadav, R., & Chande, P. K. (2020). Investigating
 Impact of Artificial Intelligence in Deployment of Effective Project Teams.
 International Journal of Advanced Science and Technology, 29(8), 382-391.
-http://sersc.org/journals/index.php/IJAST/article/view/10518
+
 Ramesh, A., Pavlov, M., Goh, G., & Gray, S. (2021). DALL·E: Creating Images
-from Text. https://openai.com/blog/dall-e/
-Rampino, L. (2018). Evolving Perspectives in Product Design: From Mass
+from Text.
 Production to Social Awareness. FrancoAngeli.
 Redström, J. (2006). Towards user design? on the shift from object to user as the
 subject of design. Design Studies, 27(2), 123-139.
-https://doi.org/10.1016/j.destud.2005.06.001
+
 Reed, S., Akata, Z., Mohan, S., Tenka, S., Schiele, B., & Lee, H. (2016). Learning
 what and where to draw. Advances in Neural Information Processing
 Systems, Nips, 217-225.
 Salas, E., Dickinson, T. L., Sharolyn A. Converse, & Tannenbaum, S. I. (1992).
 Toward an understanding of team performance and training.
 Schmitt, P. (n.d.). The Chair Project (Four Classics). Retrieved February 9, 2022,
-from https://philippschmitt.com/work/chair
-Schmitt, P., & Weiß, S. (2018). The Chair Project : A Case-Study for using
+from
+Schmitt, P., & Weiß, S. (2018). The Chair Project: A Case-Study for using
 Generative Machine Learning as Automatism. 32nd Conference on Neural
 Information Processing Systems (NIPS 2018), 1-3.
 Schön, D. A. (1983). The Reflective Practitioner. Basic Books, Inc.
-https://doi.org/10.4324/9780203963371
+
 Seeber, I., Bittner, E., Briggs, R. O., de Vreede, T., de Vreede, G. J., Elkins, A.,
 Maier, R., Merz, A. B., Oeste-Reiß, S., Randrup, N., Schwabe, G., & Söllner,
 M. (2020). Machines as teammates: A research agenda on AI in team
 collaboration. Information and Management, 57(2), 103174.
-https://doi.org/10.1016/j.im.2019.103174
+
 Simon, H. A. (2019). The sciences of the artificial. MIT press.
 Stoimenova, N., & Price, R. (2020). Exploring the Nuances of Designing ( with /
 for ) Artificial Intelligence. DesignIssues, 36(4), 45-55.
-Tessier, V. (2021). Étude exploratoire sur le travail en équipe d'étudiants dans
-l'atelier de design : vers un modèle d'évaluation. Université de Montréal.
-Theobald, O. (2017). Machine Learning For Absolute Beginners.
+l'atelier de design: vers un modèle d'évaluation. Université de Montréal.
 Torre, D. La, Colapinto, C., Durosini, I., & Triberti, S. (2021). Team Formation for
 Human-Artificial Intelligence Collaboration in the Workplace: A Goal
 Programming Model to Foster Organizational Change. IEEE Transactions on
-Engineering Management, 1-11. https://doi.org/10.1109/TEM.2021.3077195
+Engineering Management, 1-11.
 Tromp, N., Hekkert, P., & Verbeek, P. P. (2011). Design for socially responsible
 behavior: A classification of influence based on intended user experience.
-Design Issues, 27(3), 3-19. https://doi.org/10.1162/DESI_a_00087
+Design Issues, 27(3), 3-19.
 Tuarob, S., & Tucker, C. S. (2015a). Automated Discovery of Lead Users and
 Latent Product Features by Mining Large Scale Social Media Networks.
-137(July), 1-11. https://doi.org/10.1115/1.4030049
+137(July), 1-11.
 Tuarob, S., & Tucker, C. S. (2015b). Quantifying product favorability and
 extracting notable product features using large scale social media data.
 Journal of Computing and Information Science in Engineering, 15(3), 1-12.
-https://doi.org/10.1115/1.4029562
+
 Tucker, C. S., & Kim, H. M. (2011). Trend Mining for Predictive Product Design.
 Journal of Mechanical Design, Transactions of the ASME, 133(November),
-1-11. https://doi.org/10.1115/1.4004987
+1-11.
 Verganti, R., Vendraminelli, L., & Iansiti, M. (2020). Innovation and Design in the
 Age of Artificial Intelligence. Journal of Product Innovation Management,
-37(3), 212-227. https://doi.org/10.1111/jpim.12523
+37(3), 212-227.
 Wang, L., Shen, W., Xie, H., Neelamkavil, J., & Pardasani, A. (2002).
 Collaborative conceptual design - State of the art and future trends. CAD
-Computer Aided Design, 34(13), 981-996. https://doi.org/10.1016/S00104485(01)00157-9
-Williamson, J. (2017). How does generative design unlock engineering
-innovation? https://www.themanufacturer.com/articles/how-does-generativedesign-unlock-engineering-innovation/
-Wilson, H. J., & Daugherty, P. R. (2018). Collaborative Intelligence : Humans and
+Computer Aided Design, 34(13), 981-996.
+innovation?
+Wilson, H. J., & Daugherty, P. R. (2018). Collaborative Intelligence: Humans and
 AI Are Joining Forces. Harvard Business Review.
 Wu, X., Zhu, X., Wu, G.-Q., & Ding, W. (2014). Data mining with big data. IEEE
 Transactions on knowledge and data engineering, 26(1), 97-107.
 Xue, H., & Desmet, P. M. A. (2019). Researcher introspection for experiencedriven design research. Design Studies, 63, 37-64.
-https://doi.org/10.1016/j.destud.2019.03.001
+
 Yannakakis, G. N., Liapis, A., & Alexopoulos, C. (2014). Mixed-Initiative CoCreativity. Proceedings of the International Conference on the Foundations
 of Digital Games.
-https://www.um.edu.mt/library/oar//handle/123456789/29459
+
 Zhang, G., Raina, A., Cagan, J., & McComb, C. (2021). A cautionary tale about
 the impact of AI on human design teams. Design Studies, 72, 23.
-https://doi.org/10.1016/j.destud.2021.100990
+
 Zhang, Z., Xie, Y., & Yang, L. (2018). Photographic Text-to-Image Synthesis with
 a Hierarchically-Nested Adversarial Network. Proceedings of the IEEE
 Computer Society Conference on Computer Vision and Pattern Recognition,
-6199-6208. https://doi.org/10.1109/CVPR.2018.00649
+6199-6208.
 Zwierzycki, M., Garivani, S., Masini, L., Droogmans, C., Jaramazovic, E., &
 Buerba, L. J. (2020). Ai Generated Furniture.
-http://www.iaacblog.com/programs/ai-generated-furniture/

@@ -189,7 +189,7 @@ grammars. Unlike natural languages, the words of a programming language
 are often limited to instructions and commands, and the rules of usage are
 strict and well defined. Instructions have to be written precisely; otherwise,
 the computer does not know what to do and the program will not work.
-There is little scope to be descriptive with a programming language--no
+There is little scope to be descriptive with a programming language, no
 poetry, just commands.
 Code and Creativity
 All designers, whatever their medium, need to have an appreciation for and
@@ -238,7 +238,7 @@ John Maeda is a graphic designer and computer scientist who has been a
 highly influential voice in the area of design and technology with a
 particular interest in the way that these areas merge and intersect. As a
 designer, Maeda's early work combined computer code with design
-aesthetics--a combination that redefined the use of code as a tool for visual
+aesthetics, a combination that redefined the use of code as a tool for visual
 expression, and paved the way for future generations of interactive media
 designers.
 The graphic design work of John Maeda combines a uniquely Japanese aesthetic
@@ -267,7 +267,7 @@ and Reas developed Processing in order to continue the original idea of
 DBN: creating a programming environment for designers.
 Reactive Square (Reactive Books)
 John Maeda's early interest in the use of computer code as a design
-material--one that can be used as creatively as a brush or a pen--has
+material, one that can be used as creatively as a brush or a pen, has
 inspired and influenced a generation of digital designers. His work and his
 writing established the idea that code could be used to create new types of
 visual design. He laid the foundations for an area of design that is now
@@ -324,7 +324,7 @@ strengths that make it appropriate to a particular type of work (e.g., dealing
 with video, online data, etc.). The following is a brief overview of some of
 the most commonly used programming environments used by creative
 coders, artists, and designers.
-Processing: www.processing.org
+Processing:
 Processing is a programming language created to give artists and designers a
 simple way to create interactive drawings and graphics and to teach the
 fundamentals of programming code. Initially created as a tool to teach
@@ -349,7 +349,7 @@ between them. An entire structure composed of nodes and links is called a
 "patch." Although VVVV provides a visual way of representing the structure
 of a program, the interface is not intuitive, and complex programs can
 quickly create an intricate web of nodes and links.
-openFrameworks: www.openframeworks.cc
+openFrameworks:
 OpenFrameworks is a software library designed for creative coding. It has
 been created to allow designers and artists to make pieces that combine
 media elements (graphics, sound, video, etc.) in an interactive way. The idea
@@ -365,7 +365,7 @@ A screen shot from the Processing development environment. Code is written direc
 into the text editor. The display window shows the results of the code when it is run.
 A screen-shot from VVVV, which uses a hybrid visual and textual development
 environment.
-NodeBox3: www.nodebox.net/node/
+NodeBox3:
 NodeBox 3 is a visual programming tool that is designed for creating data
 visualizations quickly and easily. Programs in NodeBox 3 are constructed
 visually by dragging boxes (nodes) onto the screen and linking them
@@ -416,7 +416,7 @@ provide good overview of the fundamentals of code.
 Work along with the examples in this section and, in addition, use the
 book resources available online. Get started with code by downloading the
 Processing development environment now! It is easy to install and ready
-to use from: https://processing.org/download/
+to use from:
 The Processing website is home to a lively community of artists, designers,
 and programmers. It includes a host of useful guides and tutorials that will
 act as helpful references alongside the examples in this book.
@@ -425,20 +425,20 @@ that are common to many programming languages. They are very
 important and form the basic principles from which the rest of the
 examples in this book will be created.
 Functions
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 1, and click on the
+Go to Chapter 1, and click on the
 project "Adding Color."
 Every programming language consists of its own set of pre-written
 instructions, which tell the program what to do. These are called
 "functions," and they direct the code to perform specific tasks. Each
 programming language includes its own functions, which are usually
 listed in a reference guide. Functions are written by name, followed by a
-set of parentheses() and a semi-colon (;) to end the line.
-doSomething();
+set of parentheses and a semi-colon (;) to end the line.
+doSomething;
 In Processing, for example, a function to "smooth" the appearance of
 graphics on screen is: // a function to draw graphics with an anti-aliased
-edge smooth();
+edge smooth;
 The online Processing reference guide gives details of each function and indicates which (and how
-many) arguments any function requires. See https://processing.org/reference/
+many) arguments any function requires. See
 The brackets are used for extra information (called "arguments") to specify
 how the function works. For example, the function to set the width of a
 line includes a single argument, a number, to indicate a width in pixels: //
@@ -447,7 +447,7 @@ strokeWeight(10);
 // set the stroke to 5 pixels wide
 strokeWeight(5);
 Arguments can be displayed as numbers or as other types of data, such as
-text. The println() function, used to print text in the output window,
+text. The println function, used to print text in the output window,
 specifies the text to display within the brackets.
 // outputs the word "hello" to the output window
 println("hello");
@@ -459,10 +459,10 @@ function for writing text on the screen needs to know what the text is as
 well as the numeric x, y location of the words: text ("hello", 10, 20);
 Functions have to be typed in exactly the correct way. Any mistakes in lowercase characters,
 uppercase characters, or spelling will cause the code to return an error message.
-Create a new Processing sketch. Use the size() function to set the size of the window. Use the println()
+Create a new Processing sketch. Use the size function to set the size of the window. Use the println
 function to print a message in the "output" area.
 Grammar and Syntax
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 1, and click on the
+Go to Chapter 1, and click on the
 project "Syntax Examples."
 Just as written languages use punctuation (such as commas and periods)
 and paragraphs to structure a piece of writing and thus to help the reader
@@ -496,12 +496,12 @@ ability to add comments, which can make the code more readable to
 yourself and others. In Processing, a comment is added into code using
 two forward slash symbols (//).
 // this is a comment
-smooth( );
+smooth;
 // and this is a comment also
 Many of the code examples in the book will include comments alongside
 the code to help explain it.
 Variables
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 1, and click on the
+Go to Chapter 1, and click on the
 project "Variable Types."
 Variables are at the heart of many programming concepts and provide the
 cornerstone for creating digitally dynamic, responsive graphics. A variable
@@ -539,13 +539,13 @@ or "decrement" (decrease) numeric variables.
 float xpos = 100;
 float xpos = 100;
 xpos = xpos + 10; // increase by 10 (to 110)
-xpos = xpos -- 20; // decrease by 20 (to 90)
+xpos = xpos, 20; // decrease by 20 (to 90)
 // scale (multiply) by 10 (to 900)
 xpos = xpos * 10;
 xpos = xpos / 2; // divide by 2 (to 450)
 In programming languages the basic mathematical symbols are:
 Addition: +
-Subtraction: --
+Subtraction:,
 Multiplication: *
 Division: /
 The following is "shorthand" way of writing the same calculations:
@@ -569,7 +569,7 @@ Integer (int): The int data type is used for storing whole numbers
 int score = 50;
 Float: A float value is also a number, but it is able to store decimal, or
 "floating number," values. These are commonly used for values that may
-need to be precisely defined or changed--for example, when calculating a
+need to be precisely defined or changed, for example, when calculating a
 changing angle or movement of an object across the screen.
 float angle = 45.5;
 String: A String is a piece of data that stores a sequence (a "string") of
@@ -583,10 +583,10 @@ are often used in conditional statements (see below) to determine the flow
 of a program.
 Boolean visible = true;
 Try creating your own variable (String, int, or float). Give it a name, a data type, and a starting value. Put
-the variable inside the println() function to output its value.
+the variable inside the println function to output its value.
 Update or change the variable value to see how this changes the messages that are printed.
 Making Decisions
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 1, and click on the
+Go to Chapter 1, and click on the
 project "If Statements."
 Controlling the "flow" of a program is at the heart of any interactive or
 generative process. It allows the outcomes of the program to change
@@ -639,7 +639,7 @@ Create a numeric variable called "score," and give it an initial value. Write an
 out a message if the value of "score" is less than 50. Add other "if" statements to print different messages
 depending on the value of "score."
 Loops
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 1, and click on the
+Go to Chapter 1, and click on the
 project "For Loops."
 Looped elements in a program provide a very quick and useful way of
 counting, by working through lists, and for creating structured, ordered
@@ -655,15 +655,15 @@ for (int i=0; i<10; i++) {
 println (i); // outputs "0 1 2 3 4 5 6 7 8 9"
 }
 Each iteration of the loop calls the println instruction, which outputs the
-value of the variable. The println() function is repeated 10 times,
+value of the variable. The println function is repeated 10 times,
 outputting the value of "i" each time, generating a number sequence 0 to
 Create a "for" loop to count values from 0 to 9. Alter the number that the loop counts up to by changing
 the value in the "i<10" element of the loop.
 User-defined Functions
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 1, and click on the
+Go to Chapter 1, and click on the
 project "User Defined Functions."
 Programmers can go beyond the pre-written, built-in functions, such as
-smooth() and println(), available in a programming language to create
+smooth and println, available in a programming language to create
 additional functions, which are reusable blocks of code. A function is a
 named wrapper for a group of instructions. Once created, calling the name
 of the function automatically runs the instructions. Wrapping instructions
@@ -671,20 +671,20 @@ into a function makes the code more useable and repeatable.
 Creating a basic function is simple. Create a function by giving it a name;
 a "return type" (the default is "void"); a set of parentheses, into which
 variables can be added; and a set of curly brackets, between which the
-instructions are written. For example: void myFunction ( ) {
+instructions are written. For example: void myFunction {
 // do something
 }
-In this example, a function, called calcValue(), calculates and prints the
+In this example, a function, called calcValue, calculates and prints the
 squared value of a number.
-void calcValue() {
+void calcValue {
 float number = 3;
 println (number * number); // outputs 9
 }
 Once created, a function can be used like using any other pre-written
 code instruction: by calling its name followed by parentheses. Each time
-calcValue() is called, it performs the calculation within the function and
+calcValue is called, it performs the calculation within the function and
 prints the value of the sum.
-calcValue(); // calls the function
+calcValue; // calls the function
 Just as pre-built functions often use values (arguments) to make them
 work, so user-defined functions can also include variables to make them
 more useful.
@@ -720,7 +720,7 @@ calcValue (10);
 calcValue ("three," 2);
 Functions are a really valuable part of code; they create a useful way to
 create reusable elements in a program.
-Loops in the Structure: setup() and draw()
+Loops in the Structure: setup and draw
 Programming environments generally have two main structural blocks
 that define how and when the instructions are processed. The first creates
 the starting conditions for the program, a place which "initializes" the
@@ -729,23 +729,23 @@ second defines what happens while the program is running: the looping
 part of the program in which instructions are repeatedly executed and
 processed. These blocks of code, the initializing function and the looping
 function, may have different names in different languages; in Processing,
-they are referred to as "setup()" and "draw()."
-The setup() function is called once when the program starts. It is used to
-define initial properties, such as screen size. Code inside setup() is called
+they are referred to as "setup" and "draw."
+The setup function is called once when the program starts. It is used to
+define initial properties, such as screen size. Code inside setup is called
 only once.
-void setup () {
+void setup {
 //code in here is run only once
 }
-The draw() function continually loops while the program is running. Any
+The draw function continually loops while the program is running. Any
 instructions or lines of code inside the draw function are continually
 repeated.
-void draw() {
+void draw {
 //code in here is repeated
 }
-The setup() and draw() functions will be used as the basic structure for the
+The setup and draw functions will be used as the basic structure for the
 examples used throughout the book.
 Lists and Arrays
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 1, and click on the
+Go to Chapter 1, and click on the
 project "Arrays."
 An array is a list of data, like a shopping list, commonly used by
 programming languages and useful for storing lots of variable values, such
@@ -878,7 +878,7 @@ numeric patterns created from a sequential, repetitive mathematical recalculatio
 grids and other structures that provide visual order and harmony to a piece of
 art or design. They have inspired generations of artists and designers from a
 wide range of creative practices (e.g., art, music, and design) and have been
-applied to a variety of creative visual contexts--for example, the logical,
+applied to a variety of creative visual contexts, for example, the logical,
 functional visuals of Swiss modernist design; the geometric pattern of
 ornamental decoration; and the structure of a Philip Glass musical
 composition. The "mechanical" consistency and predictability of these
@@ -910,8 +910,8 @@ been created, any adjustments to its calculation, either intentional or
 accidental, will distort disrupt or change the visual outcome. A slight
 alteration to a calculation that, for example, is used to set the angle of a shape
 will alter or disrupt its rhythmically rotating pattern, creating a new version
-of shape and form. "Playing with" the number values--altering the way in
-which they are calculated and how they are applied--has a direct, and often
+of shape and form. "Playing with" the number values, altering the way in
+which they are calculated and how they are applied, has a direct, and often
 surprising, effect on the final visual result. Simple number sequences can
 therefore generate repeatable shapes and patterns that can be used and reused in many different ways.
 2.4-2.5 Puddle Builder Andreas Gysin and Sidi Vanetti
@@ -926,7 +926,7 @@ images. The "algorithm," the code used to generate number patterns and
 sequences, is important to much of his work as he investigates ways of
 generating visually unique artifacts from code. The work is characterized
 by well-defined geometrical forms and vivid colors, and its range is
-extensive--from pure software works and projections to physical objects
+extensive, from pure software works and projections to physical objects
 produced with digital fabrication technology.
 These images are taken from a sequence of 100 vector images that were generated
 by a specially written software system. A real-time projection of the images was
@@ -946,9 +946,9 @@ through a large set of data, and these key abilities are central to many of the
 tasks it is required to perform. Every programming language includes a
 range of different ways to loop (repeat) instructions or functions; they are
 part of the fabric, and structure of the programming environment. Built-in
-core functions--for example, draw()--are used to continually execute lines of
+core functions, for example, draw, are used to continually execute lines of
 code, repeatedly going over a list of instructions for as long as the program is
-running (potentially infinitely--or until the program is switched off).
+running (potentially infinitely, or until the program is switched off).
 Other programming elements are specifically designed to loop (iterate) a
 series of instructions a set number of times; these kinds of loops (e.g., "for"
 loops or "while" loops) can be used to count through a list of items or alter
@@ -991,7 +991,7 @@ a strong, flexible base from which a range printed outcomes were produced.
 Generative/Dynamic Logos
 Corporate identities are created as a detailed set of visual grids, rules, and structures that outline the
 circumstances and rules of their usage. By applying programming rules and instructions to set and
-manipulate their visual attributes, brand identities can be created as "dynamic," reactive logos--not
+manipulate their visual attributes, brand identities can be created as "dynamic," reactive logos, not
 only animated but also responsive to different types of data input. These "dynamic" logos become
 flexible, generative, living objects that express the values and characteristics of a brand in a range of
 playful, malleable, and highly customizable ways.
@@ -1002,8 +1002,8 @@ that the number of iterations or loops that can be performed completely
 overwhelms what would be possible any other way. Hundreds or even
 thousands of instructions and processes can be continually (and effortlessly)
 looped or iterated several times per second while the program runs. Thus,
-using this environment to draw can begin a process that can repeat and run--
-theoretically, at least--forever.
+using this environment to draw can begin a process that can repeat and run,
+theoretically, at least, forever.
 The ability of a computer program to infinitely repeat calculations and
 processes gives it an enormous potential for creating complex drawings and
 graphics. Just as a single paint stroke or pencil line, when repeatedly applied,
@@ -1199,7 +1199,7 @@ from an external data source.
 Once a link between dynamic number values and visual parameters of the
 drawing have been created, the creative process becomes one of "finetuning" this relationship between the numbers and the visuals in order to
 generate the most pleasing set of outcomes. An experimental cycle of trial
-and error--a creative dialogue between the designer and the program--
+and error, a creative dialogue between the designer and the program,
 develops in which a balance and harmony between the "hard" numbers and
 code and the "soft" graphics is developed. The creative process is a
 "partnership" between the designer, who defines the concept and the
@@ -1245,7 +1245,7 @@ Some programming languages include the ability to export the screen-generated gr
 resolution. The Processing language, for example, includes a special library that makes it possible to
 write code-generated graphics as pdf files, and this is a useful way to generate graphics that can be
 scaled, sized, and output at very high resolutions. Details of the library are available as part of the
-Processing reference guide online here: https://processing.org/reference/libraries/pdf/
+Processing reference guide online here:
 IO: Here to There
 The project Here to There explores a process that combines programming
 algorithms, processes, and concepts alongside hand-illustrated graphics to
@@ -1260,7 +1260,7 @@ graphics each program produced became the basic building blocks of the
 posters; these were combined with hand-illustrated graphics of creatures
 and characters to create a hybrid story of two worlds: "City" and "Jungle."
 A wide variety of data sources were mined as numeric information to
-generate the drawings--for example, elevation data from a Hawaiian
+generate the drawings, for example, elevation data from a Hawaiian
 volcano and from the surface of the moon, as well as data taken from voice
 waveforms of the artists. The resultant illustrations are playful depictions of
 a bizarre fantasy of worlds; they mix computationally developed imagery
@@ -1283,32 +1283,32 @@ the basic drawing procedures used in Processing.
 Creating the Canvas
 It is useful to think of the on-screen "canvas" as a digital type of graph
 paper on which each pixel is a single square of the graph. The size of the
-drawing area (the canvas) is defined by a "size()" function, which sets the
+drawing area (the canvas) is defined by a "size" function, which sets the
 pixel width and height of the on-screen drawing area.
 size (width, height);
 // creates a drawing area of 640px by 480px
 size (640, 480);
 Drawing Shapes
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 2, and click on the
+Go to Chapter 2, and click on the
 project "Drawing Functions."
 Processing includes a range of drawing functions that can be used to draw
 points, lines, circles, and squares. Each of these is created by simple
 programming functions that plot a shape on the x and y coordinate grid of
 the canvas.
 The simplest shape is a single pixel dot, which can be drawn to the screen
-using the point() function. The function uses two number values, which
+using the point function. The function uses two number values, which
 set the x and y coordinate location of the dot.
 point (x, y); // the point function
 // draws a dot at the coordinate point x:100px, y:150px`
 point (100, 150);
-A straight line is created by connecting two points together. The line()
+A straight line is created by connecting two points together. The line
 function takes the x, y coordinates of two points and joins them into a
 straight line; // sample syntax
 line (x1, y1, x2, y2);
 // draws a line from x:100, y:150 to x:300, y:250
 line (100, 150, 300, 250);
 Other simple 2D shapes can be created by plotting and connecting more
-points. A triangle, for example, is created by the triangle() function, which
+points. A triangle, for example, is created by the triangle function, which
 connects three sets of x, y coordinate points.
 // 3 sets of coordinate points create a triangle
 triangle (x1, y1, x2, y2, x3, y3);
@@ -1318,27 +1318,27 @@ Ellipses and rectangles are drawn by setting a single coordinate as the
 starting location for the shape (e.g., the center point of the ellipse or
 corner point of the rectangle) and using two other values to define the
 width and height of the shape.
-The ellipse() function draws ellipses and circles: // set the x, y, width and
+The ellipse function draws ellipses and circles: // set the x, y, width and
 height values
 ellipse (x, y, w, h);
 // draw an ellipse at x:70, y:60, width:40, height:30
 ellipse (70, 60, 40, 30);
-The rect() function draws rectangles and squares:
+The rect function draws rectangles and squares:
 // set the x, y, width and height values of the rectangle rect (x,
 y, w, h);
 rect (150, 200, 50, 70);
 rect (150, 200, 100, 100); // a 100 pixel square
 Circles and squares are drawn by using equal width and height numbers
-with the ellipse() and rect() functions.
+with the ellipse and rect functions.
 An example of the basic types of shapes that designers can create with shape
 drawing functions. These types of shapes are basic visual units of computational
 drawings.
 Create a new Processing sketch.
-Use the size() function to set the drawing area.
+Use the size function to set the drawing area.
 Explore each of the drawing functions (point, ellipse, line, and rect); use them to draw some simple
 computational drawings to the screen.
 Color: fills and strokes
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 2, and click on the
+Go to Chapter 2, and click on the
 project "Adding Color."
 Color, like many things in the computational environment, is precisely
 defined as number values. The simplest set of color values is the 256 shades
@@ -1349,9 +1349,9 @@ All values in between are shades of gray, moving from dark grays (lowest
 numbers) to light grays (highest values).
 Grayscale numbers can be used to change the color of elements on screen
 to specific shades of black and white.
-Color used as the fill and outline of shapes is set with the fill() and stroke()
+Color used as the fill and outline of shapes is set with the fill and stroke
 functions. The background color of the canvas is set using the
-background() function.
+background function.
 // sets the background of the page to white
 background (255);
 // sets the outline (stroke) color to black
@@ -1388,16 +1388,16 @@ level.
 fill (red, green, blue, ALPHA);
 // bright red with a 50% alpha value
 fill (255, 0, 0, 50);
-Use fill() and stroke() to change the colors of shapes in your drawings.
+Use fill and stroke to change the colors of shapes in your drawings.
 Other visual attributes of a shape can be adjusted, including the width of
 the line or outline: strokeWeight(5); // sets the weight of the outline
-noStroke(); // removes all outlines
-noFill(); // removes fill color
+noStroke; // removes all outlines
+noFill; // removes fill color
 Adding variables
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 2, and click on the
+Go to Chapter 2, and click on the
 project "Variables."
 Each of the drawing examples so far has used fixed number values in the
-ellipse() or rect() drawing function to set the location and size of each
+ellipse or rect drawing function to set the location and size of each
 shape. Instead, however, of a fixed number value, using a variable number
 within the drawing function gives the shape more potential to be flexible
 and changeable. Once a variable is used within a function to draw a shape,
@@ -1413,12 +1413,12 @@ Create a number variable and use it in place of a fixed number in a shape drawin
 Change the value of the variable to see how it affects the shape. Create more variables to alter other
 elements of the shape.
 Writing the code to change a variable and draw a shape inside a looping
-draw() element of a program will re-draw the resulting shape, and that
+draw element of a program will re-draw the resulting shape, and that
 repeated redrawing can create a simple animated movement. For example,
 continually changing a variable that is used to set the x position of a shape
 will allow the shape to move horizontally across the screen.
 float xpos = 10;
-void draw() {
+void draw {
 ellipse (xpos, 50, 5, 5);
 xpos += 2;
 }
@@ -1432,12 +1432,12 @@ useful variables that grab the screen location of the mouse as it moves
 across the screen. They can be used to create objects that respond to users'
 mouse movements. The following example will repeatedly draw a circle at
 the location of the mouse.
-void draw() {
+void draw {
 }
 Shapes drawn using the system variables of mouseX and mouseY to set the x and y
 location will follow the mouse as the user moves it across the screen.
 Repetition and Drawing with "For" Loops
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 2, and click on the
+Go to Chapter 2, and click on the
 project "For Loops."
 "For" loops repeat lines of code and create predictable number sequences
 that can be used to repeat graphics in a structured and orderly way and
@@ -1460,22 +1460,22 @@ line (i*10, 10, i*10, 100);
 }
 Drawing shapes with a "for" loop creates a regular sequence of shapes. In this
 instance, lines are created in a regular sequence. Altering one of the number values
---for example, the x location of the top of the line--creates a simple rhythmical
+, for example, the x location of the top of the line, creates a simple rhythmical
 pattern.
 Nesting two "for" loops, one inside another, is used to create a "grid" of shapes.
 Simple adjustments to the size of the shape alter the overall shape patter
 Create your own "for" loop.
-Include a println() command to output a number sequence. Add a drawing function and use the loop to
+Include a println command to output a number sequence. Add a drawing function and use the loop to
 generate a regimented sequence of shapes.
 "For" loops are useful for generating graphics:
 "For" loops can be used to create ordered sequential graphics. A "for" loop can generate 100s or 1000s of items in a few lines of code. Nesting loops, one inside another, can be used to generate a structured row and column "grid" of shapes.
 Chaos: Random Patterns
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 2, and click on the
+Go to Chapter 2, and click on the
 project "Random."
 In contrast to the ordered number sequences created by a "for" loop, other
 programming functions can be used to generate less predictable number
 sequences that can be applied to create visual variety.
-In Processing, the random() function is used to generate a random number
+In Processing, the random function is used to generate a random number
 from within a given range. The number range is expressed within the
 brackets either as a single (maximum) value or as two numbers (minimum
 and a maximum) values. If one number is used, 0 is used as the default
@@ -1489,7 +1489,7 @@ random (min, max);
 random (10, 20);
 // generates a number between -40 and 40
 random (-40, 40);
-Each time the random() function is called, it generates a new value.
+Each time the random function is called, it generates a new value.
 Applying a random number to a variable allows the value of the variable to
 generate unpredictable number values. Random values can be used to
 generate/alter any numeric property (e.g., size, position, color, etc.). The
@@ -1499,8 +1499,8 @@ float x = random(400); // create a random x value
 float y = random(200); // create a random y value
 // draw a circle at the x, y location
 ellipse (x, y, 20, 20);
-Use the random() function to create a random number. Apply it to one element of a drawing function
-(e.g., width). Add more random elements and apply to a color value. Put the code within a draw() loop
+Use the random function to create a random number. Apply it to one element of a drawing function
+(e.g., width). Add more random elements and apply to a color value. Put the code within a draw loop
 to keep redrawing the random shapes.
 A random function combined with a "for" loop can be used to generate a
 lot of random shapes. The following example generates 100 circles drawn
@@ -1513,27 +1513,27 @@ float y = random (400);
 float w = random (5, 50);
 ellipse (x, y, w, w);
 }
-Random lines and shapes can be quickly created by repeating the random()
+Random lines and shapes can be quickly created by repeating the random
 function to draw shapes in new locations and in different sizes.
 Remember:
-Randomness is visually useful, but needs to be controlled. Random numbers can be applied to any numeric element. A new random value is created each time the random() function is called.
-The random() function creates unpredictable numbers, which can be applied to any
+Randomness is visually useful, but needs to be controlled. Random numbers can be applied to any numeric element. A new random value is created each time the random function is called.
+The random function creates unpredictable numbers, which can be applied to any
 visible attribute of a shape, including color (using random numbers for the red,
 green, and blue values).
 Use a "for" loop to generate 100 shapes.
-Use the random() function to randomize the features of each shape, including size, location, and color.
+Use the random function to randomize the features of each shape, including size, location, and color.
 Translate and Rotate
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 2, and click on the
+Go to Chapter 2, and click on the
 project "Translate and Rotate."
 Plotting shapes on the grid of the screen can be done in the usual way. For
 example: // draw a shape at x:10 and y:20
 ellipse (10, 20, 5, 5);
 However, drawings in processing can also be "translated." This means that
 rather than moving the shape to a given screen coordinate, a translation
-moves the coordinate grid of the screen. A translate() function has the
+moves the coordinate grid of the screen. A translate function has the
 effect of shifting the (0,0) origin point to a new place. This effect of
 "moving the graph paper" means that the positions of all the shapes on the
-grid are shifted. The translate() function uses two values to shift the
+grid are shifted. The translate function uses two values to shift the
 coordinate grid of the screen.
 translate(x, y); // syntax example
 The following example draws a shape before the screen grid has been
@@ -1553,25 +1553,25 @@ screen.
 functions. These are used to save and re-set the shifted coordinate grid, so
 that the drawing area is reset back after the translation has happened.
 In the following example, the ellipse is drawn on the "translated" grid. The
-pushMatrix() and popMatrix() functions are used to save and reset the grid,
+pushMatrix and popMatrix functions are used to save and reset the grid,
 so that the rectangles are drawn on the normal coordinate grid.
 rect (10, 20, 5, 5);
 // save the current grid position
-pushMatrix();
+pushMatrix;
 translate (50, 50);
 // draw a shape with translation
 ellipse (10, 20, 5, 5);
 // return back to the normal grid
-popMatrix();
+popMatrix;
 // draw a shape on the "normal" grid
 rect (30, 30, 5, 5);
-Draw shapes before and after a translate() function to see how this works.
-Add a pushMatrix() and popMatrix() to reset the grid and draw more shapes.
-Using translate() is most useful when rotating shapes in Processing.
+Draw shapes before and after a translate function to see how this works.
+Add a pushMatrix and popMatrix to reset the grid and draw more shapes.
+Using translate is most useful when rotating shapes in Processing.
 Rotating a shape is done by using the rotate command and then drawing a
 shape: rotate (radians (45)); // rotate grid by 45 degrees
 rect (0, 0, 20, 20); // draw a shape
-Processing uses radians rather than degrees for rotation. The radians() function converts the angle
+Processing uses radians rather than degrees for rotation. The radians function converts the angle
 into radians for us.
 The rotate function rotates the grid on which the shape is drawn, so when
 a shape is rotated, it is done so around the origin point of the screen grid
@@ -1580,18 +1580,18 @@ around its center point, the screen has to be translated first. The sequence
 of commands is: 1) translate the coordinate grid; 2) rotate the grid; 3) draw
 the shape.
 The following is an example of how this works.
-pushMatrix();
+pushMatrix;
 translate (50, 50); // move the grid
 rotate (radians (45)); // rotate the grid
 rect (0, 0, 10, 10); // draw the shape
-popMatrix();
+popMatrix;
 The translate function shifts the grid of the stage, which allows shapes to be rotated
 around a center point. A series of rotated shapes can create a simple spiral.
 Notice how the shape function plots it at 0, 0. Because the screen has been
 translated, 0, 0 now appears to be in the middle of the screen at (50, 50).
-This is all done inside the pushMatrix() and popMatrix() functions so that
+This is all done inside the pushMatrix and popMatrix functions so that
 any subsequent drawings will be placed on the grid as normal.
-Apply the translate() and rotate() functions to rotate a simple shape.
+Apply the translate and rotate functions to rotate a simple shape.
 "The harmony of the world is made manifest in Form and Number."
 D'Arcy Thompson
 The environment of the natural, physical world and the environment of the
@@ -1604,7 +1604,7 @@ inanimate images. Designers and programmers use code to create their own
 digital "life forms": Lines and shapes emerge within the confines of a
 real-life
 computationally generated world. Virtual
-environmental forces--growth, movement, interaction, and decay--propel
+environmental forces, growth, movement, interaction, and decay, propel
 those forms. The link between virtual and digital worlds is such that
 designers commonly borrow the language of the natural world to describe
 the attributes and characteristics of their interactive creations. The screen is
@@ -1636,8 +1636,8 @@ German biologist Ernst Haeckel in his book Art Forms of Nature (1899) and
 the ideas, diagrams, and observations of the biologist D'Arcy Wentworth
 Thompson in his work On Growth and Form (1917), for example, have
 inspired work by contemporary code-based designers.
-Shapes and forms found in nature--for example, in the spiral of a sunflower or the
-formation of flocking birds--contain their own kind of organic rhythm and beauty that
+Shapes and forms found in nature, for example, in the spiral of a sunflower or the
+formation of flocking birds, contain their own kind of organic rhythm and beauty that
 have been a significant source of inspiration for generations of artists and designers.
 Ernst Haeckel was a nineteenth-century German biologist, naturalist, and artist who
 studied the genealogical origin of many life forms. The detailed illustrations in his book
@@ -1721,7 +1721,7 @@ computer, translating and executing the instructions. Numbering the
 instructions, "taking turns," and giving precise parameters for the
 drawings (e.g., defining one color per person or stating that circles must
 be between 2cm and 5cm) makes sure that the creative actions occur
-within defined parameters and in an orderly sequence--as they do in a
+within defined parameters and in an orderly sequence, as they do in a
 computer program. The individual creativity of the participant drawing
 "within the rules" of the activity simulates the elements of variability and
 chance embedded into code processes. The process sets rules that are
@@ -1745,7 +1745,7 @@ famous example of an organic number pattern is the Fibonacci sequence.
 Observed by a mathematician in the thirteenth century, the Fibonacci
 pattern of numbers is generated from a numeric calculation in which the last
 2 numbers of the sequence are added to obtain the next number: 1, 1, 2, 3, 5,
-8, 13, 21, 34, 55 . . . and so on. The relationship between each of these
+8, 13, 21, 34, 55... and so on. The relationship between each of these
 apparently random numbers is used to generate the Fibonacci Spiral (by the
 "golden ratio"), a pattern that is observable in many naturally occurring
 organic shapes, including sea shells, branching plants, seeds, leaves, and
@@ -1827,7 +1827,7 @@ algorithm. The artist has carefully changed and adjusted the parameters and
 "settings" of the drawing algorithm, altering parameters that determine size,
 positioning, and transparency to achieve results that are closest to his vision
 for the final image. Working in this way is less like being a programmer and
-more like being an artist or a painter--experimenting with a process, finetuning the material (code), and continually making adjustments and aesthetic
+more like being an artist or a painter, experimenting with a process, finetuning the material (code), and continually making adjustments and aesthetic
 judgments to achieve the desired visual results. Lippmann himself describes
 the process of using this code as similar to dancing or improvising music,
 from which the final work evolves.
@@ -1837,7 +1837,7 @@ Koch Snowflake
 Recursive functions allow designers to repeat and re-draw simple shapes in
 ways that increase complexity. The Koch snowflake is a complex shape
 developed by repeating a simple set of drawing instructions. It is an
-example of a fractal shape--that is, a mathematical shape that repeats at
+example of a fractal shape, that is, a mathematical shape that repeats at
 different scales. The Koch snowflake is constructed by starting with an
 equilateral triangle and recursively adding triangles to each of its sides. The
 repetition of this process creates an increasingly complex snowflake-like
@@ -2048,9 +2048,9 @@ an aesthetic sense that is inspired by the decorative lightness and freshness
 of natural shapes and forms. He has produced work for a wide range of
 fashion and luxury brands in addition to creating private and public
 installations.
-Natural botanical beauty--especially the shapes, forms, and colors of
-butterflies and flowers--suffuses Daniel's work. Many of his pieces translate
-botanical forms into a digital environment--flowers and plants that grow
+Natural botanical beauty, especially the shapes, forms, and colors of
+butterflies and flowers, suffuses Daniel's work. Many of his pieces translate
+botanical forms into a digital environment, flowers and plants that grow
 and
 technological processes and generative
 algorithms are hidden behind the elegance of the final pieces so that
@@ -2104,7 +2104,7 @@ qualities or characteristics of programming which open up
 creative opportunities?
 Well, the simple answer is that since 2003 when I sustained a very serious spinal
 injury, I have been severely paralyzed. I can no longer hold a brush, or a pencil, a
-scalpel, or even Lego. My only creative outlet is in writing code--which I am still
+scalpel, or even Lego. My only creative outlet is in writing code, which I am still
 fortunately able to do by means of an adapted computer. The long answer is that I
 enjoy the challenge of programming; it keeps me thinking every day what can I do
 that I haven't done before. When I think of aesthetics and design, I like to imagine
@@ -2142,9 +2142,9 @@ students starting to explore this field of creative technology?
 I'm going to sound rather boring and archaic, but I would suggest that you start out
 by really understanding how a computer works, and how you use computer code to
 interact with one. If you go down the path of learning one particular package or
-system--Unity or Flash, say--that is good, but you will still never really understand
+system, Unity or Flash, say, that is good, but you will still never really understand
 the difference between that system's limitations and the near-limitless possibilities
-of computing itself. It's hard work--sorry--but it offers great rewards. Creating
+of computing itself. It's hard work, sorry, but it offers great rewards. Creating
 something that was previously unimaginable only yesterday gives a great feeling of
 accomplishment.
 Many forces from the real world can be computationally simulated in the
@@ -2152,7 +2152,7 @@ digital environment by applying simple mathematical calculations to
 create shape and movement. The following section outlines some useful
 examples.
 Sine Wave
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 3, and click on the
+Go to Chapter 3, and click on the
 project "Sine Wave."
 A sine wave is a mathematically described curve, often used in
 trigonometry, which can be applied to draw curved lines or create smooth
@@ -2162,7 +2162,7 @@ a minimum (-1) and maximum (+1) value.
 sine(angle); // syntax example
 sin(radians(90)); // outputs 1
 sin(radians(270)); // outputs -1
-In Processing, angles are expressed as "radians," rather than as degrees. The radians() function is
+In Processing, angles are expressed as "radians," rather than as degrees. The radians function is
 used here to convert the angle from degrees into radians.
 Multiplying the result by a larger number, a "magnitude" value,
 "magnifies" the numbers into a more usable range.
@@ -2174,7 +2174,7 @@ function "bounces" between a minimum and maximum value. The
 following code re-calculates the location of a circle on the y-axis by using
 a sine function to move the shape up and down.
 float angle=0; // starting angle
-void draw(){
+void draw{
 // a "bouncing" value between -20 and 20
 float ypos = sin(radians(angle))*20;
 ellipse (10, ypos, 10, 10); // draw circle
@@ -2184,7 +2184,7 @@ By adding a variable to move the object across the stage at the same time,
 a simple wave (bounce) motion is created.
 float angle = 0;
 float xpos = 10;
-void draw( ) {
+void draw {
 float ypos = sin(radians(angle))*20;
 // draw ellipse with variables for x and y
 ellipse (xpos, ypos+50, 10, 10);
@@ -2203,7 +2203,7 @@ Environment and Forces
 The movement and behavior of interactive objects can be given added
 realism by adding computational simulations of real-world forces such as
 friction, gravity, wind, and elasticity.
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 3, and click on the
+Go to Chapter 3, and click on the
 project "Inertia and Damping."
 Friction and Damping
 The movements of objects in the real world are subject to friction and
@@ -2231,7 +2231,7 @@ and decelerating the shape's movement.
 // create starting variables for speed and x location
 float speed = 5;
 float xpos = 10;
-void draw( ) {
+void draw {
 speed = speed*0.9; // "dampen" the speed
 xpos = xpos + speed; // update the shape location
 ellipse (xpos, 50, 10, 10); // draw shape
@@ -2252,7 +2252,7 @@ slowing the object gradually to a halt.
 float damping = 0.1;
 float targetX = 90; // target x location to aim for
 float xpos = 10; // starting x location
-void draw( ){
+void draw{
 background (0);
 // find how far to move
 // move a fraction of distance
@@ -2263,7 +2263,7 @@ An object gradually slows down to a halt.
 Re-create the examples above.
 Try applying "damping" to both movement on the x and y axis at the same time.
 Gravity
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 3, and click on the
+Go to Chapter 3, and click on the
 project "Gravity."
 Computational "gravity" is represented in code as a number, which is
 continually added to a speed value and steadily increases the movement of
@@ -2280,7 +2280,7 @@ falling with gravitational force: float gravity = 0.1; // a set value
 float speed = 0; // a changing value that increases
 // the starting y location of the ball
 float ypos =0;
-void draw( ){
+void draw{
 // gradually increase the speed
 speed = speed + gravity;
 // update the y location of the object
@@ -2291,7 +2291,7 @@ ellipse(10, ypos, 5, 5); // draw the ball
 A falling shape subject to computational gravity increases speed as it nears the
 ground.
 Bounce
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 3, and click on the
+Go to Chapter 3, and click on the
 project "Bounce."
 Gravity makes a shape drop and fall off the edge of the screen. "Bounce"
 can be added by reversing the speed of the object when it hits the
@@ -2310,7 +2310,7 @@ The "bounce" effect needs to be triggered at a certain point (i.e., when the
 ball falls too far or "hits the ground"). In code terms, this means triggering
 the reverse in speed when the y location of the object has hit, or fallen
 below, the "ground level" on the screen. An "if" statement is used within
-the draw() section to continually check the y location of the object as it
+the draw section to continually check the y location of the object as it
 falls. If the ball hits, or falls beyond the bottom edge of the screen, then the
 speed is reversed and the ball bounces.
 if (ypos>height) {
@@ -2320,7 +2320,7 @@ Create an object that falls using gravity.
 Try different values of gravity to alter the effect.
 Allow the shape to "bounce" when it hits the edge of the screen.
 Wind
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 3, and click on the
+Go to Chapter 3, and click on the
 project "Wind."
 Just as gravity is a number that is used to affect the y location of an object,
 so computational "wind" can be generated by using a number to affect the
@@ -2339,7 +2339,7 @@ float gravity = 0.3;
 float wind = 0.4;
 float ypos = 0;
 float xpos = 10;
-void draw() {
+void draw {
 speed = speed + gravity; // increase speed
 ypos = ypos + speed; // move ball's y position
 xpos = xpos + wind; // move ball's x position
@@ -2356,7 +2356,7 @@ increases the speed of the shape as it moves toward the ground. When it reaches
 the base of the screen, the speed is reversed to "bounce" the shape. An additional
 "wind" force moves the object sideways as it falls.
 Springs and Elastics
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 3, and click on the
+Go to Chapter 3, and click on the
 project "Elasticity."
 Forces of elasticity create movements that give objects a lively, spring-like
 behavior. The movement of a spring is replicated in code using a standard
@@ -2374,7 +2374,7 @@ float damping = 0.9;
 float targetX = 80; // location to "spring" to
 float xpos;
 float speed;
-void draw( ){
+void draw{
 // calculate spring force
 float spring_force = stiffness * (targetX-xpos);
 // add force to speed
@@ -2391,12 +2391,12 @@ change the size of a shape: a wobbly kind of squash-and-stretch effect.
 Re-create the example here.
 Experiment with different settings to adjust the spring movement.
 Objects and Groups
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 3, and click on the
+Go to Chapter 3, and click on the
 project "OOP."
 The above are examples in which a single shape (a ball) is moved by values
 that simulate forces of gravity and wind. This works fine for a single
 shape, but what if you wanted to create many more similarly moving
-objects--for example, as particles or leaves blown by the breeze?
+objects, for example, as particles or leaves blown by the breeze?
 Repeating the same processes to create hundreds of similar moving shapes
 would require new sets of variables and calculations for every new shape,
 and would quickly get very complicated. A more useful and efficient way
@@ -2434,9 +2434,9 @@ Car (float ms) {
 maxSpeed = ms;
 }
 // define some behaviors:functions of the car
-void changeSpeed ( ) {
+void changeSpeed {
 // add functions here
-void changeDirection ( ) {
+void changeDirection {
 // add functions here
 }
 }
@@ -2457,11 +2457,11 @@ is defined.
 Once instances of the class have been created, the properties and functions
 written in the "template" class can be accessed using "dot" notation. For
 example, each car that has been created (car1, car2) can set or change its
-Similarly, they can call the changeSpeed() or changeDirection() functions.
-car1.changeSpeed();
-car2.changeDirection();
+Similarly, they can call the changeSpeed or changeDirection functions.
+car1.changeSpeed;
+car2.changeDirection;
 A Class to Create Multiple Shapes
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 3, and click on the
+Go to Chapter 3, and click on the
 project "OOP Shapes."
 In a previous example, a single shape was moved by a gravity value. The
 movement of the shape was generated using three variables: float gravity =
@@ -2494,11 +2494,11 @@ gravity = g;
 ypos = y;
 }
 // create simple functions: re-locate the circle
-void updateSpeedAndLocation ( ) {
+void updateSpeedAndLocation {
 speed = speed + gravity;
 ypos = ypos + speed;
 // draw the circle
-void drawShape( ) {
+void drawShape {
 ellipse(10, ypos, 5, 5);
 }
 }
@@ -2513,10 +2513,10 @@ Circle c2 = new Circle (0.2, 20);
 Defining different gravity and ypos values makes each circle start at a
 different height and fall at a different rate. Both of the new circle instances
 ("c1" and "c2") can now call the functions written into the class used to
-move and draw each shape on the screen: c1.updateSpeedAndLocation();
-c1.drawShape();
-c2.updateSpeedAndLocation();
-c2.drawShape();
+move and draw each shape on the screen: c1.updateSpeedAndLocation;
+c1.drawShape;
+c2.updateSpeedAndLocation;
+c2.drawShape;
 This simple example shows how a class structure is used to create re-usable
 objects and behaviors. Assigning individual values to the properties of each
 instance gives each object its own unique identity. Once the basic
@@ -2544,13 +2544,13 @@ circleList[i] = new Circle (random (0.7), i*10);
 }
 Another "for" loop can then be used to cycle through the list and call the
 instance in turn: for (int i=0; i<circleList.length; i++) {
-circleList[i].updateSpeedAndLocation( );
-circleList[i].drawShape( );
+circleList[i].updateSpeedAndLocation;
+circleList[i].drawShape;
 }
 TIP: There are lots of additional code-based libraries available which have been specifically designed
 to simulate the forces of the physical world in more complex ways (bounce, gravity) both in 2D and
 3D. Processing libraries that do this, such as "Box2D for Processing," are listed on the website:
-https://processing.org/reference/libraries/
+
 "Typography needs to be audible.
 Typography needs to be felt.
 Typography needs to be experienced."
@@ -2576,11 +2576,11 @@ they exist in an environment in which form and content is subject to
 alteration.
 Designers are able to use code to creatively re-imagine the shape and content
 of text. Using programming code, digital text can be manipulated either as
-shape data--points, lines, and curves that create dynamic, animated visuals as
-letterforms--or as content--for example, text files of digital information,
-novels, books, and poems--whose content is used to create and generate
+shape data, points, lines, and curves that create dynamic, animated visuals as
+letterforms, or as content, for example, text files of digital information,
+novels, books, and poems, whose content is used to create and generate
 graphics. This chapter will give an overview of the ways in which digital
-data can be used to create and manipulate text and typography--both as form
+data can be used to create and manipulate text and typography, both as form
 and as content.
 See Code section: Anatomy of Text as Data.
 Type as form
@@ -2858,7 +2858,7 @@ Digital files of entire books can be quickly and efficiently read into a
 drawing program, computationally analyzed, dissected, and split into useful
 groups of paragraphs, sentences, or words. The repetitive processing power
 of the computer allows a single function, used to find and visualize a single
-word, to be repeated and applied thousands of times--and to thousands of
+word, to be repeated and applied thousands of times, and to thousands of
 words. The details and structural complexities of entire passages or pages of
 books can be quickly picked out and re-formatted into new visual formats
 (for example, as data-informed drawings or pieces of typography). Hidden
@@ -2867,13 +2867,13 @@ revealed, and visualized.
 For example, counting the number of times "key" words are repeated can
 reveal common ideas and themes within the text. The frequency of specific
 words can be found and saved as a number that is used to affect the visual
-style of the text--for example, to set the font size of the re-occurring words.
+style of the text, for example, to set the font size of the re-occurring words.
 This technique is commonly used in "Wordles," text clouds that highlight
 important phrases and word counts, but other visual formats can use it, as
 well.
 Digital text data is available from a number of different sources; for example,
 digital versions of many literary classics are freely available online to
-download from sites such as Project Gutenberg (www.gutenberg.org). A
+download from sites such as Project Gutenberg ( A
 novel can be an interesting text data source; the ability to apply
 programming functions to an entire book creates fabulous opportunities for
 designers to manipulate the content, bring a fresh approach to a familiar text,
@@ -2885,7 +2885,7 @@ visually rendered and applied to the style of the typography, revealing
 patterns and characteristics of the text.
 A "Wordle" is an example of a "word cloud," which visualizes the relative frequency of
 words in a piece of text. This example shows the occurrences of words within this
-chapter. The Wordle visualizer is available at www.wordle.net.
+chapter. The Wordle visualizer is available at
 Stephan Thiel: Understanding Shakespeare
 The Understanding Shakespeare project is a good example of data being
 used to visually inform the content of a piece of text, changing the way it
@@ -2983,16 +2983,16 @@ interest
 How did you develop an
 programming?
 A mix of passion and creative impulse, interleaved in a long trial-and-error process
-(I don't think I produced something worthwhile before the age of 30 . . . ) It started
+(I don't think I produced something worthwhile before the age of 30... ) It started
 by comics: reading them was not enough, I had to create my own. And then came
-video games . . . I received my first computer as a teenager in 1985 and it became
+video games... I received my first computer as a teenager in 1985 and it became
 obvious that I had to teach myself programming in order to create games.
 in designing and
 Recipe: 1) Insert a Konami game cartridge into your MSX
 computer while turned-on. 2) If the hardware did not shortcircuit, write a program in BASIC for "dumping" the memory
 on screen. 3) Decrypt the soup of hexadecimal numbers
 (which are bits of images or music? which are instructions for
-the Z80 processor? . . .) Where do you look to find creative
+the Z80 processor?...) Where do you look to find creative
 inspiration for your work: Who or what motivates and
 inspires you?
 Inspiration is usually not the problem: opening a good book at a random page,
@@ -3007,7 +3007,7 @@ Without the ability to code, your creativity may soon become limited by the
 metaphors imposed by "mainstream" authoring tools. Besides, producing a decent
 interactive application requires skills and talent in both programming and design
 (that being said, locking a software-engineer and an art-director in the same room
-for enough time is not necessarily the best option . . . ) I believe that cultivating your
+for enough time is not necessarily the best option... ) I believe that cultivating your
 own "hybrid" mindset is the optimal creative strategy.
 In what ways do you think that creating interactive type
 changes or enhances the reader's experience of the original
@@ -3032,7 +3032,7 @@ other people start using it for creating their own text experiments!
 Do you have any word of advice to young designers /
 students starting to explore this field of creative technology?
 Take your time, build a self-confidence iteratively via micro successes, then allow
-yourself to get lost (and to reinvent the wheel . . . ).
+yourself to get lost (and to reinvent the wheel... ).
 Anatomy of Text as Data
 Programming functions can be used to capture and display text on the
 screen. Text in a program is stored as String data. A String is a series of
@@ -3048,11 +3048,11 @@ from many different sources. Once saved or generated into the program,
 String data can be manipulated and re-formatted in a range of different
 visual ways.
 Displaying and Formatting Text
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 4, and click on the
+Go to Chapter 4, and click on the
 project "Displaying Text."
 Most programming languages have functions to display text on the screen.
-In Processing, the function to display words is the text() function. The
-text() function uses three parameters (arguments): a String of text to
+In Processing, the function to display words is the text function. The
+text function uses three parameters (arguments): a String of text to
 display, and a pair of numbers to determine the x and y location of the
 words on the screen.
 text (String, x, y);
@@ -3061,25 +3061,25 @@ text ("hello world", 10, 50);
 text ("hello world", 10, 50);
 In this example, a default font, size, and color are used. Additional
 functions can alter the size and color of the font. Font size can be set by
-the textSize() function. Font color is set using the fill() function: textSize
+the textSize function. Font color is set using the fill function: textSize
 (48);
 fill (255,0,0);
 text ("hello", 10, 50);
 A Processing example of type drawn to the screen.
 TIP: A list of other Processing functions used to set or control text on screen can be found online:
-https://processing.org/reference/text_.html
+
 Use the text functions to write some text to the screen.
 Try different sizes, colors, and locations.
 Selecting and Controlling Fonts (PFont)
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 4, and click on the
+Go to Chapter 4, and click on the
 In order to add and use a greater range of fonts in Processing, the PFont
 class is used. The PFont class can load fonts into a sketch, ready to display
 them on screen. Before a new font can be used, its font file has to be
 created and saved inside a "data" folder within the sketch; this is done via
 the Tools > Create Font menu, which creates the necessary font (.vlw) file.
 Once the font file has been added into a data folder, it is ready to be loaded
-into the sketch via the PFont class. The loadFont() function loads the font
-file ready to use. The textFont() function selects the font to be used on
+into the sketch via the PFont class. The loadFont function loads the font
+file ready to use. The textFont function selects the font to be used on
 screen.
 PFont myFont; // create a new PFont object to use // load the font,
 the file has to be in the data folder myFont =
@@ -3090,10 +3090,10 @@ on the screen.
 Create a font using the Processing menu.
 Load and apply the font to alter the typographic style of the letters. Try different types of typography.
 Using Variables with Text
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 4, and click on the
+Go to Chapter 4, and click on the
 project "Text and Variables."
 Using variables instead of fixed values allows the text to change its position
-or content. The data elements used in the text() function to set the content
+or content. The data elements used in the text function to set the content
 and location of words can be replaced with more useful, variable values. A
 String variable can replace the first parameter and number variables can
 replace the values that set the text's x and y screen location: String message
@@ -3105,15 +3105,15 @@ A change to the content of any of the variables will change the way the
 text is displayed. Using variables can dynamically alter both the position
 and the content of the text on screen. In the following example, a variable
 is used to replace the fixed number that sets the x location. Changing the
-variable--for example, by increasing by 10--updates the x location of the
+variable, for example, by increasing by 10, updates the x location of the
 text, making it scroll horizontally along the screen.
 float xpos = 10;
-void draw() {
+void draw {
 text ("hello", xpos, 100);
 xpos += 10;
 }
 move text with the location of the mouse cursor.
-void draw() {
+void draw {
 }
 Using the mouseX and mouseY variables to set the x and y location of text will
 make the text follow the movement of the cursor.
@@ -3126,7 +3126,7 @@ on the left side of the screen (<50) the value of the variable, "message,"
 changes to "left," and when the mouse is on the right, the variable changes
 the text to "right."
 String message ="";
-void draw() {
+void draw {
 background(0);
 text (message, mouseX, 50);
 if (mouseX<50) message = "left";
@@ -3143,26 +3143,26 @@ or switch between lower and uppercase. A sample of some of the main
 functions are listed: charAt (n): finds the nth letter ("character") in a String.
 indexOf(string): finds the first occurrence of specified String. Can be used for
 finding the first time a word or part of a word is used.
-length(): gets the number of characters in piece a String.
-equals(): compares one String to another.
-subString(): finds a sub-section of a String.
-split(): used to divide a String into separate sections.
+length: gets the number of characters in piece a String.
+equals: compares one String to another.
+subString: finds a sub-section of a String.
+split: used to divide a String into separate sections.
 Programming a computer to quickly sift through text in this way can be a useful
 source of creative and visual interpretation. A full reference list of String
-functions can be found at: https://processing.org/reference/String.html
+functions can be found at:
 Splitting Strings
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 4, and click on the
+Go to Chapter 4, and click on the
 project "Splitting Strings."
 Moving and manipulating entire words as a single block has limited visual
 use. Manipulating the individual characters of a String can create more
 visually interesting results.
 A String is a list, an array, of individual characters. Like any other array, a
-String has a "length()" function that returns the number of characters it
+String has a "length" function that returns the number of characters it
 contains: String message = "hello world";
-int numOfChars = message.length();
+int numOfChars = message.length;
 println (numOfChars); // outputs 11
-A specific character within the String can be found using the charAt()
-function. The charAt() function returns the character found at a specific
+A specific character within the String can be found using the charAt
+function. The charAt function returns the character found at a specific
 point (index) within a String. The first character is at index point 0 so is
 found by charAt(0); String message = "hello world";
 // finds the first character ('h')
@@ -3176,19 +3176,19 @@ println (message.charAt (10)); // prints 'd'
 A more efficient way of finding each character of a String in turn is to use
 a "for" loop, which provides a quick way of looping through the list of
 characters: String message = "hello world";
-for (int i=0; i<message.length(); i++) {
+for (int i=0; i<message.length; i++) {
 char letter=message.charAt(i);
 println (letter);
 }
-By adding a text() function within the "for" loop, this basic structure can
+By adding a text function within the "for" loop, this basic structure can
 be used to place and draw each letter on the screen one at a time.
 float xloc = 10; // starting loc for first letter
 String message = "hello world";
-for (int i=0; i<message.length(); i++) {
+for (int i=0; i<message.length; i++) {
 char letter=message.charAt(i); // get a letter
 text (letter, xloc, 50); // draw a letter at an
 xloc
-xloc += 10 ; // increase xloc
+xloc += 10; // increase xloc
 }
 NOTE: The variable "xloc" needs to be used to set the x position for each letter in turn so that they
 are all evenly spaced.
@@ -3198,7 +3198,7 @@ functions are added to the "for" loop to assign random size and color
 values to each character in a String.
 float xloc = 10;
 String message = "hello world";
-for (int i=0; i<message.length(); i++) {
+for (int i=0; i<message.length; i++) {
 char letter=message.charAt(i); // get a letter
 fill (random (255)); // select a random fill color
 // select a random text size
@@ -3208,24 +3208,24 @@ xloc += textWidth (letter);
 }
 Splitting a String of text into individual characters allows letters to be drawn
 individually, each at a different weight and height.
-TIP: The textWidth() function is used to create an evenly spaced word; the width of the current
+TIP: The textWidth function is used to create an evenly spaced word; the width of the current
 each letter is found, and this value is used to recalculate the position of the next letter.
 Create a sketch of randomly colored letters.
-Use a draw() function to make the letters animate and move over time.
+Use a draw function to make the letters animate and move over time.
 Adding Animation: Jiggle, Rotate
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 4, and click on the
+Go to Chapter 4, and click on the
 project "Animating Text."
 Being able to find and draw each character in a String opens up
 opportunities to animate words by moving each letter independently. In
 the following example, a variable is used to randomly offset the "x"
 location of each letter and vary the overall appearance of the word. Putting
-the code to do this in a repeating "draw()" function continually re-draws
+the code to do this in a repeating "draw" function continually re-draws
 the text and creates an overall "jiggle" effect of animated letters: String
 message = "hello world";
-void draw( ) {
+void draw {
 background (125);
 float xloc = 10;
-for (int i=0; i<message.length(); i++) {
+for (int i=0; i<message.length; i++) {
 char letter=message.charAt(i);
 float offset_x = random (-3, 3);
 text (letter, xloc+offset_x, 50);
@@ -3237,7 +3237,7 @@ original location, creating a simple "animation" effect for each letter.
 Recreate the example.
 Add a new variable to also offset the y position of the letters.
 Letters as Dynamic Objects
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 4, and click on the
+Go to Chapter 4, and click on the
 project "Letter Class."
 The ability to change and animate individual letters can be enhanced by
 using object oriented programming (OOP) techniques. Object oriented
@@ -3258,10 +3258,10 @@ xpos = x;
 ypos = y;
 speed = random (1, 5);
 }
-void moveLetter() {
+void moveLetter {
 ypos += speed;
 ypos += speed;
-void drawLetter() {
+void drawLetter {
 text (letter, xpos, ypos);
 }
 }
@@ -3270,16 +3270,16 @@ Instances of this class are created using the "new" command, which calls
 the "constructor" function in the class: Letter letter1 = new Letter ('a', 100,
 200);
 Once created, functions within the class to move and draw the letter
-instance are called as follows: letter1.moveLetter();
-letter1.drawLetter();
+instance are called as follows: letter1.moveLetter;
+letter1.drawLetter;
 An array of Letter instances can be created from each individual character
 of a String. The following example takes a String and converts each
 character in turn into a new Letter instance: String message = "drop";
 Letter [] letters;
 float xpos = 10;
-void setup() {
+void setup {
 // create an array for the letters
-letters = new Letter [message.length()];
+letters = new Letter [message.length];
 for (int i=0; i<letters.length; i++) {
 // add an letter instance
 letters[i] = new Letter (message.charAt(i),
@@ -3288,13 +3288,13 @@ xpos += 10;
 }
 }
 Each instance of the letter object is created with a specific character,
-location, and random speed. The moveLetter() and drawLetter() functions
+location, and random speed. The moveLetter and drawLetter functions
 can be called for each instance in the array to animate them.
-void draw() {
+void draw {
 background (125);
 for (int i=0; i<letters.length; i++) {
-letters[i].moveLetter();
-letters[i].drawLetter();
+letters[i].moveLetter;
+letters[i].drawLetter;
 }
 }
 Using OOP in this way allows letters to become individually animated
@@ -3307,10 +3307,10 @@ Look at the online examples of the Letter class.
 Try to create and apply your own Letter class.
 Add a function to make each letter "bounce" off the edges of the screen.
 Text as Data: Load Strings
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 4, and click on the
+Go to Chapter 4, and click on the
 project "Load Text as Data."
 As well as using (short) String variables written inside the program, String
-data can be loaded in from an external source. The loadStrings() function
+data can be loaded in from an external source. The loadStrings function
 imports the contents of an external text file and creates an array of its
 individual lines.
 // create an array of the lines of text from an external file String
@@ -3318,7 +3318,7 @@ individual lines.
 println ("number of lines = " + lines.length);
 NOTE: The text file to be loaded must be located in the Processing sketch's "data" folder. A resource
 of free downloadable books available as plain text (.txt) files can be found online at Project
-Gutenberg (www.gutenberg.org).
+Gutenberg (
 Once imported, every line of text in the array can be read and displayed
 on the screen: float ypos = 20;
 for (int i=0; i<lines.length; i++) {
@@ -3326,19 +3326,19 @@ text (lines[i], 10, ypos); // draw a line of text
 // change the y position for the next line of text
 ypos += 10;
 }
-Using the split() or splitTokens() function, lines of text can be subdivided
-into arrays of individual words. Both the split() and the splitTokens()
+Using the split or splitTokens function, lines of text can be subdivided
+into arrays of individual words. Both the split and the splitTokens
 function "split" a String (e.g., a line of text) into an array of individual
 pieces (e.g., words). A specific character is used to determine where this
-split happens (commonly the space between each word). Unlike split(),
-splitTokens() can use more than one character to divide a String, and so
+split happens (commonly the space between each word). Unlike split,
+splitTokens can use more than one character to divide a String, and so
 can remove additional punctuation marks as well as spaces.
-// example using split() and splitTokens()
+// example using split and splitTokens
 String message = "Hi. A greeting!"; // String to be divided up //
 splits String at the spaces: creates an array of 3 words String
 words1[] = split(message, " ");
 // splits String at the spaces and removes the punctuation (, and !)
-String words2[] = splitTokens(message, " ,!");
+String words2[] = splitTokens(message, ",!");
 Getting individual words from a large text file is a useful starting point for
 digging deeper into the text: for example, looking for patterns or word
 occurrences. The words in each line can be counted (to get an overall
@@ -3407,7 +3407,7 @@ Interactive devices allow the experience of an exhibition to extend beyond
 the traditional glass case and the "look-but-don't-touch" approach into
 immersive large-and small-screen environments that allow the visitor to
 explore items of a collection or navigate through an exhibition in more
-depth. This is an emerging area--a new way for museums to deliver content.
+depth. This is an emerging area, a new way for museums to deliver content.
 Touch screens and protected images create interactive information graphics:
 3D models, interactive maps, and graphics can be useful visual ways of
 conveying detailed information that would be otherwise hard to explain.
@@ -3419,14 +3419,14 @@ environments, and situations that help to tell the story of a show. Viewers
 can discover background details or be lead on a journey through a historical
 account. Revealing the events, descriptions, and stories behind the objects on
 display helps to create an immersive experience that situates the visitor in a
-specific place or time relevant to the display--a type of time travel.
+specific place or time relevant to the display, a type of time travel.
 Game play
 Being engaged with content does not have to be about filling a head with
 facts and figures; game play and lightheartedness in general can also be a
 good way to engage viewers and visitors. Less-tangible information can be
 offered to visitors in an exploratory way. Wrapping ideas and concepts into a
 game environment is a good way to allow people to discover and explore a
-subject--one that is especially useful for exploring more abstract ideas, such
+subject, one that is especially useful for exploring more abstract ideas, such
 as co-operation or creativity.
 Interactive environments that sense or detect human movement can immerse
 viewers in a powerful and engaging way, breaking the barrier of the screen,
@@ -3439,7 +3439,7 @@ When viewed through a smart phone or similar device, objects become "augmented"
 with additional, digitally created, images or 3D models. The Bede's World Museum app
 uses AR to bring viewers face to face with the ghost of the Venerable Bede.
 This test for an augmented reality concept makes use of large-scale markers to
-produce very big AR experiences--in this instance, a virtual mammoth.
+produce very big AR experiences, in this instance, a virtual mammoth.
 Large screen projections allow environments to respond to the presence of
 figures within a space; they can be used in many different contexts. Whether
 in a large shopping center window display or in the controlled interior space
@@ -3482,7 +3482,7 @@ Small display screens can employ cameras as image recognition devices, often
 to create single-user interactions in which a screen reacts to the viewer as a
 kind of digital mirror. A live feed can make real-time changes to the viewer's
 image, manipulating or digitally enhancing it. Graphics and images can also
-augment the image--for instance, gravitating toward the body or face.
+augment the image, for instance, gravitating toward the body or face.
 The magic of a digital mirror can transform the images of the viewers as they
 peer into it. A kind of "Alice In Wonderland" effect occurs as the viewers see
 themselves in a new way, transformed by the technology. The viewers may
@@ -3539,7 +3539,7 @@ online), a programmer can allow a computer to see objects and people
 quickly and with little expense.
 Computer "vision"
 The most common way of connecting a computer to its outside
-environment is by attaching it to a camera--for example, a webcam--which
+environment is by attaching it to a camera, for example, a webcam, which
 becomes the "eye" of the device. Once connected to a camera, the computer
 acts as the "brain," processing and interpreting visual information in order to
 make sense of the world. There are a few different approaches and
@@ -3637,7 +3637,7 @@ Looking for color information is the simplest and quickest way of finding
 movement and the presence of figures within an environment. The
 techniques involved are useful for spotting something new or different in a
 space. Color information, however, cannot give any detailed information
-about the specific figures within the space--for example, the number of
+about the specific figures within the space, for example, the number of
 people or the locations of their faces, gestures, or limbs. This kind of detailed
 information requires more sophisticated methods of image processing and
 computer vision. These methods involve many more complex mathematical
@@ -3668,10 +3668,10 @@ Processing to engage in computer vision: seeing and analyzing the presence of pe
 BlobDetection
 Two
 video
-(http://www.v3ga.net/processing/BlobDetection/)
+(
 Processing
-(https://github.com/atduskgreg/opencv-processing). A full list of the libraries, including ones used for
-"computer vision," can be found online at: https://processing.org/reference/libraries/
+( A full list of the libraries, including ones used for
+"computer vision," can be found online at:
 examples
 OpenCV
 of
@@ -3723,7 +3723,7 @@ introduced for each new player in the scene.
 Finding Faces
 In addition to locating edges and tracking individuals in a scene, blob detection processes can also find
 and recognize faces. This is useful for graphics and animations that work by locating the head and face
-portions of a figure. Virtual disguises--hats, ears, masks--can appear on and around the faces of each
+portions of a figure. Virtual disguises, hats, ears, masks, can appear on and around the faces of each
 user, animating and changing with each individual.
 Hellicar and Lewis: Interactive mask
 Hellicar and Lewis are a creative team who blend technology, art, and
@@ -3776,7 +3776,7 @@ gestures.
 which can be used to visualize body movement, gesture, and proximity to the camera.
 by the Kinect camera connected to a computer device. Dan Shiffman's Processing
 library, "Open Kinect for Processing," is used to extract the depth image. Details
-available at: http://shiffman.net/p5/kinect/
+available at:
 Depth camera
 In addition to the regular camera view of a scene, the Kinect's camera device
 is also able to create a "depth image" of an environment: a grayscale image in
@@ -3789,7 +3789,7 @@ ignored or removed.
 Open Kinect for Processing
 Processing includes some code libraries that enable the code to connect to and use the Kinect camera
 and its depth information. A good resource is Daniel Shiffman's Open Kinect for Processing
-(http://shiffman.net/p5/kinect/), which provides a useful starting point for connecting to and using the
+( which provides a useful starting point for connecting to and using the
 Kinect as an image data source.
 The Kinect sensor creates a 3D "map" of a figure that can be computationally
 adjusted to create real-time distortions of the viewer's image.
@@ -3810,7 +3810,7 @@ but that infrared cameras can. Infrared lights can be purchased from security su
 cannot usually see infrared light because they have a special filter that blocks it out, but a programmer
 can "hack" one to make it an infrared camera by finding and removing the filter.
 One problem with using a normal camera for figure detection is other light sources, especially
-projectors or display screens, add extra light that interferes--lots of "visual noise" that makes the job of
+projectors or display screens, add extra light that interferes, lots of "visual noise" that makes the job of
 figure detection much more difficult for the camera. Throwing an infrared spotlight over a scene and
 using a camera that only sees areas lit up with the infrared is a way of removing all the visible light
 sources that cause interference, allowing the camera to detect the people in the space.
@@ -3899,7 +3899,7 @@ Examples taken from the immersive interactive installation. Users are greenscree
 screened into one of several imaginary worlds and become active participants,
 interacting with characters and creatures by moving and stamping their feet.
 Color as a Data Type
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 5, and click on the
+Go to Chapter 5, and click on the
 project "Color as Data."
 Creating a computer program that can "see" begins by getting and
 processing color information from a digital image; this can be from a
@@ -3914,7 +3914,7 @@ color c2 = color (0, 0, 255);
 fill (c1);
 stroke (c2);
 Get Color from a Static Image
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 5, and click on the
+Go to Chapter 5, and click on the
 project "Color from Image."
 Bitmap images are essentially a large list of individual (RGB) color values,
 drawn on the stage as individual pixels. Finding and using these values is
@@ -3922,15 +3922,15 @@ the starting point to being able to create a program that can "see" and
 respond to the outside world.
 Color information can be retrieved from either static or moving images. It
 is good to begin by looking at single static images. In Processing, images
-are loaded into the program by using the PImage class and the loadImage()
+are loaded into the program by using the PImage class and the loadImage
 function as follows: PImage img;
 img = loadImage ("face.jpg");
-The image() function is used to place a loaded image onto the screen:
+The image function is used to place a loaded image onto the screen:
 // draw the image on the screen
 image (img, 100, 100);
 TIP: In order to be loaded, the source image file has to be located in the "data" folder of the sketch.
 Extracting color data of a SINGLE pixel in an image can be done by using
-the get() function, which gets color information from a specific x, y coordinate: get (x, y);
+the get function, which gets color information from a specific x, y coordinate: get (x, y);
 // gets the color of a pixel x100, y10 from the image "img"
 img.get (100, 10);
 Alternatively, color data can be extracted by referencing a specific pixel
@@ -3960,16 +3960,16 @@ Load an image into a Processing sketch.
 Create the code to find and save a color value from a pixel in an image.
 Use mouseX, mouseY to find pixel color of the mouse location as it moves over the image.
 Get All Color Values from a Static Image
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 5, and click on the
+Go to Chapter 5, and click on the
 project "All Color from Image."
 As well as getting a single value from an image, code can retrieve every
 color pixel from an image and re-draw them on the screen.
 A nested "for" loop, one "for" loop inside the other, is a common way of
 sequentially going through each row and column of an image. The outer
 loop runs through the "y location" of each pixel; the inner loop gets the "x
-location" of each pixel. Using this structure and the get() function, the
+location" of each pixel. Using this structure and the get function, the
 color of every pixel can be sequentially found and redrawn.
-noStroke();
+noStroke;
 for (int y=0; y<img.height; y++) {
 for (int x=0; x<img.width; x++) {
 // find the color of the current pixel
@@ -3983,20 +3983,20 @@ pixel in an image can be redrawn as a shape, creating a mosaic effect.
 A pixelated "mosaic" image effect is achieved by redrawing all the pixels. Color
 information from each pixel is found and used to draw each square..
 Re-create the example above.
-Alter the ellipse() function to re-draw each shape at a larger size.
+Alter the ellipse function to re-draw each shape at a larger size.
 Add spacing between each shape to alter the mosaic-like effect.
 Extract More Color Information
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 5, and click on the
+Go to Chapter 5, and click on the
 project "Extract Color Data."
 Additional functions can be used to extract more detailed color
-information from a pixel--for example, finding its brightness value or
+information from a pixel, for example, finding its brightness value or
 amounts of red, green, or blue.
-The brightness() function finds the level of brightness in a color, saved as a
+The brightness function finds the level of brightness in a color, saved as a
 value between 0 and 255, where 0 the darkest and 255 is the brightest.
 color c1 = (64, 0, 0);
 // finds the brightness level from a color
 float br = brightness (c1);
-The red(), green(), and blue() functions extract a value that gives the
+The red, green, and blue functions extract a value that gives the
 amount of each in a color: // extracts the amount of red from a color
 float r = red (c1);
 float g = green (c1); // extracts the amount of green
@@ -4029,14 +4029,14 @@ ellipse (x, y, br, br);
 A simple image-manipulation example in which the brightness of each pixel color is
 used to define the size of each square when it is redrawn. Darker areas are drawn at
 larger sizes, creating an "impressionistic" style of image.
-TIP: The map() function is used to translate the brightness levels (0 to 255) to a more useful number
+TIP: The map function is used to translate the brightness levels (0 to 255) to a more useful number
 range (0 to 20).
 Modify the original "pixel mosaic" example.
 Add a function that finds the brightness of each color pixel.
 Use the brightness value to only draw light/dark pixels.
 Use the brightness value to modify the size of each pixel shape.
 Import a Live Video Source
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 5, and click on the
+Go to Chapter 5, and click on the
 project "Input Video."
 The examples have so far dealt with finding and using color information
 sourced from a static image file; however, these techniques can be equally
@@ -4049,7 +4049,7 @@ TIP: In Processing, a "Video" library is used to play and display video files an
 video feed from a camera.
 A code "library" is a type of "add on," a way of extending the capability of a
 programming language.
-Details are at: https://www.processing.org/reference/libraries/video/index.html
+Details are at:
 To begin, the Video library is imported into the Processing sketch:
 import processing.video.*;
 Once imported, the library can then be used to get and display a live video
@@ -4058,18 +4058,18 @@ object is created that establishes a connection to a camera, begins the feed,
 and draws the image on the screen: // CAPTURE AND DISPLAY A
 import processing.video.*;
 Capture camera;
-void setup() {
+void setup {
 size(800, 600);
 camera = new Capture(this, 320, 240);
-camera.start();
-void draw() {
-if (camera.available()) {
-camera.read();
+camera.start;
+void draw {
+if (camera.available) {
+camera.read;
 image(camera, 0, 0);
 }
 }
 }
-NOTE: The image capture for moving images is done within the looped draw() section of the
+NOTE: The image capture for moving images is done within the looped draw section of the
 program to ensure the image information is continually updated.
 Create your own example that gets and views a live video input.
 Once a live feed has been established, color information from each frame
@@ -4080,15 +4080,15 @@ import processing.video.*;
 Capture camera;
 float spacing = 5;
 float dotSize = 4;
-void setup() {
+void setup {
 size(800, 600);
 camera = new Capture(this, 160, 120);
-camera.start();
-noStroke();
-void draw() {
+camera.start;
+noStroke;
+void draw {
 background (255);
-if (camera.available()) {
-camera.read();
+if (camera.available) {
+camera.read;
 }
 ////////////
 }
@@ -4107,10 +4107,10 @@ source as a grid of squares.
 Re-create the example above to get and re-draw the color information from the video feed.
 Modify the size of the dots and the spacing to alter the visual effect.
 Adjust Brightness
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 5, and click on the
+Go to Chapter 5, and click on the
 project "Video Brightness."
-The same color functions previously applied to a static image--red(),
-green(), blue(), brightness()--can also be applied to extract color
+The same color functions previously applied to a static image, red,
+green, blue, brightness, can also be applied to extract color
 information from the pixels of a moving image and used to manipulate a
 video image. For example, the following code can be added within the
 camera feed example (above) to get the brightness of each pixel color; it
@@ -4130,7 +4130,7 @@ size of each circle is adjusted according to the brightness value of the color. 
 areas create smaller circles and dark areas create larger circles.
 Modify the previous example you have created, and add code to get the brightness value of each pixel.
 Use this pixel to alter the size of each shape.
-NOTE: The simplest way of getting color information from a pixel in an image is by using the get()
+NOTE: The simplest way of getting color information from a pixel in an image is by using the get
 function and specifying the x, y location of the pixel to find.
 color c = camera.get(x, y);
 Computationally, however, a faster way is to use the pixel[] alternative, which
@@ -4143,7 +4143,7 @@ color c = camera.pixels[pixelNum];
 When using live video image processing, speed is more of an issue, and so using
 the fastest way of getting data is preferable.
 Follow the Brightest Pixel
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 5, and click on the
+Go to Chapter 5, and click on the
 project "Find the Brightest Pixel."
 Extracting color data from the pixels in a live image provides the ability to
 do useful things such as find and track specific areas of color or brightness.
@@ -4194,7 +4194,7 @@ Take a look at the brightest pixel example online.
 Try to re-create your own version of it.
 Modify it so that the shape follows the darkest pixel or the pixel with the most amount of red.
 Green Screening
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 5, and click on the
+Go to Chapter 5, and click on the
 project "Green Screen."
 Extracting color information can also be used as the basis of green
 screening techniques, in which colors close to a particular ("key") color
@@ -4203,7 +4203,7 @@ other background images or graphics to show through.
 To find how close a pixel is to a specific key color, it is necessary to get the
 red, green, and blue values for each color and calculate the overall
 "distance" between them: First the values of the amounts of red, green, and
-blue of the "key" color are found and saved--in this case, a brightest green:
+blue of the "key" color are found and saved, in this case, a brightest green:
 color chromaKey = color (0, 255, 0);
 Next, the color of each pixel in the video feed is found within the "for"
 loop structure and the RGB values are extracted in turn: color c =
@@ -4213,7 +4213,7 @@ fill (c);
 float r = red(c);
 float g = green(c);
 float b = blue (c);
-Then the "distance" between the color values is found. The dist() function
+Then the "distance" between the color values is found. The dist function
 returns a single number, which is the overall difference between the two
 sets of numbers (in this case, the RGB values); thus, it finds the "distance"
 between the two colors (i.e., how closely they are matched).
@@ -4306,8 +4306,8 @@ Processing) for real-time graphic visualization of music and also an iOS version
 interacting with the Processing app (created using openFrameworks).
 Finding and selecting the most appropriate and most interesting data source
 is an important part of any data visualization process. The online world is
-awash with data--stocks and shares, temperatures, news headlines, images,
-opinions, geo-locations, and so on--each of which can make a potentially
+awash with data, stocks and shares, temperatures, news headlines, images,
+opinions, geo-locations, and so on, each of which can make a potentially
 interesting starting point for creative work. Data can exist as a single, live,
 varying value (e.g., weather information or stocks and shares values) on a
 website or as large, downloadable spreadsheets (e.g., Excel documents or
@@ -4338,7 +4338,7 @@ simple but dynamic graphic. The source (HTML formatted text) of a
 weather forecast website may, for example, contain within the body of the
 page values that relate to the current and future temperature of a given city.
 Loading the HTML, and then sifting and extracting these values, can
-generate graphics that adjust with the changing weather conditions--perhaps
+generate graphics that adjust with the changing weather conditions, perhaps
 those experienced on the other side of the world.
 Although an accessible source of data, HTML formatted content does not
 serve the information up in an immediately accessible way; it requires the
@@ -4382,7 +4382,7 @@ See Code section: XML Data.
 Tabular data
 Large quantities of national and global statistical data are collated, stored, and
 made available for public use from several online sources (e.g., Guardian data
-blog: www.theguardian.com/data). This data contains interesting facts and
+blog: This data contains interesting facts and
 background figures relating to health, economies, social issues, and other
 areas. This type of data is typically formatted as a single large spreadsheet or
 table of values and properties. Information of this kind is typically exported
@@ -4395,7 +4395,7 @@ and programs to use. The systematic format (comma separation) of data,
 which removes all unnecessary text formatting, presents the "raw" data in a
 single simple serving, leaving programmers the relatively straightforward
 task of finding and extracting individual pieces of information. The CSV
-format is especially useful for number data on a large scale--from
+format is especially useful for number data on a large scale, from
 temperatures across the globe to trends in world health to maps of
 information from GPS routes and co-ordinates.
 See Code sections: Comma-separated Data and Loading Table Data.
@@ -4412,15 +4412,15 @@ updates, and other elements in a format that can be used to create new
 applications (with Processing, for instance) or data visualizations. Each API
 has its own reference guide and documentation, which is usually available
 from the content provider's "developer" section of their website (e.g.,
-https://dev.twitter.com).
+
 Maps are graphical representations and interpretations of the physical world.
 Designers of a map present a particular, edited version of geographical
 landscape, adding or leaving out visible landmarks, places, and points of
 interest as appropriate to the map's function and purpose. In addition to the
 visible features of the physical world, an extra layer of data exists that can be
 connected to specific locations and places across the globe. Increasing
-amounts of data linked with locations--either via individual, location-based
-GPS devices or via national and international statistical data--is now available
+amounts of data linked with locations, either via individual, location-based
+GPS devices or via national and international statistical data, is now available
 for creating visually informative, data-driven maps. A traditional map marks
 the physical sites and characteristics of a location; a data map marks and
 locates the invisible information involving human movement, experience,
@@ -4439,9 +4439,9 @@ interact generate a fluid digital layer of information that programmers can
 communicate in data maps.
 location data
 Collating large amounts of data creates a huge data cloud of thoughts and
-experiences--a digitally fluid map of user experience and human activity.
+experiences, a digitally fluid map of user experience and human activity.
 Social media
-linked with other--informal or formal--
+linked with other, informal or formal,
 information reveals a digital data trail of shared words, places, images, and
 thoughts that can be picked up by artists designers programmers to be visually
 re-interpreted to create patterns of the digital human life. These maps create
@@ -4462,7 +4462,7 @@ compelling data graphic.
 An organic plant structure proved to be a useful visual metaphor for
 connecting and illustrating the different strands and elements of the social
 network. Leaves are generated according to the found "characteristics" of
-each post--for example, the creation date and time, the number of
+each post, for example, the creation date and time, the number of
 comments and likes an individual post received, as well as the topic of the
 post. Values from each of these elements were mapped to create the
 individual characteristics, shape, and color of each leaf. The amount of
@@ -4470,8 +4470,8 @@ individual characteristics, shape, and color of each leaf. The amount of
 received, and the time a post was created defines how much the leaf opens
 up (posts created during early morning or evening open up less than those
 created during the day). Buds spawned around the leaves reflect the
-number of comments around the post. Each type of post--whether a
-message, a link, or a photo--generates its own style of leaf with identifiable
+number of comments around the post. Each type of post, whether a
+message, a link, or a photo, generates its own style of leaf with identifiable
 visual characteristics. Branches are used to connect posts according to the
 date of their creation, allowing the viewer to read the development of the
 Facebook communication over time, from the root of the tree to its top.
@@ -4493,7 +4493,7 @@ Eric Fischer is a data visualization artist / designer who uses social media
 information to plot maps of people's locations as they move through and
 around cities. The results are a series of visually stunning data maps.
 Fischer uses programming code (usually C) to grab geo-located data from
-social media networks--notably Twitter API or Flickr. He then re-uses the
+social media networks, notably Twitter API or Flickr. He then re-uses the
 information to plot pixels that reveal the locations of users as they move
 through a space and connect with the social network. The results of the
 project are shared online and create highly detailed data maps that present
@@ -4640,8 +4640,8 @@ either of these phrases is found, the full sentence is recorded and stored in a
 growing database of emotions and feelings captured from across the globe.
 Each entry to the database, therefore, represents a unique record of an
 individual's mood at a given point in time.
-As well as recording the mood of a person recorded on their blog ("I feel .
-. ." happy, sad, etc.), the app captures other data to give a more rounded
+As well as recording the mood of a person recorded on their blog ("I feel.
+.." happy, sad, etc.), the app captures other data to give a more rounded
 understanding of, and background for, the feeling. Data extracted from
 the blog, such as the age, gender, and location of the author, is saved,
 alongside the date and weather conditions at the time the post was written.
@@ -4649,7 +4649,7 @@ Images from the blog post are also collated alongside the emotional
 sentence. Every day between fifteen and twenty thousand new feelings are
 added, resulting in a huge database of human feelings.
 The data itself is displayed as a colorful, self-organizing particle cloud. The
-visual properties of each particle--its color, size, shape, and opacity--are
+visual properties of each particle, its color, size, shape, and opacity, are
 defined according the feeling it represents. Each individual particle can be
 clicked on to reveal its data: the full phrase, image, and background
 information.
@@ -4749,7 +4749,7 @@ I actually did some programming in BASIC when I was about ten years old, but my
 interest in programming really started when my Dad brought home a Mac in 1985. I
 learned how to program in HyperCard, which was a really amazing tool for creating
 simple software that combined code with visual elements. HyperCard was definitely
-the gateway drug for me . . . I still miss it.
+the gateway drug for me... I still miss it.
 Where do you look to find creative inspiration: Who or what motivates and
 inspires you?
 I read a lot of fiction, which provides an endless supply of inspiration. I'm also very
@@ -4802,7 +4802,7 @@ yourself: track your sleep habits for two weeks, or get your location data from 
 phone, or export your Gmail data. Not only will you learn about yourself, you'll also
 be guaranteed that you'll be working in an area where you are the expert.
 Loading Data from a Text File
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 6, and click on the
+Go to Chapter 6, and click on the
 project "Import Text."
 There are lots of ways and lots of places from which data can come,
 including GPS, temperature information, and other statistics. Whatever
@@ -4811,14 +4811,14 @@ values that can be read into a program, sorted, and manipulated.
 The simplest way of loading external data into a program is as a basic text
 file.
 Data in a text file can be in the form of either words (Strings) or numbers,
-and it can be read into a file using a simple loadStrings() function and a
+and it can be read into a file using a simple loadStrings function and a
 reference to the name of the document to be loaded.
 loadStrings ("name_of_document" );
 (Recall that "String" is a programming term for text or information set
-inside inverted commas--a "string" of characters.) The loadStrings()
+inside inverted commas, a "string" of characters.) The loadStrings
 command reads external text data into the program and formats it as an
 array (a list) of individual lines. A sample text file (for example "test.txt")
-can be imported with the loadStrings().
+can be imported with the loadStrings.
 test.txt:
 I wandered lonely as a cloud
 That floats on high over vales and hills,
@@ -4833,7 +4833,7 @@ Getting the text as a list of lines, rather than as a single large block of text
 means that the data is now in a useful and useable format of individual
 lines, which can be more easily sorted and output in a visual format.
 Comma-separated Data
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 6, and click on the
+Go to Chapter 6, and click on the
 project "CSV Data."
 As well as being used to import words, external text files can also hold and
 be used to import useful numerical data. Number values exported into a
@@ -4843,7 +4843,7 @@ Weather_data.txt:
 78,82,93,85,45,44,56,78,98
 Number values from the comma-separated document can be loaded into
 the program and then split and converted into a list of numbers (creating a
-useful set of usable values). A loadStrings() function imports the numbers
+useful set of usable values). A loadStrings function imports the numbers
 as one long single string.
 This puts the single line of numbers into the first element in an array.
 loadedData [0] = "78,82,93,85,45,44,56,78,98"
@@ -4857,11 +4857,11 @@ comma as the point at which to make the divisions: // split the data into
 individual values
 The result of this process is an array of individual numbers, written as
 Strings. There is a difference, in a programming environment, between a
-String (text) and an integer (number)--even though to us, they may look
+String (text) and an integer (number), even though to us, they may look
 the same. For example, the String ("42") is not the same as the integer (42).
 The data array therefore has to be converted from Strings ("78," "82") into
 integers (78, 82) before they can be seen and used as numbers.
-The int() function is used to convert data into number ("int") values. The
+The int function is used to convert data into number ("int") values. The
 entire list of data in "dataAsStrings" is converted into a new array of
 numbers: // convert the entire array from Strings to numbers
 The result is an array of individual number values perfectly useable for
@@ -4872,11 +4872,11 @@ dataAsNumbers [2] = 93
 A "for" loop would typically be used to sort and cycle through each of the
 values in the array.
 Create a text document of comma-separated numbers.
-Save into the data folder of a Processing sketch, and load into the sketch using loadStrings().
+Save into the data folder of a Processing sketch, and load into the sketch using loadStrings.
 Split the data into individual chunks. Create a script that draws a series of shapes based on each of the
 number values.
 Loading Table Data
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 6, and click on the
+Go to Chapter 6, and click on the
 project "Table Data."
 As well as being able to get data from a simple text file as a string of values,
 data can also be extracted into a program from tables of data. Data
@@ -4902,10 +4902,10 @@ which provides the raw data in a format that can be most easily grabbed
 and sorted by a program into rows and columns. Reading and importing
 values from a table allows the data to be extracted and then reformatted.
 A table from a CSV or TSV source can easily be imported by using the
-loadTable() function, which creates a usable grid of data from the
+loadTable function, which creates a usable grid of data from the
 incoming document.
 Table table = loadTable ("data.tsv");
-This function works in a similar way to the loadStrings() command, but
+This function works in a similar way to the loadStrings command, but
 instead of generating a list of String (text) information, it creates a special
 Table object that sorts the data into easily readable rows and columns. This
 provides a far easier way of working with and sorting data than would be
@@ -4922,11 +4922,11 @@ second row in the list. Column 0 is the first column on the left.
 Data from any of the individual "cells" in the table can easily be accessed
 by simple functions, which "get" specific types of data, using the row and
 column numbers as reference. The data to get will either be text,
-getString(), or numbers, getInt() or getFloat(). Remember, an "int" is a
+getString, or numbers, getInt or getFloat. Remember, an "int" is a
 whole number (integer); a "float" includes decimal (floating point)
 numbers.
 TIP: An extensive list of that which can be used when making and getting data from Tables in
-Processing is available online: https://processing.org/reference/Table.html
+Processing is available online:
 For example, the following code gets the String data (name) from the item
 at row 2, column 0: String name = table.getString (2, 0);
 println (name); // outputs "Steve"
@@ -4935,7 +4935,7 @@ Similarly, the age value (int) can be found by looking at row 2, column 1:
 int age = table.getInt (2, 1);
 println (age); // outputs "36"
 Another way to get information from a table is to find all the data from a
-specific row or column using getRow() or getColumn().
+specific row or column using getRow or getColumn.
 For example, the following extracts an entire row of data from row 1 of
 the sample file: // gets data first row 1
 Once this has been found, the items in the row (name, age, gender) can be
@@ -4950,7 +4950,7 @@ importing, finding, extracting, and visualizing data from a large database
 or spreadsheet. They can be applied to a huge range of datasets and be
 used to create a wide range of visual purposes and outcomes.
 Simple Data Map
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 6, and click on the
+Go to Chapter 6, and click on the
 project "Data Map."
 Using these functions, large sets of data can quickly be accessed and cycled
 through. For example, a larger set of data that shows the location of each
@@ -4961,7 +4961,7 @@ the following two columns.
 locs.tsv:
 AL
 AK
-. . .
+...
 WI
 WY
 The number values can be used as useful x, y co-ordinates to draw shapes
@@ -4969,7 +4969,7 @@ on the screen. A "for" loop is able to do the hard work of cycling through
 the list of data and is used to cycle through all the rows, one at time, and
 for each one, get the row of data, extract the two number co-ordinates
 from the columns, and use them to plot a shape on the screen: for (int i=0;
-i<table.getRowCount(); i++) {
+i<table.getRowCount; i++) {
 // get a row of data
 // get the first number value (column 1)
 int x = row.getInt(1);
@@ -4979,7 +4979,7 @@ ellipse (x, y, 10, 10); // draw a shape
 }
 The result is a simple, but effective, data driven "map."
 TIP: In this example, the "for" loop finds out how many times it has to loop (i.e., how many rows
-there are in the table) by using the getRowCount() function, which returns the number of rows in a
+there are in the table) by using the getRowCount function, which returns the number of rows in a
 table.
 Simple example of map of state locations plotted from data from an external data
 Simple example of map of state locations plotted from data from an external data
@@ -4989,7 +4989,7 @@ Use the file as a data source to create your own visualization.
 Load the data as a table.
 Access the data in the rows and columns to plot shapes on the screen.
 XML Data
-Go to www.bloomsbury.com/richardson-data-driven, Chapter 6, and click on the
+Go to Chapter 6, and click on the
 project "XML Data."
 XML is a useful format for reading and getting data from the web.
 It is more useful and more readable for a computer program than HTML,
@@ -5021,7 +5021,7 @@ clients.xml
 </client_list>
 The top level of the document is called the "root." Elements inside the root
 are called "child" elements. Each element can have its own sub ("child")
-elements--that is, others inside of it (like a file directory) or even "parent"
+elements, that is, others inside of it (like a file directory) or even "parent"
 elements, which sit one level above.
 In the example above, <client_list> is the root element of the document,
 into which everything sits. It has two "child" <person> elements
@@ -5037,20 +5037,20 @@ programming elements can delve into (mine) to extract data.
 to create multi-layered documents
 it a simple way
 Loading and Accessing XML
-Load XML data using the loadXML() function. This can be used to load
+Load XML data using the loadXML function. This can be used to load
 data from a downloaded (offline) XML document, or directly to a live
 XML source. For example: XML xml = loadXML ("clients.xml");
 Once the XML doc is loaded, there are lots of XML-specific functions that
-can search and retrieve data from within the XML file. The getChild()
+can search and retrieve data from within the XML file. The getChild
 function is a useful way to get at the data and dig (and navigate) into the
 structure of the document.
 functions
-https://www.processing.org/reference/XML.html
+
 list of Processing
 full
 for handling XML data
 is available online:
-The getChild() function gets items in the document with a tag that
+The getChild function gets items in the document with a tag that
 matches the name used in the function. For example, the following will
 get the first "person" item in the list: XML firstPerson = xml.getChild
 ("person");
@@ -5060,17 +5060,17 @@ following returns a list of all the "person" items in the XML document.
 Having grabbed a full list of the main content, each element (person) in
 the list can be found and looked at to get the details of each person's name,
 age, and address data. This is done by taking an item in the list and using
-the getChild() function to grab this detail. The following example finds
+the getChild function to grab this detail. The following example finds
 the XML elements "name" and "age" of the first person in the list.
 // gets XML element called name and age from the first person in the
 list // gets <name> Andrew </name>
 XML name = listOfPeople[0].getChild ("name");
 XML age = listOfPeople[0].getChild ("age");
 This process gets the XML item, including the tags (e.g., <name> Andrew
-</name>). The getContent() function will extract the content of the data
+</name>). The getContent function will extract the content of the data
 within the tags, a much more useful format: String name_data =
-name.getContent();
-String age_data = age.getContent();
+name.getContent;
+String age_data = age.getContent;
 println (name_data);
 println (age_data);
 Although this is a very simple example, being able to extract and use XML
@@ -5101,7 +5101,7 @@ creative ambition. A narrow vision of code can be constraining, limiting
 programming to a purely functional, machine-like tool, useful only for
 repetitive and laborious computational tasks. However, when put into the
 hands of creative artists, programmers, and designers, code opens up a new
-realm of imaginative possibilities--one that can create new, unique visual
+realm of imaginative possibilities, one that can create new, unique visual
 outcomes of graphics, drawings, and interactions.
 The experimental, playful process of exploring code as part of digital design
 practice can be likened to other types of creative processes, environments,
@@ -5152,75 +5152,59 @@ Workbook. Valiz.
 Bohnacker, B., Gross, B., and Laub, J. (2012) Generative Design:
 Visualize, Program, and Create with Processing. Princeton Architectural
 Press.
-Borenstein, G. (2012) Making Things See: 3D vision with Kinect,
 Processing, Arduino, and MakerBot. Maker Media.
-Dawes, B. (2006) Analog in, Digital Out: Brendan Dawes on Interaction
 Design. New Riders.
-Fry, B. (2007) Visualizing Data: Exploring and Explaining Data with the
 Processing Environment. O'Reilly Media.
-Haeckel, E. (1899) Art Forms of Nature. Prestel (reprinted 2008).
-Klanten, R. (2010) Data Flow: v. 2: Visualizing Information in Graphic
 Design. Die Gestalten Verlag.
-Klanten, R. (2011) A Touch of Code: Interactive Installations and
 Experiences. Die Gestalten Verlag.
-Lima, M. (2011) Visual Complexity: Mapping Patterns of Information.
 Princeton Architectural Press.
-Lupton, E. (2008) Graphic Design: The New Basics. Princeton
 Architectural Press.
-Maeda, J. (2000) Maeda @ Media. Thames & Hudson.
-Maeda, J. (2004) Creative Code: Aesthetics and Computation. Thames &
 Hudson.
-Pearson, M. (2011) Generative Art. Manning Publications.
-Reas, C. (2015) Processing: A Programming Handbook for Visual
 Designers and Artists. MIT Press.
 Architecture. Princeton Architectural Press.
-Rendgen, S. (2012) Information Graphics. Benedikt Taschen Verlag.
 Sauter, J., Jaschko, S., and Angesleva, J. (2011) ART+COM: Media Spaces
 and Installations. Die Gestalten Verlag.
-Shiffman, D. (2008) Learning Processing 2.0: A Beginner's Guide to
 Programming Images, Animation, and Interaction. Morgan Kaufmann.
-Shiffman, D. (2012) The Nature of Code: Simulating Natural Systems
 with Processing. The Nature of Code.
 Thompson, D. W. (1917) On Growth and Form. Canto Classics
 (reprinted 2014).
 Troika (2010) Digital by Design: Crafting Technology for Products and
 Environments. Thames and Hudson.
-Yau, N. (2011) Visualize This: The Flowing Data Guide to Design,
 Visualization, and Statistics. John Wiley & Sons.
 Processing
-https://processing.org
+
 openProcessing
-http://www.openprocessing.org
+
 Boris Müller
-http://www.esono.com
+
 Conditional Design
-http://conditionaldesign.org
+
 Creative Applications
-http://www.creativeapplications.net
+
 Daniel Brown
-http://www.danielbrowns.com
+
 Daniel Shiffman
-http://shiffman.net
+
 design I/0
-http://design-io.com
-http://www.field.io
+
+
 Jer Thorp
-http://blog.blprnt.com
+
 Joshua Davis
-http://www.joshuadavis.com
+
 Moving Brands
-http://www.movingbrands.com
+
 Robert Hodgin
-http://roberthodgin.com
+
 Universal Everything
-http://www.universaleverything.com
+
 YES YES NO Interactive
-http://www.yesyesno.com
+
 1.1-1.2: © Universal Everything
 1.3: Courtesy FIELD and SomeOne
 1.4-1.6: Courtesy John Maeda
 1.7: Courtesy Processing.org
-1.8: Courtesy vvvv--a multipurpose toolkit
+1.8: Courtesy vvvv, a multipurpose toolkit
 1.9-1.10: Courtesy NodeBox
 2.2: Courtesy Reza Ali
 2.3: Courtesy Bartosz Hadyniak/Getty Images
@@ -5237,10 +5221,10 @@ by A. Gysin and S. Vanetti, 2011-2013
 2.17: Courtesy Holger Lippmann
 2.18: Courtesy FIELD
 2.19: Courtesy Sagmeister & Walsh
-2.20: Courtesy Design I/O--http://design-io.com
+2.20: Courtesy Design I/O,
 3.1 and 3.18: Sennep Ltd. in collaboration with Yoke
 3.2: (top) Saul Landell/Mex/Getty Images (bottom) Fiona Elisabeth Exon/Getty Images
-3.3: Courtesy www.BioLib.de
+3.3: Courtesy
 3.4: © ART+COM Studios, Berlin
 3.5-3.6:
 Moniker/conditionaldesign.org/studiomoniker.com/thursdays.studiomoniker.com
@@ -5258,7 +5242,7 @@ Simon Heijdens, 2005. Utah Museum of Natural History, Salt Lake City 2011
 3.20: Courtesy Everyware
 3.21-3.22: Courtesy Daniel Brown
 4.1: Courtesy Poetry 2003. Team: Petra Michel, Boris Müller, Florian Pfeffer.
-www.esono.com/boris/projects/poetry03/
+
 4.2: Courtesy Kyuha Shim
 4.3-4.4: Courtesy Ricard Marxer
 4.5: (A) Yeohyun Ahn. Geomerative library by Ricard Marxer, Binary tree algorithm, the font,
@@ -5273,7 +5257,7 @@ Arial, in Processing by Casey Reas and Ben Fry.
 4.10: From "Walking Together What Remains" by Chris Green (Interface by Erik Natzke) 4.11:
 Courtesy Peter Cho
 4.12: Poetry
-www.esono.com/boris/projects/poetry02/
+
 Friederike Lambers, Boris Müller,
 Florian Pfeffer.
 4.15: Studio NAND 2010
@@ -5289,17 +5273,17 @@ Florian Pfeffer.
 5.12: Courtesy Hellicar&Lewis
 5.15: Courtesy Robert Hodgin
 5.16-5.18: Courtesy Local Projects
-5.19: Design I/O--http://design-io.com
+5.19: Design I/O,
 6.1 and 6.4-6.5: Courtesy Eric Fischer
 6.2: © Futura Epsis 1
-6.3: onformative/ Cedric Kiefer/www.onformative.com
+6.3: onformative/ Cedric Kiefer/
 6.6: Designed and Produced by YesYesNo in collaboration with DualForces. YesYesNo Team:
 Zach Lieberman, Emily Gobeille and Theo Watson. Software made with openFrameworks.
-http://yesyesno.com, http://dualforces.com, http://openframeworks.cc
+
 6.7: Courtesy Jed Carter
 6.8: Courtesy Jonathan Harris and Sep Kamvar
 6.9: Notabilia: Moritz Stefaner, Dario Taraborelli and Giovanni Luca Ciampaglia, 2011.
-http://notabilia.net/
+
 6.10-6.11: Jer Thorp, o-c-r.org
 A
 actionScript, 21
@@ -5338,14 +5322,14 @@ arguments in, 22
 curly, 23
 square, 28
 Bridge Hypothesis (Watz), 39
-brightness() function, 154, 156-158
+brightness function, 154, 156-158
 Brown, Daniel, 84-87
 Caligraft (Marxer), 99
 Carter, Jed, 172
 Casa da Musica identity (Sagmeister & Walsh), 53
 Cascade (Thorp), 178-179
 char data types, 120
-charAt() function, 122, 123
+charAt function, 122, 123
 Cho, Peter, 109
 Ciampaglia, Giovanni Luca, 176-177
 class programming, 93-95
@@ -5355,8 +5339,8 @@ animation using, 124-125
 arguments in, 22
 blocks of, 23, 93-95
 bounce using, 91
-brightness() function in, 154, 156-158
-charAt() function in, 122, 123
+brightness function in, 154, 156-158
+charAt function in, 122, 123
 class programming using, 93-95
 code libraries for, 95, 140, 144, 155
 color using, 120, 152-159
@@ -5367,75 +5351,75 @@ as data visualization tool, 162-163
 decision making in, 25-29
 designers using (see designers)
 digital environments via, 88-95
-dist() function in, 158
-draw() function in, 28, 40
+dist function in, 158
+draw function in, 28, 40
 drawing with numbers via, 32-33, 44, 46, 48, 52, 53, 56-63
-drawLetter() function in, 125
+drawLetter function in, 125
 dynamic typography using, 98, 99, 100, 102, 103, 104, 108, 110, 114, 120-127
 elasticity and spring using, 92
-ellipse() function in, 56-57
+ellipse function in, 56-57
 environmental forces via, 89-92, 94-95
-equals() function in, 122
+equals function in, 122
 external data using, 162-163, 165, 166-167, 168, 171, 173, 178, 180, 182-187
-fill() function in, 120
+fill function in, 120
 float data in, 24-25, 184
 friction and damping using, 89-90
-functions in, 22-23 (see also specific functions) get() function in, 152-153, 157
-getChild() function in, 187
-getFloat() function in, 184
-getInt() function in, 184
-getRowCount() function in, 185
-getString() function in, 184
+functions in, 22-23 (see also specific functions) get function in, 152-153, 157
+getChild function in, 187
+getFloat function in, 184
+getInt function in, 184
+getRowCount function in, 185
+getString function in, 184
 getting started using, 18-21
 grammar and syntax, 23
 gravity using, 90, 94-95
 green screening using, 158-159
 growth and form via, 66, 68, 69, 72, 73-75, 77, 79, 88-95
 "if" statements in, 25-26, 91
-image() function in, 152-153
+image function in, 152-153
 importing live video sources via, 155-156
 indexOf(string) function in, 122
-int() function in, 183
+int function in, 183
 integer data in, 24, 183, 184
-length() function in, 122, 123
-line() function in, 56
-lists and arrays in, 28-29, 95, 157, 182-183 (see also String data) loadFont() function in, 121
-loadImage() function in, 152-153
-loadStrings() function in, 126-127, 182
-loadTable() function in, 183-184
-loadXML() function in, 186
+length function in, 122, 123
+line function in, 56
+lists and arrays in, 28-29, 95, 157, 182-183 (see also String data) loadFont function in, 121
+loadImage function in, 152-153
+loadStrings function in, 126-127, 182
+loadTable function in, 183-184
+loadXML function in, 186
 loops in, 26, 28, 29, 40, 59-60, 61, 69, 73, 90, 95, 123, 153, 155, 157, 183, 185
 loops in the structure in, 28
 manipulating medium via, 12-13
-map() function in, 154
+map function in, 154
 mathematical symbols in, 24, 25-26
-moveLetter() function in, 125
+moveLetter function in, 125
 object oriented programming using, 78, 93-95, 124-125
 PFont class in, 121
 PImage class in, 152-153
 pixel[] alternative in, 157
-point() function in, 56
-popMatrix() function in, 62
-programming languages in, 12, 15, 18-21, 22, 164-165 (see also processing) pushMatrix() function in,
-radians() function in, 63, 88
-random() function in, 60-61
-rect() function in, 56-57
-red(), green(), blue() functions in, 154, 158-159
+point function in, 56
+popMatrix function in, 62
+programming languages in, 12, 15, 18-21, 22, 164-165 (see also processing) pushMatrix function in,
+radians function in, 63, 88
+random function in, 60-61
+rect function in, 56-57
+red, green, blue functions in, 154, 158-159
 repetition in, 40, 59-60, 61, 69, 72, 73-75 (see also loops) rotate function in, 62-63
 seeing the world using, 134, 138, 140, 144, 147, 152-159
-setup() function in, 28
+setup function in, 28
 sine waves in, 72, 88-89
-split() function in, 122, 126
-splitTokens() function in, 126
+split function in, 122, 126
+splitTokens function in, 126
 String data in, 25, 120, 121-122, 123-124, 126-127, 182-183, 184
-subString() function in, 122
-text() function in, 120, 123
+subString function in, 122
+text function in, 120, 123
 text in, 110, 114, 120-124, 126-127, 182
-textFont() function in, 121
-textSize() function in, 120
-textWidth() function in, 124
-translate() function in, 62-63
-triangle() function in, 56
+textFont function in, 121
+textSize function in, 120
+textWidth function in, 124
+translate function in, 62-63
+triangle function in, 56
 user-defined functions in, 27
 variable data types in, 24-25 (see also float data; integer data; String data) variables in, 23-25, 52, 5859, 69, 93, 121-122
 video library for, 155
@@ -5448,10 +5432,10 @@ as data type, 152
 drawing, 57-58
 dynamic typography in, 120
 external data displayed via, 168, 169, 172, 174, 176
-fill() function for, 120
+fill function for, 120
 grayscale values, 57, 144
 pixels of, 136-138, 152-157
-red(), green(), blue() functions, 154, 158-159
+red, green, blue functions, 154, 158-159
 RGB color range, 57-58, 136, 152, 154, 158-159, 172
 seeing the world in, 136-138, 140, 144, 152-159
 from static images, 152-153
@@ -5484,9 +5468,9 @@ Jer Thorp as, 178-181
 Theo Watson as, 54, 150-151
 Deutsche Telekom, 166
 Diaghilev Mask (Hellicar & Lewis), 142-143
-dist() function, 158
+dist function, 158
 Donwood, Stanley, 78-79
-draw() function, 28, 40
+draw function, 28, 40
 drawing with numbers
 Bridge Hypothesis as, 39
 Casa da Musica identity as, 53
@@ -5517,7 +5501,7 @@ shapes in, 33, 56-57
 translation and rotation in, 62-63
 2D SuperShapes as, 33
 variables in, 52, 58-59
-drawLetter() function, 125
+drawLetter function, 125
 Dual Gardens (ART+COM), 68-69
 dynamic typography
 abstracting text in, 110
@@ -5554,10 +5538,10 @@ Zoology showing, 107
 dynamic/generative drawings, 52-53, 70-71, 85. See also dynamic typography
 E
 elasticity and spring, 82-83, 92
-ellipse() function, 56-57
+ellipse function, 56-57
 EMScom logo, 42-43
 environmental forces, 82-83, 89-92, 94-95
-equals() function, 122
+equals function, 122
 Everywhere, 83
 external data
 APIs extracting, 165, 166, 168, 173
@@ -5592,7 +5576,7 @@ F
 Facebook, 165, 166-167, 173
 faces, finding, 142, 147-148
 Fibonacci sequence, 72
-fill() function, 120
+fill function, 120
 Fischer, Eric, 160, 168-169
 Flickr, 168
 float data, 24-25, 184
@@ -5604,53 +5588,53 @@ forward slash symbols, 23
 friction and damping, 89-90
 Fry, Ben, 15
 functions, 22-23
-brightness() function, 154, 156-158
-charAt() function, 122, 123
+brightness function, 154, 156-158
+charAt function, 122, 123
 classes as collections of, 93
 constructor function, 94
-dist() function, 158
-draw() function, 28, 40
+dist function, 158
+draw function, 28, 40
 drawing, 56-63
-drawLetter() function, 125
-ellipse() function, 56-57
-equals() function, 122
-fill() function, 120
-get() function, 152-153, 157
-getChild() function, 187
-getFloat() function, 184
-getInt() function, 184
-getRowCount() function, 185
-getString() function, 184
-image() function, 152-153
+drawLetter function, 125
+ellipse function, 56-57
+equals function, 122
+fill function, 120
+get function, 152-153, 157
+getChild function, 187
+getFloat function, 184
+getInt function, 184
+getRowCount function, 185
+getString function, 184
+image function, 152-153
 indexOf(string) function, 122
-int() function, 183
-length() function, 122, 123
-line() function, 56
-loadFont() function, 121
-loadImage() function, 152-153
-loadStrings() function, 126-127, 182
-loadTable() function, 183-184
-loadXML() function, 186
-map() function, 154
-moveLetter() function, 125
-point() function, 56
-popMatrix() function, 62
-pushMatrix() function, 62
-radians() function, 63, 88
-random() function, 60-61
-rect() function, 56-57
-red(), green(), blue() functions, 154, 158-159
+int function, 183
+length function, 122, 123
+line function, 56
+loadFont function, 121
+loadImage function, 152-153
+loadStrings function, 126-127, 182
+loadTable function, 183-184
+loadXML function, 186
+map function, 154
+moveLetter function, 125
+point function, 56
+popMatrix function, 62
+pushMatrix function, 62
+radians function, 63, 88
+random function, 60-61
+rect function, 56-57
+red, green, blue functions, 154, 158-159
 rotate function, 62-63
-setup() function, 28
-split() function, 122, 126
-splitTokens() function, 126
-subString() function, 122
-text() function, 120, 123
-textFont() function, 121
-textSize() function, 120
-textWidth() function, 124
-translate() function, 62-63
-triangle() function, 56
+setup function, 28
+split function, 122, 126
+splitTokens function, 126
+subString function, 122
+text function, 120, 123
+textFont function, 121
+textSize function, 120
+textWidth function, 124
+translate function, 62-63
+triangle function, 56
 user-defined, 27
 Futura Epsis 1, 163
 G
@@ -5659,12 +5643,12 @@ Generative Gatsby (Kuchinov), 116-117
 gestures
 dynamic typography via, 104
 seeing the world using, 144, 146, 147, 150-151
-get() function, 152-153, 157
-getChild() function, 187
-getFloat() function, 184
-getInt() function, 184
-getRowCount() function, 185
-getString() function, 184
+get function, 152-153, 157
+getChild function, 187
+getFloat function, 184
+getInt function, 184
+getRowCount function, 185
+getString function, 184
 Gobeille, Emily, 54, 150-151
 Godrich, Nigel, 78-79
 GPS data, 116, 162, 165, 166, 169, 170, 182
@@ -5727,11 +5711,11 @@ HTML (HyperText Markup Language), 20, 164
 I
 "if" statements, 25-26, 91
 Illuminations B (Watz), 38
-image() function, 152-153
+image function, 152-153
 "image mosaic," 138
 indexOf(string) function, 122
 infrared light, 146
-int() function, 183
+int function, 183
 integer data, 24, 183, 184
 Interactive Logograph (Levin), 77
 Interactive Portfolio Table (Moving Brands), 134-135
@@ -5756,17 +5740,17 @@ Koch snowflake, 75
 Kuchinov, Vladimir V., 116-117
 L system (Lindenmayer system), 75
 Lavandera, Ernesto, 107
-length() function, 122, 123
+length function, 122, 123
 Levin, Golan, 77
 Lightweeds (Heijdens), 76, 77
 Line and Shape (Cleveland Museum of Art), 149
-line() function, 56
+line function, 56
 Lippmann, Holger, 50, 74
-lists and arrays, 28-29, 95, 157, 182-183. See also String data loadFont() function, 121
-loadImage() function, 152-153
-loadStrings() function, 126-127, 182
-loadTable() function, 183-184
-loadXML() function, 186
+lists and arrays, 28-29, 95, 157, 182-183. See also String data loadFont function, 121
+loadImage function, 152-153
+loadStrings function, 126-127, 182
+loadTable function, 183-184
+loadXML function, 186
 Local Projects (Cleveland Museum of Art), 147-149
 London College of Fashion, 134-135
 loops, 26
@@ -5786,7 +5770,7 @@ Make a Face (Cleveland Museum of Art), 147-148
 Making of Hatching (Conditional Design), 70
 Making of Knots (Conditional Design), 71
 Malka, Ariel, 118-119
-map() function, 154
+map function, 154
 Marxer, Ricard, 99
 mathematical symbols, 24, 25-26
 McCandless, David, 161
@@ -5797,7 +5781,7 @@ Morris, William, 9
 mouse movement
 drawing with numbers using, 52, 59
 dynamic typography via, 101, 104, 121-122
-moveLetter() function, 125
+moveLetter function, 125
 movement
 animation as, 81, 124-125
 drawing with numbers creating, 58
@@ -5859,9 +5843,9 @@ PImage class, 152-153
 pixel[] alternative, 157
 Pixel Data app (Savery), 136-137
 Poetry on the Road (Müller), 96, 110-111
-point() function, 56
+point function, 56
 Pollock, Jackson, 48
-popMatrix() function, 62
+popMatrix function, 62
 Popular Science magazine, 180
 Process 6 (Reas), 41
 Process 16 (Reas), 49
@@ -5869,8 +5853,8 @@ processing
 animation using, 124-125
 bounce using, 91
 Box2D for Processing, 95
-brightness() function in, 154, 156-158
-charAt() function in, 122, 123
+brightness function in, 154, 156-158
+charAt function in, 122, 123
 class programming using, 93-95
 code libraries for, 95, 140, 144, 155
 color using, 120, 152-159
@@ -5878,47 +5862,47 @@ computer vision libraries for, 140
 decision making in, 25-29
 as default language in book, 21
 development of, 15
-dist() function in, 158
-draw() function in, 28
+dist function in, 158
+draw function in, 28
 drawing with numbers using, 53, 56-63
-drawLetter() function in, 125
+drawLetter function in, 125
 dynamic typography using, 103, 120-127
 elasticity and spring using, 92
-ellipse() function in, 56-57
+ellipse function in, 56-57
 environmental forces via, 89-92, 94-95
-equals() function in, 122
+equals function in, 122
 external data use via, 166-167, 178, 180, 182-187
-fill() function in, 120
+fill function in, 120
 float data in, 24-25, 184
 friction and damping using, 89-90
-functions in, 22-23, 27 (see also specific functions) get() function in, 152-153, 157
-getChild() function in, 187
-getFloat() function in, 184
-getInt() function in, 184
-getRowCount() function in, 185
-getString() function in, 184
+functions in, 22-23, 27 (see also specific functions) get function in, 152-153, 157
+getChild function in, 187
+getFloat function in, 184
+getInt function in, 184
+getRowCount function in, 185
+getString function in, 184
 grammar and syntax in, 23
 gravity using, 90, 94-95
 green screening using, 158-159
 growth and form using, 88-95
 "if" statements in, 25-26, 91
-image() function in, 152-153
+image function in, 152-153
 importing live video sources via, 155-156
 indexOf(string) function in, 122
-int() function in, 183
+int function in, 183
 integer data in, 24, 183, 184
-length() function in, 122, 123
-line() function in, 56
-lists and arrays in, 28-29, 95, 157, 182-183 (see also String data) loadFont() function in, 121
-loadImage() function in, 152-153
-loadStrings() function in, 126-127, 182
-loadTable() function in, 183-184
-loadXML() function in, 186
+length function in, 122, 123
+line function in, 56
+lists and arrays in, 28-29, 95, 157, 182-183 (see also String data) loadFont function in, 121
+loadImage function in, 152-153
+loadStrings function in, 126-127, 182
+loadTable function in, 183-184
+loadXML function in, 186
 loops in, 26, 28, 29, 59-60, 61, 90, 95, 123, 153, 155, 157, 183, 185
 loops in the structure in, 28
-map() function in, 154
+map function in, 154
 mathematical symbols in, 24, 25-26
-moveLetter() function in, 125
+moveLetter function in, 125
 object oriented programming using, 93-95, 124-125
 Open Kinect for Processing, 144
 OpenCV for Processing, 140
@@ -5926,30 +5910,30 @@ overview of, 18
 PFont class in, 121
 PImage class in, 152-153
 pixel[] alternative in, 157
-point() function in, 56
-popMatrix() function in, 62
-pushMatrix() function in, 62
-radians() function in, 63, 88
-random() function in, 60-61
-rect() function in, 56-57
-red(), green(), blue() functions in, 154, 158-159
+point function in, 56
+popMatrix function in, 62
+pushMatrix function in, 62
+radians function in, 63, 88
+random function in, 60-61
+rect function in, 56-57
+red, green, blue functions in, 154, 158-159
 reference guide, 53
 rotate function in, 62-63
 screen shot of, 19
 seeing the world using, 134, 140, 144, 152-159
-setup() function in, 28
+setup function in, 28
 sine waves in, 88-89
-split() function in, 122, 126
-splitTokens() function in, 126
+split function in, 122, 126
+splitTokens function in, 126
 String data in, 25, 120, 121-122, 123-124, 126-127, 182-183, 184
-subString() function in, 122
-text() function in, 120, 123
+subString function in, 122
+text function in, 120, 123
 text in, 120-124, 126-127, 182
-textFont() function in, 121
-textSize() function in, 120
-textWidth() function in, 124
-translate() function in, 62-63
-triangle() function in, 56
+textFont function in, 121
+textSize function in, 120
+textWidth function in, 124
+translate function in, 62-63
+triangle function in, 56
 user-defined functions in, 27
 variable data types in, 24-25 (see also float data; integer data; String data) variables in, 23-24, 58-59,
 93, 121-122
@@ -5989,21 +5973,21 @@ VVVV as, 18, 19
 XML as, 164-165, 186-187
 Project Gutenberg, 113, 126
 Puddle Builder, 36-37
-pushMatrix() function, 62
+pushMatrix function, 62
 Pythagorus, 31
 R
-radians() function, 63, 88
+radians function, 63, 88
 Radiohead, 78-79
 random drawings, 48-50, 60-61
-random() function, 60-61
+random function, 60-61
 Random International, 128, 133
 reactive graphics, 10-11, 16-17, 104, 134. See also interactive technology The Reactive Square (Maeda),
 16-17
 Reactivision technology, 134
 Reas, Casey, 15, 41, 49, 181
-rect() function, 56-57
+rect function, 56-57
 recursion/recursive shapes, 73-75
-red(), green(), blue() functions, 154, 158-159
+red, green, blue functions, 154, 158-159
 repetition. See also loops
 animation using, 124
 drawing with numbers using, 40-41, 44, 59-60, 61
@@ -6068,7 +6052,7 @@ ways of seeing, 136-139
 You Fade to Light as, 128, 133
 semi-colons, 23
 Sennep, 64, 80-81, 139
-setup() function, 28
+setup function, 28
 shapes
 classes to create multiple, 94-95
 drawing, 33, 56-57
@@ -6088,12 +6072,12 @@ external data from, 163
 reactive graphics using, 10-11, 16-17
 seeing the world via, 143
 spirals and waves, 72, 88-89
-split() function, 122, 126
-splitTokens() function, 126
+split function, 122, 126
+splitTokens function, 126
 Stefaner, Moritz, 176-177
 Strike a Pose (Cleveland Museum of Art), 147
 String data, 25, 120, 121-122, 123-124, 126-127, 182-183, 184
-subString() function, 122
+subString function, 122
 Sunflower and Flocking Birds, 66
 Swift, Jonathan, 129
 T
@@ -6102,17 +6086,17 @@ tabular data, 165, 183-184
 Tap, Type, Write (Maeda), 17
 Taraborelli, Dario, 176-177
 10,000 Digital Paintings (Field), 51
-text() function, 120, 123
-textFont() function, 121
-textSize() function, 120
-textWidth() function, 124
+text function, 120, 123
+textFont function, 121
+textSize function, 120
+textWidth function, 124
 Thiel, Stephan, 114-115
 Thompson, D'Arcy Wentworth, 65, 66, 85
 Thorp, Jer, 178-181
 Tourists and Locals (Fisher), 160, 168
-translate() function, 62-63
+translate function, 62-63
 The Treachery of Sanctuary (Milk), 141
-triangle() function, 56
+triangle function, 56
 12 o'clocks (Maeda), 17
 Twitter, 116, 165, 168, 173
 typography. See dynamic typography
@@ -6192,9 +6176,9 @@ Richardson pages cm
 Includes index.
 ISBN 978-1-4725-7830-3 (pbk.) - ISBN 978-1-4725-7831-0 (epdf) - 1. Graphic arts-Data
 processing. 2. Computer programming. 1. Title. T385.R4966 2016
-006.6--dc23
+006.6, dc23
 Series: Required Reading Range, 1234567X
-To find out more about our authors and their books please visit www.bloomsbury.com
+To find out more about our authors and their books please visit
 where you will find extracts, author interviews and details of forthcoming events, and
 to be the first to hear about latest releases and special offers, sign up for our
 newsletters.

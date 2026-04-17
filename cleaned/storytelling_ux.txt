@@ -33,7 +33,7 @@ table of contents
 More reading
 Summary
 The Ethics of Stories
-good research ethics--good storytelling
+good research ethics, good storytelling
 professional societies give us relevant ethics
 for stories
 acknowledge your own influence
@@ -96,7 +96,7 @@ More reading
 Summary
 Sharing Stories
 (Managing Up and Across)
-Don't worry--everyone is a storyteller
+Don't worry, everyone is a storyteller
 Help the audience build the story you tell
 if you don't know your audience well, try listening
 a few audiences you may meet
@@ -163,7 +163,7 @@ About the Authors
 Contributors
 table of contents
 Stories help us see the user experience more clearly
-a story from a persona: Barbara--
+a story from a persona: Barbara,
 the "Designated Searcher"
 a point-of-pain story
 a story to launch a design discussion
@@ -187,7 +187,7 @@ Meeting real customers leads to
 a whole new way of talking
 Which remote controller is more fun?
 Sometimes you learn more than you expect
-life and death--an incident that changed
+life and death, an incident that changed
 my perspective
 train doors open from the inside, right?
 they meant what they said
@@ -257,7 +257,7 @@ Crafting Stories for Better Design
 By Whitney Quesenbery and Kevin Brooks
 Rosenfeld Media, LLC
 Brooklyn, New York
-On the Web: www.rosenfeldmedia.com
+On the Web:
 Please send errors to: errata@rosenfeldmedia.com
 Publisher: Louis Rosenfeld
 Editor: Marta Justak
@@ -269,7 +269,7 @@ Proofreader: Kezia Endsley
 Printed and bound in the United States of America
 DeDication
 This book is dedicated to
-Brother Blue--Dr. Hugh Morgan Hill
+Brother Blue, Dr. Hugh Morgan Hill
 who taught us that our stories have the power
 to change the world.
 Dedication
@@ -300,7 +300,7 @@ many people in user experience who were
 thinking about stories. You will find many of
 their stories throughout the book as well.
 If you...
-need to share research and design insights in a compelling and effective way. struggle to communicate the meaning of a large body of data in a way that everyone just "gets". want to explore a new, innovative idea, and imagine its future ...then this book can help you, by showing you how and when to choose, create, and use stories. What's in This Book? The book is organized into three sections: Section One: The first five chapters are a look at why stories can be useful in user experience and how they work. The section includes
+need to share research and design insights in a compelling and effective way. struggle to communicate the meaning of a large body of data in a way that everyone just "gets". want to explore a new, innovative idea, and imagine its future...then this book can help you, by showing you how and when to choose, create, and use stories. What's in This Book? The book is organized into three sections: Section One: The first five chapters are a look at why stories can be useful in user experience and how they work. The section includes
 How to Use this Book
 a chapter on some of the ethical issues you
 should consider when you are using stories
@@ -335,7 +335,7 @@ find these on Flickr at
 photos/rosenfeldmedia/sets/, or you can just
 double-click the pushpin next to the image to see
 them in high resolution.
-www.flickr.com/
+
 How to Use this Book
 freQUently
 Why stories in user experience design?
@@ -387,8 +387,8 @@ inspiration. Your storytelling will improve with
 each telling opportunity. See Chapter 2.
 how do I create a good story?
 Creating a story isn't hard. Your first ones may
-feel awkward, but storytelling gets easier--
-and your stories get better--with practice.
+feel awkward, but storytelling gets easier,
+and your stories get better, with practice.
 Storytelling is a craft as much as an art. If you
 start by knowing your audience, add character,
 perspective, context, and imagery, and put it
@@ -463,9 +463,9 @@ testing (with Joe Dumas) and on
 user and task analysis (with JoAnn Hackos) have
 helped many practitioners hone their skills in user
 research. Her most recent book is Letting Go of
-the Words--Writing Web Content that Works,
-I've been talking about stories and scenarios--
-and how useful and powerful they are--for a
+the Words, Writing Web Content that Works,
+I've been talking about stories and scenarios,
+and how useful and powerful they are, for a
 long time. And I've been wishing for a book
 that would both make the case for stories in
 user experience and help us all become better
@@ -482,7 +482,7 @@ user experience designers, stories make users'
 lives real. User experience design is about
 experience. Stories are those experiences.
 As Kevin and Whitney say in this book: We all
-hear stories. We all tell stories--every day in
+hear stories. We all tell stories, every day in
 all parts of our lives. What happened in school
 today? What happened at work today? How
 did you manage that? What would you do if...?
@@ -491,7 +491,7 @@ probably already hearing stories in the user
 research that you do. If you write scenarios for
 design or for usability testing, you are already
 telling stories. This book will help you do what
-you are doing--even better.
+you are doing, even better.
 Stories are immensely powerful, as I realized
 many years ago on a project to help an airline
 company understand what happens in travel
@@ -523,15 +523,15 @@ When we reported our findings to the client,
 foreword
 foreWorD
 we had facts. We had numbers. We had
-flowcharts. And we had stories--lots of stories.
+flowcharts. And we had stories, lots of stories.
 It was the stories that people remembered. It
 was the stories that became the focal points for
 innovation in the software.
 I wish I'd had this book when doing the
-project with the travel agents--and for many
+project with the travel agents, and for many
 projects after that. This book will help you
 become a better story collector, story crafter,
-story teller, story user--all in the context of
+story teller, story user, all in the context of
 your work in user experience design.
 The examples (yes, lots of stories, as you'd
 expect) and the direct, clear advice will help
@@ -539,7 +539,7 @@ you become
 a better listener, so you have users' words to tell their stories. a better observer, so you can include the real context of use in your stories. an ethical storyteller, knowing how to craft stories (like personas) that are archetypically true even if they are composites
 foreword
 foreWorD
-an innovative designer, using stories to help teams see problems and solutions in new ways. a person who people enjoy listening to because your stories are both interesting and meaningful for your projects Have fun! --Ginny Redish
+an innovative designer, using stories to help teams see problems and solutions in new ways. a person who people enjoy listening to because your stories are both interesting and meaningful for your projects Have fun!, Ginny Redish
 foreword
 Why Stories?
 What is a story?
@@ -688,7 +688,7 @@ Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 As far as the mechanics go, we'll include all
 forms of storytelling:
-A story can be written or spoken. A story can be told through pictures, moving images, or words. A story can be told live or through recorded audio or video. A story can have a beginning, middle, and an end--usually, though not necessarily, in that order--or it can simply suggest a time and place. Types of stories we are not talking about include: bedtime stories, stories about that really cute thing you did as a child, news stories, stories about cats rescued from trees, shaggy dog stories, ghost stories, novels, love stories, confessions, how I met your father (unless we're designing a dating service), the end of the world, the beginning of the world, and dreams (not to be confused with conceptual visions). We love these stories, but they are for another book, and a context outside user experience design.
+A story can be written or spoken. A story can be told through pictures, moving images, or words. A story can be told live or through recorded audio or video. A story can have a beginning, middle, and an end, usually, though not necessarily, in that order, or it can simply suggest a time and place. Types of stories we are not talking about include: bedtime stories, stories about that really cute thing you did as a child, news stories, stories about cats rescued from trees, shaggy dog stories, ghost stories, novels, love stories, confessions, how I met your father (unless we're designing a dating service), the end of the world, the beginning of the world, and dreams (not to be confused with conceptual visions). We love these stories, but they are for another book, and a context outside user experience design.
 Why Stories?
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
@@ -746,7 +746,7 @@ articles in journals she trusted to give her the
 depth that more popular medical sites lacked.
 Stories that illustrate problems
 Stories can also be used to illustrate a point
-of pain--a problem that a new product, or a
+of pain, a problem that a new product, or a
 change in a design, can fix. They are used to
 help a design or product team see a problem
 from the perspective of the users.
@@ -883,7 +883,7 @@ remote, her favorite show, All My Restless
 Children, becomes a shopping catalogue. If
 she likes the earrings of the lead actress, she
 can order them. If she likes her blouse, she can
-order that, too--right from the TV. And the best
+order that, too, right from the TV. And the best
 part is, no commercials.
 Even Bob is getting into it. During the show, he
 chooses to enter the soap opera's car contest
@@ -998,7 +998,7 @@ you are talking about. There has to be a person's story that you hear, where fin
 get a picture in your head of what it would
 be like to be that person. Until that moment,
 you know nothing, and you deal with the information you are given in a flawed way."
---Ira Glass, This American Life,
+, Ira Glass, This American Life,
 speaking at GEL 2007
 (gelconference.com/videos/2007/ira_glass/)
 Why Stories?
@@ -1022,7 +1022,7 @@ rosenfeld Media, 2010; version 1.0
 Summary
 Stories are a powerful tool in user
 experience design. They can help you
-understand users--and their experiences--
+understand users, and their experiences,
 better, communicate what you've learned,
 and use that understanding to create better
 products. Whether you are a researcher,
@@ -1075,13 +1075,13 @@ part of the audience as of the storyteller. They
 come to life in the imaginations of the audience
 members, whether it is one person or hundreds
 of people.
-http://www.flickr.com/photos/rosenfeldmedia/4459977018/
+
 Some people think of stories as a broadcast, a one-way communication
 from storyteller to audience.
 How Ux Stories Work
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-http://www.flickr.com/photos/rosenfeldmedia/4459977088/
+
 The Story Triangle shows the connection between storyteller and the
 audience: the audience hears the story, but also shares their reactions
 with the storyteller.
@@ -1097,7 +1097,7 @@ You can see how it works in Figure 2.3
 How Ux Stories Work
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-http://www.flickr.com/photos/rosenfeldmedia/4459977276/
+
 How stories work.
 How Ux Stories Work
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
@@ -1130,13 +1130,13 @@ rosenfeld Media, 2010; version 1.0
 of a scene or a character, but it's not really a
 story until you have events, decisions, and
 actions, or at least a reaction to a situation or
-environment (see Figure 2.4).
-http://www.flickr.com/photos/rosenfeldmedia/4459977344/
+environment.
+
 Stories are more than just a description of a series of events.
 Sometimes, events can be implied through
 context, but you'll learn more about that in
-Story." Stories that are just narrative events--a
-series of statements of "what happened"--
+Story." Stories that are just narrative events, a
+series of statements of "what happened",
 aren't very interesting. They can be useful as
 a way to describe the details of an interaction.
 Use cases and flow charts are like that. They
@@ -1158,7 +1158,7 @@ interesting. We want to know why something
 happened, not just what happened (see Figure
 2.5). If we aren't told why, we are likely to
 invent a reason for ourselves.
-http://www.flickr.com/photos/rosenfeldmedia/4459977458/
+
 Why things happen can be as interesting as what happened.
 Adding the reasons why the events occurred is
 the first step in creating a good user experience
@@ -1174,8 +1174,8 @@ rely on some level of shared cultural context
 as a kind of shorthand. When folk stories
 are told and retold in different cultures, they
 are adapted. Details are changed to make
-the context for the story more familiar--or
-stranger--to the audience.
+the context for the story more familiar, or
+stranger, to the audience.
 Laura Packer retells one of Aesop's fables
 to show how one basic story can be cast in
 different settings and told in different ways.
@@ -1209,7 +1209,7 @@ about tomorrow, today.
 (Æsop. Fables, retold by Joseph Jacobs. Vol.
 XVII, Part 1. The Harvard Classics. New York:
 P.F. Collier & Son, 1909-14; Bartleby.com, 2001,
-www.bartleby.com/17/1/)
+
 2: Laura's modern retelling
 Ann knew life as an administrative assistant
 wasn't glamorous, but she liked her job, worked
@@ -1285,11 +1285,11 @@ even if you wanted to. This means that you
 must rely on the audience to interpret some of
 the elements in the story for themselves and
 therefore you must craft the story to help them
-do just that (see Figure 2.6).
+do just that.
 How Ux Stories Work
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-http://www.flickr.com/photos/rosenfeldmedia/4459197557/
+
 We fill in details about a story from our own culture and experiences.
 The positive side of this is that the more
 the audience draws on their own lives and
@@ -1313,7 +1313,7 @@ connections between people.
 This active role is what makes stories so
 useful in user experience design. One of the
 hardest parts of your work is understanding
-other people--people who may have different
+other people, people who may have different
 motivations and goals than your own. All of
 the user research and analytics techniques are
 a way to bridge that gap. Stories are not only a
@@ -1329,7 +1329,7 @@ experience design
 Some of the most important roles that stories
 can play in a user experience design process
 are the following:
-They explain. They engage the imagination. They spark new ideas. They create a shared understanding. They persuade. Stories explain Most stories offer a description of events--a narrative. They place a set of actions into a time and place, arranging them into a sequence. When she was on her way to the store, she... User experience stories often focus on explaining those events. They can describe behavior and emotional attitudes, showing how the people in the stories react to the events.
+They explain. They engage the imagination. They spark new ideas. They create a shared understanding. They persuade. Stories explain Most stories offer a description of events, a narrative. They place a set of actions into a time and place, arranging them into a sequence. When she was on her way to the store, she... User experience stories often focus on explaining those events. They can describe behavior and emotional attitudes, showing how the people in the stories react to the events.
 How Ux Stories Work
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
@@ -1416,8 +1416,8 @@ Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 in the middle of this gigantic busy, noisy
 metropolis, is sit and listen to the silence.
-There was no place I knew--in the busy
-metropolis where I live--that is so easy to reach
+There was no place I knew, in the busy
+metropolis where I live, that is so easy to reach
 in the middle of the noise, where I could find
 such peace.
 Now, let's think about what you've learned
@@ -1517,7 +1517,7 @@ quickly, but also in a non-threatening way. In
 effect, it invites them to see analogies from
 their own backgrounds, their own contexts,
 their own fields of expertise"
---Stephen Denning, The Springboard
+, Stephen Denning, The Springboard
 Springboard stories highlight one powerful
 aspect of the Story Triangle. When an audience
 is inspired to think about a solution in new
@@ -1637,7 +1637,7 @@ guy, you have a sacred right to preach the
 How Ux Stories Work
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-Gospel. But on your own time--you have no First
+Gospel. But on your own time, you have no First
 Amendment right to force your workers to listen
 as part of their jobs.
 So I ask the audience of management lawyers:
@@ -1762,7 +1762,7 @@ rosenfeld Media, 2010; version 1.0
 have been a long time ago, perhaps never. That
 sort of listening not only allows people to say
 what they need to say, but it also gives you an
-opportunity to listen deeply--what we call
+opportunity to listen deeply, what we call
 really listening.
 This careful attentive listening has valuable
 benefits: it holds space open to allow other
@@ -1873,7 +1873,7 @@ with user stories.
 Our colleagues
 As the field of user experience grows, we have
 an increasingly important group of people
-to listen to--our colleagues. More and more
+to listen to, our colleagues. More and more
 often, we see teams that include an information
 architect, interaction designer, user researcher,
 authors, visual designers, and many other
@@ -1978,7 +1978,7 @@ At the end of every session with these
 advocates, I ask if they have any thoughts
 about the site that they would like to share.
 Their first comments are usually what they
-think NCI wants to hear--that it's a great site
+think NCI wants to hear, that it's a great site
 with wonderful resources. But if I just give them
 my full attention and wait, they often start
 to share stories about problems they've had:
@@ -1992,7 +1992,7 @@ Really listening means observing, too.
 Sometimes, you will find a story in the details
 that you observe. People may not mention
 things that they consider to be just another part
-of the natural environment--things like exactly
+of the natural environment, things like exactly
 how or exactly when something gets done. In
 other words, watching what people do and
 how they interact with their environment is
@@ -2030,7 +2030,7 @@ rosenfeld Media, 2010; version 1.0
 using Windows to manage their music kept it
 in multiple drives in a variety of music folders.
 Each person might have a number of different
-ad-hoc naming schemes--in folders by album,
+ad-hoc naming schemes, in folders by album,
 artist, or both, or neither. We asked people to
 show us how they would find and play music.
 While everyone said they were comfortable
@@ -2057,7 +2057,7 @@ Stories Start with listening (and observing)
 Storytelling for User Experience by Whitney Quesenbery & Kevin Brooks
 Rosenfeld Media, 2010; version 1.0
 where people have not been heard in the
-past--for example, in the relationship between
+past, for example, in the relationship between
 a company and its customers.
 StoryCorps' (storycorps.net) goal is to inspire
 people to tell their stories. Some are broadcast
@@ -2077,6 +2077,7 @@ triumphs of an incredible range of voices. By
 listening closely to one another, we can help
 illuminate the true character of this nation, reminding us all just how precious each day can
 be and how truly great it is to be alive."
+, Dave Isay, StoryCorps
 Stories Start with Listening (and Observing)
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
@@ -2141,7 +2142,7 @@ find intelligence and creativity on their own.
 We need time to "think out loud" without
 the threat of interruption, without a listener's
 apparent allergy to what is often the most
-precious thing in our culture--moments of
+precious thing in our culture, moments of
 silence. Listening to others that deeply is a gift
 the listener gives the speaker.
 Learn to be a good listener
@@ -2186,7 +2187,7 @@ as well as during any kind of user research.
 Stories Start with listening (and observing)
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-http://www.flickr.com/photos/rosenfeldmedia/4459211839/
+
 Stories Start with listening (and observing)
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
@@ -2220,7 +2221,7 @@ who are not used to being part of a design
 team. Your goal is to create an environment
 where everyone is free to just say what he or
 she has to say with the knowledge that the
-others are listening--and listening intently.
+others are listening, and listening intently.
 They are not reading emails, paying attention
 to their inner monologues, running through
 task lists, or deciding what they would like to
@@ -2279,27 +2280,27 @@ managing.
 More reading
 MathWorks distributes these links about
 active listening to the UX team. They are
-drawn from a variety of contexts--business,
+drawn from a variety of contexts, business,
 agricultural labor management, family
-counseling, and corporate training--but all
+counseling, and corporate training, but all
 have a similar emphasis.
 Eight Barriers to Effective Listening:
-www.sklatch.net/thoughtlets/listen.html
+
 Mind Tools's Active Listening:
-www.mindtools.com/CommSkll/
+
 ActiveListening.htm
-Empathic Approach--Listening First Aid:
-www.cnr.berkeley.edu/ucce50/ag-labor/
+Empathic Approach, Listening First Aid:
+
 7article/listening_skills.htm
 Empathic Listening:
-www.beyondintractability.org/essay/
+
 empathic_listening/
 Stories Start with listening (and observing)
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 com/p/articles/mi_m4153/is_4_60/
 ai_106863366/?tag=content;col1
-Skills: http://powertochange.com/students/
+Skills:
 people/listen/
 Stories Start with listening (and observing)
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
@@ -2319,7 +2320,7 @@ Listening carefully allows you to hear subtext and overtones in what people say,
 Stories Start with listening (and observing)
 the ethics of
 Stories
-good research ethics--good storytelling
+good research ethics, good storytelling
 professional societies give us
 relevant ethics for stories
 acknowledge your own influence
@@ -2342,9 +2343,9 @@ This triangle switches the relationships around.
 At the beginning of the process, you are the
 listeners, and your ethnographic informants,
 usability participants, or research interlocutors
-are the storytellers (see Figure 4.1).
+are the storytellers.
 When you create and tell a user experience story, it is one you have
-http://www.flickr.com/photos/rosenfeldmedia/4459977750/
+
 originally collected from another person. Your retelling of the story
 creates a connection between the user from whom you originally heard
 the story and your audience.
@@ -2355,7 +2356,7 @@ Because you are using material from other
 people in your user experience stories, you
 have an ethical responsibility not only to the
 story, but to your sources as well.
-Good research ethics--
+Good research ethics,
 good storytelling
 There is no conflict between research ethics
 and storytelling. A story is not just a collection
@@ -2372,12 +2373,12 @@ An honest story portrays user research accurately, not distorting the evidence t
 the ethics of Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-An authentic story is true to the feeling of the original events, and it is told in a way that reflects how the participants themselves might tell it. When you tell a story with simplicity, you use just enough details to be clear and to help your audience recognize the honesty and authenticity of the story and no more. Stories and storytelling are very powerful parts of the human experience. It's not simply that people happen to enjoy stories; they need them and want to believe them. Where pure logic and reason are not effective, stories provide a form of reason that is often so effective that it moves people to thought and action. This means that storytellers have an important ethical responsibility to their audience and possibly to the world. History is full of examples of people who have told good stories, in the right way, at the right time, to the right audience, and moved them to radical change-- sometimes for good, but often enough not. Every revolution or coup starts with a good
+An authentic story is true to the feeling of the original events, and it is told in a way that reflects how the participants themselves might tell it. When you tell a story with simplicity, you use just enough details to be clear and to help your audience recognize the honesty and authenticity of the story and no more. Stories and storytelling are very powerful parts of the human experience. It's not simply that people happen to enjoy stories; they need them and want to believe them. Where pure logic and reason are not effective, stories provide a form of reason that is often so effective that it moves people to thought and action. This means that storytellers have an important ethical responsibility to their audience and possibly to the world. History is full of examples of people who have told good stories, in the right way, at the right time, to the right audience, and moved them to radical change, sometimes for good, but often enough not. Every revolution or coup starts with a good
 the ethics of Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 story. And after a revolution, it is often the
-storytellers--the artists, the journalists--of the
+storytellers, the artists, the journalists, of the
 former regime who are silenced.
 At this point one might think, "But I'm just
 redesigning the Web site for my startup.
@@ -2470,7 +2471,7 @@ about the new computers they would be
 the ethics of Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-getting--after all, GUIs couldn't run on the old
+getting, after all, GUIs couldn't run on the old
 dumb terminals.
 But their enthusiasm was dampened by the
 users' realities and the users' stories. The
@@ -2485,7 +2486,7 @@ our applications? No? Then we'll still need our
 old terminals for all our other work. Where are
 we going to put the computer we'll need to use
 your new program?'
-Jack's story was bad--but very important--
+Jack's story was bad, but very important,
 news for the developers. No one had thought
 beyond the excitement of picking one
 application to change."
@@ -2626,8 +2627,8 @@ When the story ends, the audience has been
 through something of a journey, whether it
 is one of narrative events, challenging ideas,
 or emotional states. The final resolution of
-the story--the last images or emotions the
-audience experiences--affect their impressions
+the story, the last images or emotions the
+audience experiences, affect their impressions
 of the story as a whole, no matter what came
 the ethics of Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
@@ -2653,21 +2654,21 @@ More reading
 Professional ethics codes
 American Psychological Association Ethical
 Principles of Psychologists and Code of
-Conduct: www.apa.org/ethics/code2002.html
+Conduct:
 Code of Ethics of the American
-Anthropological Association: www.aaanet.
+Anthropological Association:
 org/committees/ethics/ethcode.htm
 Usability Professionals' Association
 Code of Professional Conduct: www.
 usabilityprofessionals.org/about_upa/
 leadership/code_of_conduct.html
 ICC/ESOMAR International Code on
-Market and Social Research: www.esomar.
+Market and Social Research:
 org/index.php/codes-guidelines.html
-Market Research Society: www.mrs.org/uk/
+Market Research Society:
 standards/codeconduct.htm
 Human Factors and Ergonomics Society
-Code of Ethics: www.hfes.org/web/
+Code of Ethics:
 AboutHFES/ethics.html
 the ethics of Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
@@ -2677,7 +2678,7 @@ When you use material from other people
 in your user experience stories, you have an
 ethical responsibility not only to the story,
 but to your sources as well.
-When you collect stories from other people, you have to consider how you can treat them--and their stories-- responsibly. Research ethics from professional associations offer useful guidance. You must think carefully about your own ability to influence user research and how you will "translate" users' stories (if at all).
+When you collect stories from other people, you have to consider how you can treat them, and their stories, responsibly. Research ethics from professional associations offer useful guidance. You must think carefully about your own ability to influence user research and how you will "translate" users' stories (if at all).
 the ethics of Stories
 Stories as part
 of a Ux process
@@ -2717,15 +2718,15 @@ Stories as part of a Ux process
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 There's even an international standard that
-describes this generic process--the "humancentered design process for interactive
+describes this generic process, the "humancentered design process for interactive
 systems." Its official name is ISO 13407, but
 it's being updated as ISO 9241-210 to broaden
 its scope from usability to user experience.
 stages of the process.
-http://www.flickr.com/photos/rosenfeldmedia/4459197715/
+
 A model of a human-centered design process.
 It starts with planning, working within a
-process--any process--that provides a
+process, any process, that provides a
 structure for your work. It doesn't have to be
 a rigid plan (although some of you may work
 within a highly structured product lifecycle).
@@ -2883,7 +2884,7 @@ Software Development Made Easy!" (www.
 agile-software-development.com/2008/04/
 writing-good-user-stories.html) relates,
 "User Stories are a simple way of capturing
-user requirements throughout a project--an
+user requirements throughout a project, an
 alternative to writing lengthy requirements
 specifications all up-front. The basic construct
 of an agile user story is, "As a [user role], I want
@@ -2911,7 +2912,7 @@ actions alive. It can also give you insights
 into the attributes of tasks you need to accommodate in your design, what users value,
 and what they see as aids and obstacles to
 accomplishing their goal."
---User and Task Analysis for Interface Design
+, User and Task Analysis for Interface Design
 They identified several types of stories (or, as
 they call them, scenarios) from brief scenarios
 and vignettes, which provide a concise view
@@ -2939,13 +2940,13 @@ Stories as part of a Ux process
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 their home or work lives, how they can work
-better, and what they want (see Figure 5.2).
+better, and what they want.
 During this phase of the work, you (and your
 fellow user experience colleagues) are the
 primary audience for the stories because you
 are listening to stories from users and other
 stakeholders.
-http://www.flickr.com/photos/rosenfeldmedia/4459977926/
+
 You collect input from many sources.
 You are probably already hearing these stories.
 All you have to do is make a conscious effort
@@ -2970,7 +2971,7 @@ analysis, or other data are telling you, or point
 to places where you need more information.
 During your analysis, you can select the stories
 that illuminate the data, as shown in Figure 5.3.
-http://www.flickr.com/photos/rosenfeldmedia/4459978018/
+
 Stories illuminate data during analysis.
 Stories as part of a Ux process
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
@@ -3001,7 +3002,7 @@ Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 a drifting or divergent design process back
 toward the people who will use the product.
-http://www.flickr.com/photos/rosenfeldmedia/4459197943/
+
 Stories can lead to design ideas.
 In this stage, your audience begins to grow.
 The stories you create are valuable to the user
@@ -3024,10 +3025,10 @@ also create new stories that show the design in
 context and action.
 When you want to test your designs
 Stories even have a function in evaluation
-(see Figure 5.5). They can give you a scenario
+. They can give you a scenario
 to kick off a task or define what you want
 participants to do during the test.
-http://www.flickr.com/photos/rosenfeldmedia/4459978224/
+
 Stories make good scenarios for testing tasks.
 Stories as part of a Ux process
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
@@ -3055,7 +3056,7 @@ the inspiration for the designer's idea.
 Stories as part of a Ux process
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-http://www.flickr.com/photos/rosenfeldmedia/4459198105/
+
 The team can share ideas by sharing stories.
 Stories as part of a Ux process
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
@@ -3072,9 +3073,9 @@ Development of Human Computer
 Interaction, John Carroll and Mary Beth
 Rosson
 Software for Use by Larry Constantine &
-Lucy Lockwood: www.foruse.com
+Lucy Lockwood:
 User and Task Analysis for Interface Design,
-AIGA, An Ethnography Primer: www.aiga.
+AIGA, An Ethnography Primer:
 org/resources/content/3/7/4/5/documents/
 ethnography_primer.pdf
 Stories as part of a Ux process
@@ -3104,7 +3105,7 @@ purchased from our site: rosenfeldmedia.com
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 Stories in user experience design are
-not "made up"--they are based on
+not "made up", they are based on
 real user data and then distilled to
 effectively illuminate the design process.
 It all starts with collecting stories during
@@ -3154,7 +3155,7 @@ be for small businesses, generally defined
 as having under 100 employees and under
 $5 million in annual revenue. By the second
 interview, I'd discovered that the target market
-wasn't small businesses, but microbusinesses--
+wasn't small businesses, but microbusinesses,
 owner-operated businesses with fewer
 employees (under 10) and generally doing
 under $1 million of annual sales.
@@ -3168,8 +3169,8 @@ to look for such a beast. When they did search
 for information, it was for specific businessfocused features, such as online invoicing.
 When they found a solution they thought was
 feasible, they sent the information to "my
-guy"--generally, it turned out, a developer who
-built or maintained their site--to figure out
+guy", generally, it turned out, a developer who
+built or maintained their site, to figure out
 how to use it. While the technical aspect, the
 service, remained an important part of their
 offering, that aspect was now explained only
@@ -3264,7 +3265,7 @@ various large side buttons were red and blue.
 The plastic it was made from was comfortable
 and felt substantial.
 It was fun to use, worked well, and required no
-learning--you just used it! It was the best piece
+learning, you just used it! It was the best piece
 of design and engineering we had seen from
 Philips. We all loved it. I'm not sure if it ever
 hit the market. If it did, it probably did much
@@ -3420,7 +3421,7 @@ still on sale. Waiting...that's a good way
 to keep from spending too much money.
 All the good things are gone, so it takes
 the decision away. But if I really like
-something ...
+something...
 Now you know that this person not only buys
 things online, but also still browses catalogs
 to find things to purchase. You also know that
@@ -3465,7 +3466,7 @@ rosenfeld Media, 2010; version 1.0
 "It lays the foundation for personal stories which bring to life how respondents
 feel about any commercial and social issue,
 brand, or product in their lives."
---Matthew Secker, Research Magazine
+, Matthew Secker, Research Magazine
 For example, you can weave storytelling
 into a focus group session. In a typical focus
 group, you might start with a prototype of
@@ -3570,12 +3571,12 @@ for even a few minutes earlier could be a life or
 death situation."
 I knew that time lost for getting a system back
 after a power failure or other catastrophe
-could cost a company a great deal of money--
+could cost a company a great deal of money,
 millions of dollars in the case of major financial
 collecting Stories (as part of research)
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-institutions--but this short story from the
+institutions, but this short story from the
 IT manager changed my perspective about
 the consequences of unusable backup and
 recovery software. Since then, I've thought
@@ -3691,8 +3692,8 @@ handle. I couldn't open the door. Must be an
 entrance-only door, I thought, and walked to
 the next door in the train car. Again, no door
 handle, as the train slowed at my stop. I quickly
-walked to the next train car, three doors--no
-handles. Next car--same thing.
+walked to the next train car, three doors, no
+handles. Next car, same thing.
 collecting Stories (as part of research)
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
@@ -3752,7 +3753,7 @@ for almost an hour must have been physically
 difficult, especially for people who were not
 used to working at the computer for long
 periods of time.
-They really were uncomfortable--physically
+They really were uncomfortable, physically
 uncomfortable. It wasn't a metaphor at all.
 collecting Stories (as part of research)
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
@@ -3838,8 +3839,8 @@ in the search results page gave her a clue.
 collecting Stories (as part of research)
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-She entered the term the site used--the
-medically correct word--and found the answer
+She entered the term the site used, the
+medically correct word, and found the answer
 immediately.
 In this case, it wasn't that the participant was
 trying to avoid our tasks...she just had something
@@ -3868,7 +3869,7 @@ Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 invites the person to give you more detail. For
 example, look at Table 6.1.
-http://www.flickr.com/photos/rosenfeldmedia/4459992066/
+
 Sometimes, there is not much more to say
 about the event, but if there is, you have
 accomplished two goals: found answers for
@@ -3908,7 +3909,7 @@ Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 Caroline Jarrett was asked to find out
 about an annual pack of materials that was sent
-to every employer in the UK--about 1.3 million
+to every employer in the UK, about 1.3 million
 packs, each of them an inch thick, containing a
 mixture of forms and guidance, including a set
 of 22 "help cards," nicely printed in color on
@@ -3918,7 +3919,7 @@ the cards as "easy to use," but I persuaded
 the agency to let me interview small business
 employers on their own premises. I took a pack
 with me, so we had realistic materials, and we
-were in a realistic setting--their actual offices.
+were in a realistic setting, their actual offices.
 The typical incident that became the story:
 one nice lady started leafing through the pack,
 setting aside the parts that weren't relevant
@@ -3965,7 +3966,7 @@ Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 Echoing. Repeat their last words or phrases back to them as a question. Echoing sets up a social dialogue and reinforces social conversation expectations: They say something, you repeat it; they say the next thing, because that is what is expected in conversation. Sometimes, even a nonverbal signal can be enough. What's important is that you "take your turn" in the conversation and then give control back to them without distracting them from their train of thought.
 User: This is confusing.
-You: ...confusing...
+You:...confusing...
 User: Yes, confusing. I wasn't sure
 whether I should use this link or
 that one.
@@ -3982,7 +3983,7 @@ them going again:
 You (1): The instructions were
 confusing?
 You (2): And you expected....
-You (3): Confusing? ... Because....
+You (3): Confusing?... Because....
 You (4): So then you....
 You (5): Mmmm hmmm.
 In using any of these techniques, be careful
@@ -4084,7 +4085,7 @@ The most important place to start is by turning
 on your "juicy story" filter so you are ready
 to take notes on any exceptional stories that
 come along. These field notes don't have to be
-elaborate--just enough to remind you of the
+elaborate, just enough to remind you of the
 story so you can go back and write down all
 the details later.
 Anytime you take notes, you are making
@@ -4142,7 +4143,7 @@ quotes and notes on potentially good stories.
 collecting Stories (as part of research)
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-http://www.flickr.com/photos/rosenfeldmedia/4459198159/
+
 Organizing your notes in columns (or marking them as you write them)
 makes it easier to find those insights that occur to you as you listen and
 observe, as well as the stories that might otherwise get lost.
@@ -4193,9 +4194,9 @@ Demographic details and a description of the person. A log of their actions (whe
 collecting Stories (as part of research)
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-http://www.flickr.com/photos/rosenfeldmedia/4459978466/
+
 Template for structured notes.
-http://www.flickr.com/photos/rosenfeldmedia/4459978562/
+
 Example of structured notes.
 collecting Stories (as part of research)
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
@@ -4224,7 +4225,7 @@ and P. Sengers, in ACM Transactions on
 Computer-Human Interaction (TOCHI)
 2005, Volume 12, Issue 2
 "Methods for successful 'Thinking-OutLoud' procedures," Judy Ramey, in the
-STC Usability Toolkit: www.stcsig.org/
+STC Usability Toolkit:
 usability/resources/toolkit/toolkit.html
 collecting Stories (as part of research)
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
@@ -4295,12 +4296,12 @@ great illustration for a quantitative data point,
 or it might provide the background to explain
 users' attitudes about a product or task. For
 example, published research suggests that
-Latinos who are more acculturated--who
+Latinos who are more acculturated, who
 have been in the U.S. longer, were educated
 Selecting Stories (as part of analysis)
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-in English, or speak English more fluently--
+in English, or speak English more fluently,
 often act as intermediaries in helping their
 families navigate the healthcare system in
 the U.S. With that data point tucked away
@@ -4328,13 +4329,13 @@ Selecting Stories (as part of analysis)
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 A user describes his system for storing
-information as "a junk heap--like my
+information as "a junk heap, like my
 kids' closets, with everything tossed in
-wherever it will fit"--and suggests that
+wherever it will fit", and suggests that
 he needs "one of those consultants who
 organizes your closets."
 Someone else talks about "the laundry
-basket of junk on my computer--I just
+basket of junk on my computer, I just
 pick the newest things off the top and
 never get all the way to the bottom."
 During a usability test, participants
@@ -4437,7 +4438,7 @@ Selecting Stories (as part of analysis)
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 Saving screenshots of the pages that the participants see during a
-http://www.flickr.com/photos/rosenfeldmedia/4459978858/
+
 research session makes it easier to put these stories together. It's
 especially important on dynamic sites where headlines, user-generated
 content, ads, or other elements of the site change frequently.
@@ -4507,9 +4508,9 @@ users report match up to the problems you see
 in usability tests or the needs you hear about in
 other user research?
 When you can triangulate between different
-data sources--draw the same conclusions by
+data sources, draw the same conclusions by
 looking at the user experience through several
-different lenses--you are almost always on the
+different lenses, you are almost always on the
 right track.
 Building stories into personas
 If you create personas, they are a natural place
@@ -4552,11 +4553,11 @@ Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 Now you have a person with some real
 activities. You can now develop those activities
-into stories (see Figure 7.2). The demographic
+into stories. The demographic
 details and other data are still there, but they
 provide a background for the richer description
 of the experience.
-http://www.flickr.com/photos/rosenfeldmedia/4459979060/
+
 A persona.
 Selecting Stories (as part of analysis)
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
@@ -4564,7 +4565,7 @@ rosenfeld Media, 2010; version 1.0
 If you already have personas, you can connect
 your stories to them. This can have a number
 of advantages:
-Stories add more richness (and underlying data) to the personas, making them more useful and helping keep them fresh and updated. Using the personas as the cast of characters lets you explore internal conflicts, attitudes, or choices the personas make under pressure. If you are working with personas that are little more than named categories, stories can help you understand the concepts behind the categories better. Stories inspire more stories, so combining stories with personas inspires collaborators, stakeholders, and other team members to inject more life into the design project. Stories breathe life into implicit cultural context of personas--like "35-year-old married, college graduate office worker"--
+Stories add more richness (and underlying data) to the personas, making them more useful and helping keep them fresh and updated. Using the personas as the cast of characters lets you explore internal conflicts, attitudes, or choices the personas make under pressure. If you are working with personas that are little more than named categories, stories can help you understand the concepts behind the categories better. Stories inspire more stories, so combining stories with personas inspires collaborators, stakeholders, and other team members to inject more life into the design project. Stories breathe life into implicit cultural context of personas, like "35-year-old married, college graduate office worker",
 Selecting Stories (as part of analysis)
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
@@ -4645,8 +4646,8 @@ benefits allocation maze..."). Instead, we mean
 the kind of stories that help you create new
 designs. These stories are used to make you
 think of new possibilities, give you the tools to
-encourage a self-reflective kind of thinking--
-design thinking--or so you can imagine designs
+encourage a self-reflective kind of thinking,
+design thinking, or so you can imagine designs
 that will improve the lives of other people.
 Stories explore ideas from user research.
 In Tom Erickson's view, design is as much
@@ -4703,7 +4704,7 @@ onto her street with foreboding in her heart.
 She looked down the street, and her fears
 were confirmed: Her building's skin, normally
 a healthy green, was discolored with purple
-streaks. How embarrassing--their building was
+streaks. How embarrassing, their building was
 overdrawn on its water allotment.
 It wasn't her fault. That morning, alerted by
 feedback in their apartment, she and her
@@ -4724,7 +4725,7 @@ most appliances monitored their resource
 usage and sent out requests for assistance
 when out-of-band consumption events
 occurred. But her husband said not everything
-was instrumented--pipes for example--and
+was instrumented, pipes for example, and
 that there could well be a leak, especially since
 they'd had a mild earth tremor last week. Old
 Dr. Lee, who lived just down the hall, spoke
@@ -4795,7 +4796,7 @@ that changes the pain into delight with a new
 feature for the payroll software.
 Mary was filling in on payroll while the
 office manager, Kathy, was away. She
-didn't like this part of the job--ever since
+didn't like this part of the job, ever since
 she'd made a mistake that took weeks to
 Using Stories for Design ideas
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
@@ -4876,7 +4877,7 @@ Using Stories for Design ideas
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 helper," something that can trigger creative
-ideas--or at least ideas that are different and
+ideas, or at least ideas that are different and
 new for the team.
 If you are starting to work with stories for
 the first time at the design stage, you can
@@ -4899,7 +4900,7 @@ A day or two before I was to leave for the
 meeting, my manager let me know that I would
 be leading a part of this meeting, and that
 our director would be in attendance. I calmly
-responded to him, "Sure--ok," as my panic
+responded to him, "Sure, ok," as my panic
 ensued. What was I going to do with a room
 full of engineering PhDs? I was sure that my
 Using Stories for Design ideas
@@ -4983,12 +4984,12 @@ While a (person) is in (place), they need to find and meet up with a (person) be
 Using Stories for Design ideas
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-A (person) at (place) just realized that they lost their keys and wallet while (activity) and needs to rearrange... everything! The options for these categories should reflect the full range of possibilities--and even some that might seem a bit over the top. When you make your own list for a project, be sure to include some wild examples. If you are working with ideas suggested by your user research, be sure to include some of the less frequent types of users. If you stick to your current categories, you end up with the same old thing. But keep the descriptions short and easy to understand. You want broad categories, not finely drawn differences. The idea here is to free you up to think in new ways.
+A (person) at (place) just realized that they lost their keys and wallet while (activity) and needs to rearrange... everything! The options for these categories should reflect the full range of possibilities, and even some that might seem a bit over the top. When you make your own list for a project, be sure to include some wild examples. If you are working with ideas suggested by your user research, be sure to include some of the less frequent types of users. If you stick to your current categories, you end up with the same old thing. But keep the descriptions short and easy to understand. You want broad categories, not finely drawn differences. The idea here is to free you up to think in new ways.
 categories.
 Using Stories for Design ideas
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-http://www.flickr.com/photos/rosenfeldmedia/4459211933/
+
 Using Stories for Design ideas
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
@@ -5046,7 +5047,7 @@ deliberately, grounding each piece of any idea
 in a technology already familiar to him. Nothing
 could go unanswered. Mystery was not allowed.
 We were not even close to fast or innovative.
-I kept trying to push us on--he kept wanting
+I kept trying to push us on, he kept wanting
 to ruminate. At the end of 30 minutes, we had
 only a few ideas completed while the other
 groups had 10, 15, even 20. I was frustrated.
@@ -5112,7 +5113,7 @@ missing, she didn't know where she could have
 lost them. In the parking lot? In the stadium? In
 the car? On the ground? Who knows?
 Fortunately, she had kept her 4G mobile in
-an inside pocket of her habit--the pocket
+an inside pocket of her habit, the pocket
 Using Stories for Design ideas
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
@@ -5191,7 +5192,7 @@ heard or observed, or from what you know
 about the context, and use them to generate
 story sentences.
 healthcare context.
-http://www.flickr.com/photos/rosenfeldmedia/4459351987/
+
 Using Stories for Design ideas
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
@@ -5233,7 +5234,7 @@ with ideas that provide a better solution.
 Here's how Phil Barrett of Flow Interactive
 describes the process in his blog entry
 (illustrated in Figure 8.1), "Telling Stories"
-(www.thinkflowinteractive.com/2008/12/19/
+(
 telling-stories/).
 Because we're not fundamentally good at
 imagining futures or situations different to
@@ -5246,7 +5247,7 @@ story), and identify the personas' goals.
 Using Stories for Design ideas
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-http://www.flickr.com/photos/rosenfeldmedia/4459979188/
+
 Visual scenario showing a task in the context of a user's main goal.
 Then we create scenarios. We try to tell a
 compelling and realistic story of how our
@@ -5279,7 +5280,7 @@ flights for any Friday to Monday during
 the next month.
 Her example blends information about users,
 information about users' goals and tasks,
-and information about users' contexts--
+and information about users' contexts,
 their physical, social, and technological
 environments. The scenario suggests a need
 for finding the best fares easily. These sorts
@@ -5418,7 +5419,7 @@ Postcondition
 Peter Process discusses the outcome of the
 response with Mr. Everyman, and they elect to
 wait for a vacancy to become available.
---Format for the storyboards written for the HL7 Care Provision
+, Format for the storyboards written for the HL7 Care Provision
 ballot (May 2005). © UPA, Reprinted from Frean, Isobel.
 Capturing User Requirements in Health and Social Care, UPA
 UX Magazine, Volume 6, Issue 4, 2007
@@ -5504,14 +5505,14 @@ scanning has already been done. All I have to
 do is bag it."
 References
 Internal report on research with shoppers:
-Supermarket "smart" cart: www.msnbc.msn.
+Supermarket "smart" cart:
 com/id/5462556/
 Using Stories for Design ideas
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-Metro Extra Future Store: www.spychips.com/
+Metro Extra Future Store:
 metro/overview.html
-RFID & Shopping: www.jefflindsay.com/rfid4.
+RFID & Shopping:
 shtml
 Takeaways
 Shoppers like to save money and effort. If a
@@ -5545,18 +5546,18 @@ individuals arrive at the same gut feeling,
 a company can be said to have a brand. In
 other words, a brand is not what YOU say it
 is. It's what THEY say it is."
---Marty Neumeier, The Brand Gap
+, Marty Neumeier, The Brand Gap
 If a brand is what others say about your
 product or company, then a company can
 supply the raw materials for what people say
-about them by telling stories--even design
+about them by telling stories, even design
 stories. This is a marketing strategy that seems
 more and more popular:
 The long-running "Get a Mac" television ads from Apple contrast a cool dude (played by Justin Long) as a Mac against a dowdy, flustered, geeky guy in a suit
 Using Stories for Design ideas
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-(John Hodgman) as a PC. Each ad creates a humorous situation in which the Mac outshines the PC. Understanding Scott McCloud (author of Comics) created a comic book that Google used to introduce its new Chrome browser. The story included sections on features, usability, and even the underlying technology. The Hire--a In 2001, BMW developed series of short promotional narrative films for the Internet. They hired a different famous movie director for each film and told them they could do anything they wanted, as long as the end product was no longer than about five minutes (though none of them ended up quite that short) and included the same driver character, played by Clive Owen. Stories like these are a way of communicating the values and features you have put into the design. Of course, stories that are part of the external marketing may be more polished than
+(John Hodgman) as a PC. Each ad creates a humorous situation in which the Mac outshines the PC. Understanding Scott McCloud (author of Comics) created a comic book that Google used to introduce its new Chrome browser. The story included sections on features, usability, and even the underlying technology. The Hire, a In 2001, BMW developed series of short promotional narrative films for the Internet. They hired a different famous movie director for each film and told them they could do anything they wanted, as long as the end product was no longer than about five minutes (though none of them ended up quite that short) and included the same driver character, played by Clive Owen. Stories like these are a way of communicating the values and features you have put into the design. Of course, stories that are part of the external marketing may be more polished than
 Using Stories for Design ideas
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
@@ -5567,13 +5568,13 @@ and emotional connection between you and
 your audience.
 More reading
 "Design as Storytelling," Tom Erikson
-www.pliant.org/personal/Tom_Erickson/
+
 Storytelling.html
 "Notes on Design Practice: Stories
 and Prototypes as Catalysts for
 Communication" In Scenario-Based Design:
 Envisioning Work and Technology in System
-Development (ed. J. Carroll): www.pliant.
+Development (ed. J. Carroll):
 org/personal/Tom_Erickson/Stories.html
 "Telling Stories," Phil Barrett, The
 Think Blog (Flow Interactive) www.
@@ -5585,7 +5586,7 @@ rosenfeld Media, 2010; version 1.0
 "Storytelling: The Power of Scenarios.
 Goldsmith Award Presentations,"
 Ginny Redish, IEEE PCS, October 2001
-www.redish.net/content/handouts/redish_
+
 Goldsmith_Oct2001.pdf
 Beyond Scenarios: the Role of Storytelling in
 SCSW Design, Dan Gruen
@@ -5593,7 +5594,7 @@ Storytelling Games, Doug Lipman
 Innovation at the Speed of Laughter: 8
 Secrets to World Class Idea Generation,
 John Sweeney
-The Brand Gap--How to Bridge the
+The Brand Gap, How to Bridge the
 Distance Between Business Strategy and
 Design, Marty Neumeier
 Using Stories for Design ideas
@@ -5641,8 +5642,8 @@ from "the other side."
 Although we have placed this chapter near
 the end of the design process in the linear
 organization of this book, we assume that
-you have been testing your work--with users
-and through design reviews--all along. You
+you have been testing your work, with users
+and through design reviews, all along. You
 can use stories to improve your evaluations,
 whether you are doing a formal, summative
 usability test or a quick "hey you" test with
@@ -5694,7 +5695,7 @@ participant's ideas. But the result can be richer
 information from the session.
 Find out what your participants want to know
 at the beginning of the session. Ask about their
-interests first--before you introduce the site or
+interests first, before you introduce the site or
 material you are testing. For example, if you are
 testing an ecommerce site, find out what they
 might want to purchase and why.
@@ -5759,7 +5760,7 @@ the groom's current wife to Bangalore.
 evaluating with Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-Time is of the essence!!!" (http://www.
+Time is of the essence!!!" (
 humanfactors.com/downloads/jun02.
 asp#bollywood)
 The addition of a story lets participants dive in
@@ -5787,7 +5788,7 @@ Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 The developers had already created a prototype.
 It was based on requirements that had been
-gathered by asking customers--not users--what
+gathered by asking customers, not users, what
 new features they wanted. No one had seen users
 at work. I suggested combining user site visits
 with usability tests of the prototype.
@@ -5916,7 +5917,7 @@ Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 More reading
 "The Bollywood technique:"
-www.humanfactors.com/downloads/jun02.
+
 asp#bollywood
 Evaluation (HURIE) Method," Randolph
 Bias, Shannon Lucas, and Tammy Latham
@@ -5924,13 +5925,13 @@ in User-Centered Design Case Studies,
 edited by Carol Righi and Janice James
 "Guidelines for letting participants create
 their own tasks," Whitney Quesenbery:
-www.wqusability.com/handouts/
+
 participant%20tasks.pdf
 "Designing Web Sites for Older Adults:
 Expert Review of Usability for Older
 Adults at 50 Web Sites," Ginny Redish and
-Dana Chisnell: http://assets.aarp.org/
-www.aarp.org_/articles/research/oww/
+Dana Chisnell:
+
 AARP-50Sites.pdf
 evaluating with Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
@@ -5948,7 +5949,7 @@ evaluating with Stories
 Sharing Stories
 (Managing Up
 and across)
-Don't worry--everyone is a storyteller
+Don't worry, everyone is a storyteller
 Help the audience build the story you tell
 if you don't know your audience well,
 try listening
@@ -5985,7 +5986,7 @@ leaving them with a clear image.
 Sharing Stories (Managing Up and across)
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-Don't worry--everyone is a
+Don't worry, everyone is a
 storyteller
 Films are full of scenes in which someone
 changes the minds of a group of people by
@@ -6069,7 +6070,7 @@ listeners what they want to hear and then really
 listen to their answers.
 Once I was on a panel at a conference.
 There were five of us at the front of the
-room. It was early--8:30 in the morning. There
+room. It was early, 8:30 in the morning. There
 were a hundred people in the audience. We
 each had five or ten minutes to talk about some
 aspect of business consulting.
@@ -6113,7 +6114,7 @@ Strategic leaders: People who need to generate and maintain a common vision for 
 Sharing Stories (Managing Up and across)
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-Managers: People with a mission--often a product--who need to make the decisions that keep their entire team on track toward a common goal. Technical experts: People who implement a vision, making the myriad detailed decisions that add up to a product or service.
+Managers: People with a mission, often a product, who need to make the decisions that keep their entire team on track toward a common goal. Technical experts: People who implement a vision, making the myriad detailed decisions that add up to a product or service.
 Your audience may include people who are
 experts in your field or in some part of your
 project. They may have their own views about
@@ -6141,7 +6142,7 @@ Leaders, especially in strategic management,
 must connect the business and the market (see
 should do the same thing, connecting your
 design or research to their concerns.
-http://www.flickr.com/photos/rosenfeldmedia/4459979262/
+
 The company leader.
 When you create a story for a leader, show
 how the idea you are "selling" makes a bridge
@@ -6179,7 +6180,7 @@ selling to certain countries. When we designed
 our Web store, one of the tricky problems was
 what to do when someone from outside the U.S.
 attempted to purchase software on the Web
-store--how much validation did we have to do
+store, how much validation did we have to do
 to ensure that it was legal to sell to that buyer?
 Sharing Stories (Managing Up and across)
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
@@ -6240,17 +6241,17 @@ rosenfeld Media, 2010; version 1.0
 Exploitation, superficiality, and unintended
 outcomes are more likely to be exposed by
 the rigors of storytelling."
---Annette Simmons, Whoever Tells the Best
+, Annette Simmons, Whoever Tells the Best
 Story Wins
 Because stories are a familiar way for leaders to
 communicate, you can tap into this familiarity to
 tell stories in a way that will seem natural to them.
 Stories for managers
 Managers can be an easy audience because
-they often have clear goals (see Figure 10.2).
+they often have clear goals.
 If you can speak to their issues, crisply and
 clearly, they will listen.
-http://www.flickr.com/photos/rosenfeldmedia/4459199065/
+
 The product manager.
 Sharing Stories (Managing Up and across)
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
@@ -6410,8 +6411,8 @@ Stories for a technical audience
 Technical audiences can be difficult to reach
 with stories, especially if the story is not firmly
 grounded in real details, providing concrete
-data for left-brain thinkers (see Figure 10.3).
-http://www.flickr.com/photos/rosenfeldmedia/4459979488/
+data for left-brain thinkers.
+
 The technical expert.
 Technical audiences can be sticklers for details.
 Often, this can be useful, especially when
@@ -6469,7 +6470,7 @@ Zambia to a general audience, he might slide
 over the medical details. But those details are
 the ones that will make a story ring true for
 health workers.
-Simon Griffin, from Etre (www.etre.com),
+Simon Griffin, from Etre (
 has written a newsletter for several years
 that incorporates a usability tip in the form
 of a short story in each issue. He uses a short
@@ -6480,7 +6481,7 @@ Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 of the story. These stories descibe a short case
 study or explain a technical usability principle
-in detail--but in a memorable way. He started
+in detail, but in a memorable way. He started
 one story with an anecdote about how NASA
 solved the problem of how to write in zerogravity. Then he began a similar story about his
 own company with a line from a movie about
@@ -6557,7 +6558,7 @@ than just a challenge of balancing different
 needs. Sometimes, they have different
 viewpoints or worries. This can lead to a
 situation in which they have not been listening
-to each other--and may have difficulty
+to each other, and may have difficulty
 listening to you.
 Some corporate cultures find it hard to handle
 dissent or disagreement, so they smooth it over
@@ -6695,7 +6696,7 @@ Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 skilled work, such as masterful writing. All of
 those meanings apply to storytelling in user
-experience design--except the part about
+experience design, except the part about
 Ethics of Stories," if you have questions about
 authenticity and deception.)
 These stories are created for a purpose. They
@@ -6703,7 +6704,7 @@ are not primarily about self-expression, but this
 doesn't mean that they shouldn't be eloquent,
 fun, or engaging.
 Think of a user experience story as a basket.
-Baskets have a purpose--they are a container
+Baskets have a purpose, they are a container
 to hold things. The first evaluation of a basket
 is whether it does its job well. But a master
 basket maker goes beyond function to make
@@ -6781,8 +6782,8 @@ By the end of the week, he was getting the
 big laughs and the applause. He didn't do it
 by abandoning his style of clowning, but by
 listening carefully to the audience and learning
-how to speak to them.--"When the Show Goes
-On," Boxes and Arrows: www.boxesandarrows.
+how to speak to them., "When the Show Goes
+On," Boxes and Arrows:
 com/view/when_the_show_must_go_on_its_
 time_to_collaborate_or_die
 Sometimes stories fail
@@ -6808,7 +6809,7 @@ cases, and I thought they were terrific. They
 went beyond "Susan doesn't know how to
 use her phone, so she hit the OK button and
 it works." There was motivation. Characters
-need a reason to pick up the phone--if there's
+need a reason to pick up the phone, if there's
 a problem a user needs to solve and it doesn't
 make sense to pick up a phone to solve that
 problem, then it doesn't do any good to have a
@@ -6914,7 +6915,7 @@ of everyone in the audience. In Chapter
 2, we looked at the Story Triangle (see Figure
 12.1) and the dynamic relationships that connect
 the storyteller, the audience, and the story.
-http://www.flickr.com/photos/rosenfeldmedia/4459979584/
+
 In the Story Triangle, there is a connection between the storyteller and
 the audience, as well as between the audience and the story.
 The first step in crafting a story is to identify
@@ -6979,7 +6980,7 @@ in June 1995. This is not a rich country; it is
 Zambia, one of the least developed countries
 in the world. It is not even the capital of the
 country; it is six hundred kilometers away..."
---Steve Denning, The Springboard:
+, Steve Denning, The Springboard:
 How Storytelling Ignites Action in Knowledge
 Era Organizations
 The story as he told it at the World Bank went
@@ -7015,7 +7016,7 @@ to connect with your story.
 considering the audience
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-http://www.flickr.com/photos/rosenfeldmedia/4459992186/
+
 For example, you might include details such
 as how many patients the nurse visits each
 hour, or a memory of an incident where these
@@ -7106,7 +7107,7 @@ Steve Jobs asking why the company that
 invented the iPod couldn't create a better
 portable medical device for people with
 diabetes. The story of this project is told in
-a series of blog entries at www.adaptivepath.
+a series of blog entries at
 com/blog. In one, Dan Saffer writes, "I
 read this plea and thought, wait, it's not just
 Steve [Jobs] and Jonny [chief Apple designer
@@ -7118,8 +7119,8 @@ considering the audience
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 One striking aspect of this project is that they
-started by listening--meeting diabetics and
-diabetes educators--for the first three weeks.
+started by listening, meeting diabetics and
+diabetes educators, for the first three weeks.
 They came back with many story fragments
 to use in their presentation to help people
 understand some of what they learned:
@@ -7160,7 +7161,7 @@ But that's still far more preferable than
 situations where everyone on the project
 mistakenly thinks they understand the
 audience. These unacknowledged gaps can be
-the hardest to fill--both for the storyteller and
+the hardest to fill, both for the storyteller and
 for the user experience design team in general.
 Rahel Baillie's story in Chapter 6 is about
 a company that thought it knew its users,
@@ -7213,7 +7214,7 @@ they are not ambitious or that they aren't very
 good at what they do. What else could explain
 this attitude toward managing their business?
 What we see is how good they are at their
-work and how much they love it--a printer
+work and how much they love it, a printer
 who can do amazing things with color, or a
 photographer who loves taking the time to
 really capture a portrait, not just a picture. We
@@ -7228,7 +7229,7 @@ experience research team. It uses their role as
 considering the audience
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-a bridge between two worlds--the customers
+a bridge between two worlds, the customers
 and their colleagues. This explicit use of the
 researchers' experience is a style that John Van
 Mannen calls a "confessional tale" in his book
@@ -7259,7 +7260,7 @@ If you are telling mirror stories, you may be going too far in trying to help yo
 considering the audience
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-calls this a "window character"--the person
+calls this a "window character", the person
 through whom we see the real story unfold.
 Instead of telling a story about an older adult struggling to use an unfamiliar technology, tell a story about someone who is great with computers helping a parent use one. Tell a story about someone unexpectedly caring for a family member with a severe illness, combining the patient and caregiver perspectives into one story. Create a window character that can provide an explanation for what is happening in the story, from the perspective of the audience, much as a chorus in a Greek play can comment on the events. Set the story in a plausible future, where the advantages of the mirror character are turned around or negated by a change, such as how broadly a new technology is adopted or where a new regulation is in effect. One value of using stories in user experience design is to get the team out of its comfort zone
 considering the audience
@@ -7281,7 +7282,7 @@ and the audience
 The next relationship to consider is the one
 between you and your audience. You may find
 yourself:
-Part of a community of peers, such as a design or product team. Speaking as an outsider--from a different company, discipline, or culture. Talking "up" to managers, clients, or others with more influence or position than you
+Part of a community of peers, such as a design or product team. Speaking as an outsider, from a different company, discipline, or culture. Talking "up" to managers, clients, or others with more influence or position than you
 considering the audience
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
@@ -7329,8 +7330,8 @@ numbers. One year, he led a panel discussion at
 the Audio Engineering Society on the history
 of live sound. He brought together some of
 the leading audio folks from the early days
-of live concerts--people who did the sound
-for Woodstock and the Newport festivals--to
+of live concerts, people who did the sound
+for Woodstock and the Newport festivals, to
 reminisce about their work and the evolution of
 concert audio.
 I decided that this would be a discussion I might
@@ -7487,18 +7488,18 @@ way to better express a complex chart of user
 experience technologies to my department
 of researchers, my approach was based on a
 number of wrong assumptions. The chart was
-a spider chart--a graph where the axes were
+a spider chart, a graph where the axes were
 Intelligence, Connection, and User Interface.
 Scattered all over the chart were references to
 general and specific research areas that were
 colored according to which of three categories
-they fell in--Capability, Technology, and
+they fell in, Capability, Technology, and
 Realization. I'll spare you a picture of the chart
-here--suffice it to say that it was complex.
+here, suffice it to say that it was complex.
 The chart also acted as a collection of various
 technologies and concepts my department was
 interested in, and I was asked to help better
-express it--to help tell it.
+express it, to help tell it.
 We started by reducing the number of items
 on the chart, picking a choice few, and showing
 considering the audience
@@ -7628,7 +7629,7 @@ a situation in which they can come to the
 conclusion on their own.
 Jennifer Sutton found this story for us
 in a longer blog post by Rob Foster on
-North Temple's Web site (http://northtemple.
+North Temple's Web site (
 com/2009/03/24/accessibility-to-the-face):
 The issues of accessibility are a daily reality
 for my family. For us, it's not a political issue at
@@ -7749,7 +7750,7 @@ end with safety by using familiar language or
 tropes. Many fairy tales are quite violent, but
 at the end "they all lived happily ever after."
 Characters may die in myths, but it serves a
-purpose--the listener understands the symbolic
+purpose, the listener understands the symbolic
 value of the event.
 Audience safety is part of the implied contract
 between teller and listeners. They need to know
@@ -7792,13 +7793,13 @@ Action in Knowledge Era Organizations,
 Steve Denning
 The story of the Adaptive Path's project
 to develop the Charmr is told in a series
-of blog entries: www.adaptivepath.com/
+of blog entries:
 blog/2007/08/14/charmr-a-design-conceptfor-diabetes-management-devices/
 "Towards the Design of Effective
 Formative Test Reports," Mary Theofanos
 and Whitney Quesenbery in the Journal
 of Usability Studies:
-www.usabilityprofessionals.org/
+
 upa_publications/jus/2005_november/
 formative.html
 considering the audience
@@ -7877,8 +7878,8 @@ experiential possibilities. The perspective
 (or perspectives) you choose limits what the
 people in the story see and experience. This
 determines the information you give the
-audience--and, more important, what you
-don't--and therefore changes their experience
+audience, and, more important, what you
+don't, and therefore changes their experience
 of the story.
 One way to decide on a perspective is to
 consider the goals or attitudes you want the
@@ -7949,7 +7950,7 @@ these stories from the relatives' perspective, House
 would be a very different show.
 Adaptive Path did something like this when
 they designed their diabetes monitoring device
-(see Chapter 12). Instead of starting from the
+. Instead of starting from the
 chemistry or from manufacturing requirements,
 they started from the experience of people with
 diabetes. That perspective changed the stories
@@ -7996,7 +7997,7 @@ text. This means that the narrative centers on
 reporting what the people in the narrative did,
 said, or thought. It's a documentary format,
 focused on concrete references. There is an
-implicit claim to authority--that the events
+implicit claim to authority, that the events
 described in the story really happened or might
 really happen.
 Realist tales are useful as a way to document
@@ -8032,7 +8033,7 @@ Confessional tales are stories told in first
 person, which are focused on the experience of
 the author. As a report on research, this style
 most explicitly acknowledges the author's role
-in the work--selecting the people to work
+in the work, selecting the people to work
 with, what to observe, and how much weight
 to give to various informants and observations.
 These tales are a way to share experiences:
@@ -8108,7 +8109,7 @@ Impressionist tales mix a description of
 events with a strong story structure. As Van
 Mannen describes it, this genre holds back
 on interpretations "Saying, in effect, 'here
-is this world, make of it what you will.' ...
+is this world, make of it what you will.'...
 The intention is not to tell readers what to
 think of an experience, but to show them the
 experience from beginning to end and thus
@@ -8181,7 +8182,7 @@ Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 different reactions to them. For example, a
 backpack might represent adventure, fear, or
-debt. Or a single word--"security"--might be
+debt. Or a single word, "security", might be
 explored through multiple images: an island
 compound, a teddy bear, and a password
 field. Each of the images suggests a story with
@@ -8190,7 +8191,7 @@ The message of the ads is that there are many
 different perspectives, and (implicitly) that you
 need a bank that understands them all. You
 can see the ads on their Web site, Your Point of
-View (www.yourpointofview.com).
+View (
 Changes in perspective can also suggest
 different needs that a new design can meet.
 For example, one character might describe a
@@ -8238,7 +8239,7 @@ scene of cars and trucks barely missing each
 other. The ad creates a strong contrast between
 the perspective of people in Orpington, UK
 and those farm workers about what a really
-inhospitable place is (www.youtube.com/
+inhospitable place is (
 watch?v=b_gEqCcoh80).
 As we said in Chapter 12, when you are
 crafting a story, you start with the audience.
@@ -8253,7 +8254,7 @@ hearing the same story every night, night after
 night, finally the child stopped his father and
 asked, "When does the lion win?" The father put
 the book down and said, "The lion will win when
-the lion tells the story."--African proverb
+the lion tells the story.", African proverb
 combining the ingredients of a Story
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
@@ -8385,7 +8386,7 @@ medium shot or close-up makes some absolute
 definitive statement about the world or
 themselves. "You're coming with me and that's
 the money that matters and nothing else." This
-is the character's dictio--or what the character
+is the character's dictio, or what the character
 claims to stand for. It's also the screenwriter
 saying, "Hello, big hint here. This is where the
 conflict will take place."
@@ -8530,7 +8531,7 @@ focusing on the details that are important to
 the point of the story. Here's an example that
 Kevin uses in his workshops.
 As a little kid in the 1960s, I grew up
-listening to Motown--The Temptations,
+listening to Motown, The Temptations,
 The Four Tops, Smokey Robinson. It's
 not like I was a big fan of rhythm &
 blues back then, but more that rhythm &
@@ -8551,7 +8552,7 @@ That he has an older sister. That he is probably telling his own story and not s
 combining the ingredients of a Story
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-Scale of location--large scale (the Grand Canyon), small scale (huddled under the Mr. Peanut sign on the corner of 7th Ave., craning my neck to look down Broadway), or even smaller (intimately sandwiched between my friend Mary and a very excited person from Minnesota) Emotional context This type of context shows how the characters are feeling emotionally. Are they happy, sad, cynical, angry, frustrated, etc.? If you, as the storyteller, are part of the story, your feelings are part of the emotional context that relates to your audience. Sensory context This is the context experienced through the five senses. What does the world look like? What is the sound of the world of the story? What can the characters smell or taste? What textures can be felt?
+Scale of location, large scale (the Grand Canyon), small scale (huddled under the Mr. Peanut sign on the corner of 7th Ave., craning my neck to look down Broadway), or even smaller (intimately sandwiched between my friend Mary and a very excited person from Minnesota) Emotional context This type of context shows how the characters are feeling emotionally. Are they happy, sad, cynical, angry, frustrated, etc.? If you, as the storyteller, are part of the story, your feelings are part of the emotional context that relates to your audience. Sensory context This is the context experienced through the five senses. What does the world look like? What is the sound of the world of the story? What can the characters smell or taste? What textures can be felt?
 combining the ingredients of a Story
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
@@ -8624,12 +8625,12 @@ especially true for memory contexts that are
 strongly significant to a specific generation.
 People of different ages may have their own
 perspective on those events.
-Saying "I remember the 60s" to people born in 1985 means that their starting place for the 60s is what they've seen in the media--riots, hippies, marches, and the moon landing. Saying "I remember the 60s" to people born in the 50s or 60s mean they will at first
+Saying "I remember the 60s" to people born in 1985 means that their starting place for the 60s is what they've seen in the media, riots, hippies, marches, and the moon landing. Saying "I remember the 60s" to people born in the 50s or 60s mean they will at first
 combining the ingredients of a Story
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 refer back to their own experiences of the
-60s, which are childhood experiences--TV
+60s, which are childhood experiences, TV
 shows, the big deal about integrating
 schools, classic GI Joe/Barbie, and possibly
 the moon landing.
@@ -8692,8 +8693,8 @@ recoil back. The number 2 in my phone number
 was quick. But the number 9 in my phone
 number required almost a complete turn of my
 skinny little finger and took forever to recoil,
-while I had to wait and listen to every tick--
-tick--tick SEnSoRy: Sound. It's not so much that
+while I had to wait and listen to every tick,
+tick, tick SEnSoRy: Sound. It's not so much that
 I dialed the number, but that the phone and I
 dialed together. It was collaborative.
 The nature of dialing reinforced the number
@@ -8733,7 +8734,7 @@ in a business story. Not so. One of the easiest
 ways to see the role of imagery in business
 stories is to look at vision stories. Annette
 Simmons is a business consultant who uses
-story as a basic element of her practice (http://
+story as a basic element of her practice (
 groupprocessconsulting.com). In her book
 Whoever Tells the Best Story Wins, she
 describes a vision story as one that "raises your
@@ -8749,7 +8750,7 @@ for the vision is first created, then the vision
 supplied. Here is one example.
 The robotics company iRobot
 tells a vision story around one of their
-products, the PackBot. (http://irobot.com/
+products, the PackBot. (
 sp.cfm?pageid=171)
 PackBot is a small tank-like robot designed to
 venture into places that would be dangerous
@@ -8795,7 +8796,7 @@ combining the ingredients of a Story
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 how to add imagery
-Imagery works with all the other ingredients--
+Imagery works with all the other ingredients,
 perspective, context, and character. It makes
 them memorable by adding word pictures that
 describe specific details. Consider the difference
@@ -8881,7 +8882,7 @@ Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 button," you may be writing great technical
 documentation, but not a good story.
-Let the characters, context, Don't judge. and events of the story speak for themselves. Don't use stories to poke fun at your characters or turn them into caricatures. Your point should come out of the ingredients and structure of the story, not be imposed as a punch line. Putting the ingredients together When you are constructing a story, choose the ingredients that will support the story and connect to the audience appropriately. Perspective and character give the story a point of view. Context sets it in an environment. Sensory and imagery details provide texture and emotion. None of these are extra--they are what makes something a story and not just a chronological
+Let the characters, context, Don't judge. and events of the story speak for themselves. Don't use stories to poke fun at your characters or turn them into caricatures. Your point should come out of the ingredients and structure of the story, not be imposed as a punch line. Putting the ingredients together When you are constructing a story, choose the ingredients that will support the story and connect to the audience appropriately. Perspective and character give the story a point of view. Context sets it in an environment. Sensory and imagery details provide texture and emotion. None of these are extra, they are what makes something a story and not just a chronological
 combining the ingredients of a Story
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
@@ -8890,7 +8891,7 @@ audience understand the story and make it
 their own, by better engaging their brains.
 As you decide on the right mix, consider these
 questions:
-What do you have to say explicitly and what can you imply through one of the ingredients? What does your audience already know about the context or characters, and what do you have to be sure to tell them? How will the ingredients you choose fit together to make your point? These ingredients--perspective, character, context, imagery, and language--support the events and make the story come alive in the minds of the audience, thereby creating the experience of the story.
+What do you have to say explicitly and what can you imply through one of the ingredients? What does your audience already know about the context or characters, and what do you have to be sure to tell them? How will the ingredients you choose fit together to make your point? These ingredients, perspective, character, context, imagery, and language, support the events and make the story come alive in the minds of the audience, thereby creating the experience of the story.
 combining the ingredients of a Story
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
@@ -8917,8 +8918,8 @@ Enter code STDE for 15% off any Rosenfeld Media product directly
 purchased from our site: rosenfeldmedia.com
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-In this chapter, we reach the structure--
-the organization of events--of the story.
+In this chapter, we reach the structure,
+the organization of events, of the story.
 In the previous two chapters, you have
 seen how you can tell a story from different
 perspectives or change the way you tell it to
@@ -8989,13 +8990,13 @@ Morphology of the Folktale. Although Propp
 analyzed Russian folktales, his work applies to
 many types of stories and illustrates a relatively
 simple way that stories can be deconstructed.
-Propp identified 31 "functions" of fairy tales--
+Propp identified 31 "functions" of fairy tales,
 classifiable actions that characters can take. He
 found that they occur in a consistent order, as
 found in Campbell's later work, but that the
 selection of functions varies from story to story.
 The combinations of these actions become
-grammar for story structure--a framework for
+grammar for story structure, a framework for
 how the story develops.
 Propp's functions also follow a character's
 journey, with different events that may
@@ -9015,7 +9016,7 @@ Contemporary narrative scholars find Propp's
 work particularly interesting as the basis of
 computer models for constructing stories.
 You can look at one such model, called the
-Proppian Fairy Tale Generator (www.brown.
+Proppian Fairy Tale Generator (
 edu/Courses/FR0133/Fairytale_Generator/
 gen.html). We are not suggesting that you
 use a computer program to create your
@@ -9047,7 +9048,7 @@ navigate through it. (That is, with the
 possible exception of a building by architect
 Frank Gehry, with his typical use of fantastic
 superstructures of planes and shapes.)
-It's the same for story structure--it's a
+It's the same for story structure, it's a
 framework for the finished story, before you
 add ingredients like character, context, or
 even the details of the plot. We've drawn on
@@ -9096,7 +9097,7 @@ to relate their current situation to "a different
 story." Any story about an outsider who
 arrives to solve a problem that is blighting a
 community can be cast as Beowulf slaying the
-monster Grendel--that is, fixing something
+monster Grendel, that is, fixing something
 that is broken in a user experience. In fact,
 many user experience stories have the new
 product (and the people behind them) as
@@ -9152,14 +9153,14 @@ Developing Structure and plot
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 pay attention to making the chain of causality
-plausible--to making sure that the story makes
+plausible, to making sure that the story makes
 sense. While any structure is by its nature
 simple, it is all too possible to create an overly
 simplistic story. For instance, the "Widgets
 for prosperity" story below makes such a
 broad claim that it is almost nonsense. It's
 hard to imagine that an impulse purchase of a
-widget--no matter how low the price--could
+widget, no matter how low the price, could
 lead to prosperity.
 GivEn Many people live their lives in need of
 more money. and... If they could save money
@@ -9195,7 +9196,7 @@ his new widget service costs half as much as
 his old widget service.
 hero stories
 Many of the stories in this book have a
-hero--usually someone who has to overcome
+hero, usually someone who has to overcome
 a problem. Joseph Campbell described this
 structure as a hero's journey, and identified
 several steps in the journey. In his structure,
@@ -9206,7 +9207,7 @@ and back, shown in Figure 14.1.
 Developing Structure and plot
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-http://www.flickr.com/photos/rosenfeldmedia/4459979620/
+
 The hero story structure is a cycle. The point where the story ends can
 be the beginning of the next story.
 The
@@ -9223,7 +9224,7 @@ and helps them take the first step on the
 journey. They may set out alone or with
 a band of companions (the Fellowship of
 the Ring). One of these companions (Sam
-Gamgee) acts as a window character--
+Gamgee) acts as a window character,
 Developing Structure and plot
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
@@ -9301,15 +9302,15 @@ Let's look at how this story follows the hero's
 journey.
 The
 call to adventure
-An implicit call to action--have to get to work. A refusal--head under the covers
+An implicit call to action, have to get to work. A refusal, head under the covers
 Developing Structure and plot
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-Supernatural help--the radio announcement and (by implication) the magic of the RideFind service. Acceptance of the quest--she leaves for work
-Trials and setbacks--slipping and falling, plus the temptation to give up
+Supernatural help, the radio announcement and (by implication) the magic of the RideFind service. Acceptance of the quest, she leaves for work
+Trials and setbacks, slipping and falling, plus the temptation to give up
 Trying the RideFind number. The information arrives
 Return to the world
-Making use of her new knowledge-- telling the other person about the bus. The arriving bus will take her to work You could shift perspective and tell this story from the point of view of the network manager who keeps the RideFind service running, from the perspective of a bus driver, as the story of a band of intrepid commuters, or even as the
+Making use of her new knowledge, telling the other person about the bus. The arriving bus will take her to work You could shift perspective and tell this story from the point of view of the network manager who keeps the RideFind service running, from the perspective of a bus driver, as the story of a band of intrepid commuters, or even as the
 Developing Structure and plot
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
@@ -9320,7 +9321,7 @@ These stories take the audience on a journey,
 starting with something familiar and
 comfortable, but then taking them toward the
 unknown. As with the hero structure, this
-structure starts in the "real world"--the world
+structure starts in the "real world", the world
 the audience already accepts. The goal of the
 story is to draw the audience into a new place,
 helping them make the transition by showing
@@ -9411,7 +9412,7 @@ A sales deal was struck the next day.
 Like most seemingly fantastic stories, this one
 has more than an element of truth. It is based
 on a story we found in the news. It begins
-with a very familiar scene--a lawyer on a sales
+with a very familiar scene, a lawyer on a sales
 trip, but with the main character placed in a
 different culture. The twist on the structure
 comes when the lawyer draws on his own
@@ -9451,7 +9452,7 @@ through to where I was last working and think
 about what I needed to write next. What I had
 hoped some 25 years ago was that at some
 point the writing process would be easier.
-Today, some of the mechanics are easier--
+Today, some of the mechanics are easier,
 scrolling was a lot more cumbersome on a
 DecStation than it is on a Mac. And I can search
 and navigate through scads more text and
@@ -9469,7 +9470,7 @@ This story is so simple that if the structure were
 not called out, it could be easily overlooked.
 It's built from an anecdote, a simple idea that
 you might discount all together. "That idea?
-Oh that's not a story!" Yeah, it is--or it can be.
+Oh that's not a story!" Yeah, it is, or it can be.
 Don't confuse framed stories as defined here
 with "a story within a story." While these two
 story structures are similar, the story within
@@ -9482,7 +9483,7 @@ There are three common variations on the
 framed structure: Me-Them-Me, Here-ThereHere, and Now-Then-Now.
 Me-Them-Me
 This structure begins with some aspect of
-yourself--something you like or are good at.
+yourself, something you like or are good at.
 Then it turns to another person who does it
 Developing Structure and plot
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
@@ -9545,7 +9546,7 @@ a specific event or image. The important thing
 Developing Structure and plot
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-is that it be in the present--"now." Then it
+is that it be in the present, "now." Then it
 turns to a related detail from the past to show
 how it affected the character then. The story
 ends with a return to the present, but with
@@ -9619,7 +9620,7 @@ schedules. hERE When I came to the U.S., it
 was different. People said, "We're meeting at
 9 o'clock," and that was that. It was hard to
 get used to. What if I got busy? What if they
-got busy? Doesn't matter--9 o'clock. I like it
+got busy? Doesn't matter, 9 o'clock. I like it
 in the U.S., but I also like to go back home as
 much as I can. ThERE And every time I go back
 home, I have to change back to the old way of
@@ -9699,7 +9700,7 @@ Chronic obstructive pulmonary disease
 incurable lung disease that blocks airflow,
 making it increasingly difficult to breathe.
 You can use the layered story structure as one
-element in a larger structure--for example,
+element in a larger structure, for example,
 putting it into a section of a story where you
 want an emotional response, nesting it within
 the logic.
@@ -9719,7 +9720,7 @@ out explanatory details that would reveal its
 intended direction.
 You can read more about this story on the
 book's Web site and see a video of Kevin
-www.rosenfeldmedia.com/books/
+
 storytelling/blog/tomato_paste.
 Contextual interludes
 Detailed descriptions of context can also be
@@ -9795,7 +9796,7 @@ Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 willingly and find that it satisfies, sustains,
 and remains with them."
---Loren Niemi, The Book of Plots
+, Loren Niemi, The Book of Plots
 As with any other aspect of a story, the plot is
 crafted to capture and hold the audience. There
 are keys to determining the plot of a story:
@@ -9807,7 +9808,7 @@ understanding. For example, stories don't
 have to be strictly chronological, even if
 the story is about a linear chain of events.
 For business audiences, it might be more
-effective to tell the end of a story first--to
+effective to tell the end of a story first, to
 cut to the chase as it were. It's OK to show
 them where you are going, since the path to
 that point doesn't have to be predictable. But
@@ -9853,7 +9854,7 @@ So she looked on the Internet. The online dive
 shops did carry tropical booties, but what size
 should she get? Did they go by shoe size or
 sock size? Should she err on the side of too
-big or too small--after all, they were made of
+big or too small, after all, they were made of
 stretchable neoprene.
 Then Cleo found the Web site for NP Dive
 Shop. The NP Dive Shop site offered a special
@@ -9878,13 +9879,13 @@ would have been like had she needed to buy
 a wetsuit.
 This is a simple story with a simple structure.
 It's a chronological chain from one event to
-the next--this happened, then that happened,
+the next, this happened, then that happened,
 then this other thing happened, etc. The
 first two sentences establish who the main
 character is and what problem or situation
 the character needs to address. The next four
 sentences show a first step toward solving the
-problem--looking to online dive shops--but
+problem, looking to online dive shops, but
 then introduce another problem, of what size
 to buy. The rest of the story describes how the
 Developing Structure and plot
@@ -9949,7 +9950,7 @@ Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 connect together to create an end-to-end
 service. Therefore, more of the details of those
-processes are included--much more than in
+processes are included, much more than in
 the previous version.
 The structure/plot balance
 Structure and plot go hand in hand. Choosing
@@ -9999,7 +10000,7 @@ The first two sentences of the story provide the context of the problem in a vis
 Developing Structure and plot
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-The next section of the story describes how it works. Because the purpose of this story was to get people to see the value of new technological features, the specifics of the interface are not important. There is no mention of menus, buttons, or service contracts. The details of both the features and the design are left to the audience's imagination. The audience not only provides their own vision of the interface, but also determines whatever technology would be needed to do this. The story just speaks of the effect of the service, echoing the imagery from the earlier context. The last sentence is the kicker--just eight words. A kicker is often a slogan, such as
+The next section of the story describes how it works. Because the purpose of this story was to get people to see the value of new technological features, the specifics of the interface are not important. There is no mention of menus, buttons, or service contracts. The details of both the features and the design are left to the audience's imagination. The audience not only provides their own vision of the interface, but also determines whatever technology would be needed to do this. The story just speaks of the effect of the service, echoing the imagery from the earlier context. The last sentence is the kicker, just eight words. A kicker is often a slogan, such as
 the last drop," or "Melts in your mouth,
 not in your hand." It can also be a word
 image that encourages the viewer to think,
@@ -10040,7 +10041,7 @@ cleverly assembled story parts.
 "Awe matters." In their book Imagination
 First, Eric Liu and Scott Noppe-Brandon
 describe the work of scientist David McConville
-(www.elumenati.com). McConville
+( McConville
 employs 3D projection technology to stir
 the imaginations of climate change policy
 makers and school children alike. McConville
@@ -10060,13 +10061,13 @@ The Hero with a Thousand Faces by Joseph
 Campbell
 Two descriptions of the stages of the hero's
 journey: faculty.gvsu.edu/websterm/Hero.
-htm and www.mcli.dist.maricopa.edu/smc/
+htm and
 journey/ref/summary.html
 The Morphology of the Folk Tale by
 Vladimir Propp
 Both Wikipedia (en.wikipedia.org/wiki/
 Vladimir_Propp) and Answers.com
-(www.answers.com/topic/vladimir-propp)
+(
 have good summaries of Propp's functions.
 Dan North's story structures: dannorth.net/
 whats-in-a story
@@ -10165,7 +10166,7 @@ Ways to tell Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 your audience as they hear the story. This
-means that you can adjust the story--adding
+means that you can adjust the story, adding
 details to answer questions and making it
 shorter if you have misjudged the length while
 you are telling it. You can use their faces and
@@ -10201,11 +10202,11 @@ energy of the audience.
 By the end of the eight minutes, I got it. I
 knew why my short stories were so bad. It's
 because when I was writing I had no idea who
-the audience was--who I was writing for. But
+the audience was, who I was writing for. But
 when I was in front of 40 people listening,
 all reacting and swaying with me, there's no
 mistaking the audience. I could reach out and
-touch them. I call this surfing the audience--
+touch them. I call this surfing the audience,
 that's when the storyteller is reacting to and
 feeding off of the energy the audience gives
 back such that the story comes alive for both
@@ -10312,7 +10313,7 @@ First, written language is a lean medium, using only a handful of elements to co
 Ways to tell Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-Third, written language is an asynchronous medium: communication is "one direction at a time." Fourth, written language combines linear and nonlinear qualities: words are to be read in sequence, but it's possible for the reader to skip forward or backward. Oral language, in contrast, is a rich medium. It uses many elements to convey meaning, including words, tone of voice, facial expression, gestures, posture, eye behaviors, distance and orientation in space, and more. The elements of oral language can all carry meaning simultaneously. Your words, your posture, and your tone of voice are like independent channels. Sometimes, those channels will reinforce each other; other times, they will diverge, creating a very rich mix. For example, think of the person whose words convey certainty, but whose pacing and tone convey hesitancy and whose eye behaviors convey a fear of being "found out." Another difference is that oral language is strictly linear. The listener can't "rewind" a conversation to pick up a missed word or facial expression; this can make extra demands on the listener's memory. And when the speaker pauses, the listener must also pause. Such pauses--or their absence--allow the speaker to subtly influence the internal reactions of
+Third, written language is an asynchronous medium: communication is "one direction at a time." Fourth, written language combines linear and nonlinear qualities: words are to be read in sequence, but it's possible for the reader to skip forward or backward. Oral language, in contrast, is a rich medium. It uses many elements to convey meaning, including words, tone of voice, facial expression, gestures, posture, eye behaviors, distance and orientation in space, and more. The elements of oral language can all carry meaning simultaneously. Your words, your posture, and your tone of voice are like independent channels. Sometimes, those channels will reinforce each other; other times, they will diverge, creating a very rich mix. For example, think of the person whose words convey certainty, but whose pacing and tone convey hesitancy and whose eye behaviors convey a fear of being "found out." Another difference is that oral language is strictly linear. The listener can't "rewind" a conversation to pick up a missed word or facial expression; this can make extra demands on the listener's memory. And when the speaker pauses, the listener must also pause. Such pauses, or their absence, allow the speaker to subtly influence the internal reactions of
 Ways to tell Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
@@ -10335,7 +10336,7 @@ presentation, you need to practice with live
 listeners. You need to experiment to find
 effective combinations of words, tone, and all
 the rest. And you need to practice establishing
-rapport--creating feedback loops with
+rapport, creating feedback loops with
 audiences similar to your intended audience,
 with its unique set of expectations, likes,
 dislikes, suspicions, and more.
@@ -10355,13 +10356,13 @@ Malcolm Gladwell makes the same point in
 his book Outliers: Expertise is partly a matter
 of time spent perfecting a skill. Gladwell
 estimates that 10,000 hours of practice
-separate people who are unusually good--i.e.,
-outliers--from those who are just talented.
+separate people who are unusually good, i.e.,
+outliers, from those who are just talented.
 Every time you craft a story or tell a story, you
 are banking hours of experience.
 It is important to practice before you tell a story
 for the first time or if you are telling an oral
-story to an audience you can't see--if you are
+story to an audience you can't see, if you are
 giving a webinar, for instance, or telling a story
 for the first time on the phone to an audience
 you don't know well. In those cases, you
@@ -10384,7 +10385,7 @@ Read the story several times. reading it as though you were meeting it for the f
 Ways to tell Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-Imagine sounds, tastes, Visualize it! scents, and colors. If you can picture the story in your head as you are telling it, it will be more real for you... and for the audience as well. Only when you see the story vividly yourself can you make your audience see it! Develop your own performance style There's a saying in storytelling, which is that every story is a personal story. Of course, if you tell a story about something that happened to you, it's a personal story. But also if you tell Little Red Riding Hood--it's a personal story. And if you tell a story about a research observation--it's a personal story. What this means is that when you tell a story, there is always some part of you in it. That personal stamp might be what you choose to emphasize, or the style in which you tell it. It's important to think about the authenticity of the story and your relationship to it, or what makes you interested in the story. Unlike all the other story mediums, oral storytelling lets you shape your tale in real
+Imagine sounds, tastes, Visualize it! scents, and colors. If you can picture the story in your head as you are telling it, it will be more real for you... and for the audience as well. Only when you see the story vividly yourself can you make your audience see it! Develop your own performance style There's a saying in storytelling, which is that every story is a personal story. Of course, if you tell a story about something that happened to you, it's a personal story. But also if you tell Little Red Riding Hood, it's a personal story. And if you tell a story about a research observation, it's a personal story. What this means is that when you tell a story, there is always some part of you in it. That personal stamp might be what you choose to emphasize, or the style in which you tell it. It's important to think about the authenticity of the story and your relationship to it, or what makes you interested in the story. Unlike all the other story mediums, oral storytelling lets you shape your tale in real
 Ways to tell Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
@@ -10406,7 +10407,7 @@ story. The audience was so connected that I
 saw people breathing with her. There I was
 at that time just trying to remember the next
 words of my stories and there was Judith
-playing with the audience --way beyond
+playing with the audience, way beyond
 just surfing the audience. "Oh, you can do
 that? That's allowed?" It was an eye-opening
 experience.
@@ -10418,7 +10419,7 @@ Ways to tell Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 Your performance style should be comfortable
-for you--not too different from your normal way
+for you, not too different from your normal way
 of speaking, especially as you start out. Even
 professional storytellers who perform on stage
 must be able to incorporate their normal speaking
@@ -10434,7 +10435,7 @@ to sound like you're performing in an Andrew
 Lloyd Webber musical. Imagine having a normal
 conversation with an opera singer who, when
 asked the time, starts belting it out in full operatic
-voice. Lovely--but jarring.
+voice. Lovely, but jarring.
 Another way to think about performance style
 is that as the storyteller, you are there to serve
 the story and help the audience understand
@@ -10476,7 +10477,7 @@ pace does not need to be uniform. Use pacing
 to draw the audience in to the particular points
 you want to make or to shift from a detailed
 level to the big picture and back. There are two
-forms of pacing in storytelling--presentation
+forms of pacing in storytelling, presentation
 pacing and narrative pacing.
 Presentation pacing is how fast or slowly you talk, and to some extent how succinct or sharp your speech is. Think of presentation pacing as a way to influence the emotional response of the audience. For quicker, exciting, energized parts of the story, you can speed up. For slower or sadder parts of the story, you can slow down. Of course, this is only a general guideline and not a rule. You can also work with the transitions from one speed to another, using them to signal movement from one structural element in the story to the next. Narrative pacing is about how fast or slow the story goes. This is not "words-perminute," but how much time is compressed
 Ways to tell Stories
@@ -10516,7 +10517,7 @@ You can tell a story to introduce a topic,
 illustrate a point in the middle, or sum up a
 series of factual points. Your goal is to find the
 sweet spot where a good story can help you
-engage the audience--that's the moment when
+engage the audience, that's the moment when
 they are ready to hear a story.
 Dan Szuc, who is not only a user experience
 designer, but also used to play a superhero
@@ -10570,7 +10571,7 @@ doesn't exist. But you won't get direct feedback
 from the audience and will only learn about the
 impact of the story outside of the immediate
 storytelling context.
-http://www.flickr.com/photos/rosenfeldmedia/4459979698/
+
 In a written story, communication between the storyteller and the
 audience is only indirect.
 Ways to tell Stories
@@ -10608,7 +10609,7 @@ up small cues from Kevin's Tokyo story and
 used their own experience to fill in the gaps in
 the story and re-created it in their mind.
 The IBM Research Knowledge Socialization
-Project (www.research.ibm.com/knowsoc/) talks
+Project ( talks
 about how stories "draw on common truths to
 convey more information than is obvious." One
 of the ways a story engages the audience is by
@@ -10630,7 +10631,7 @@ the IBM project's example and looked at
 what information is suggested by even a very
 short fragment.
 Tanner was deep into a Skatepunkz
-game--all the way up to level 12--when
+game, all the way up to level 12, when
 he got a buddy message from his
 friend, Steve, with a question about his
 homework. He looked up with a start.
@@ -10679,7 +10680,7 @@ skills is to use a tool. In an article in
 UXmatters, Mike Hughes talks about how he
 uses comics to end a weekly project summary
 and says that they help him "condense
-complex issues and also ... communicate them
+complex issues and also... communicate them
 in a humorous, but illustrative way." As Mike
 himself admits, he is not a polished artist: he
 uses a free online tool called Make Beliefs
@@ -10694,15 +10695,15 @@ are observing. Portraying the user as playing
 Solitaire during the study (an authentic activity but one we never get to see) was also a
 gentle reminder that we never truly get to
 observe the user unobserved."
---Mike Hughes
+, Mike Hughes
 Ways to tell Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 It doesn't require a lot of drawing skills. But
 you do have to think carefully about what you
 are trying to say.
-http://www.flickr.com/photos/rosenfeldmedia/4459979732/
-Using comics for team communication: www.uxmatters.com/mt/
+
+Using comics for team communication:
 archives/2009/11/visual-methods-of-communicating-structurerelationship-and-flow.php.
 Comics let you share a conversation
 Comics and cartoons are gaining in popularity
@@ -10714,13 +10715,13 @@ stories in a simpler, more concise format. The
 "classics illustrated" comic books from many
 different publishers retold literary classics in
 comic format. Even the U.S. Army publishes
-PS magazine (Figure 15.3), which uses
+PS magazine, which uses
 Ways to tell Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 illustrated stories and comics to communicate
 basic safety and mechanical tips.
-http://www.flickr.com/photos/rosenfeldmedia/4459980222/
+
 Cover of PS magazine from June 1971 from the VCU libraries:
 dig.library.vcu.edu/cdm4/index_psm.php.
 Artists who worked on the publication included
@@ -10736,7 +10737,7 @@ Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 using pictures of real people, be sure that you
 have their permission to share their image.)
-http://www.flickr.com/photos/rosenfeldmedia/4459199923/
+
 This image from a usability report combined a collection of quotations
 with the thought behind them and the context for the comments.
 The photograph is from an image library to avoid using images of the
@@ -10789,7 +10790,7 @@ using a printer, but also context about their
 relationship to the printer. This information
 can help to determine whether a printout is
 required in a given process.
-http://www.flickr.com/photos/rosenfeldmedia/4459980658/
+
 Storyboard of using a printer. (Time to create: less than five minutes.)
 Figures 15.5 shows Ron Sova's storyboard
 from field research at a call center. It not only
@@ -10820,7 +10821,7 @@ timing, sequence, location, size, color, emotion,
 and the spatial relationship of one object to
 another. Figure 15.6 shows, without words, the
 value of iteration and refinement.
-http://www.flickr.com/photos/rosenfeldmedia/4459200347/
+
 In this stick-figure storyboard, Ron Sova shows the importance of testing
 a presentation before giving it. (Time to create: less than three minutes.)
 Ways to tell Stories
@@ -10830,7 +10831,7 @@ Storyboarding provides a very powerful means
 of visually presenting the user's story as a
 detailed, sequential flow of information. It's a
 great tool for the following:
-Visually presenting an idea Comprehensively showing activities, including timing and sequence Involving different audience groups Removing international and language barriers Facilitating audience recognition of an idea Enabling immediate audience feedback Helping to think clearly through an action Improving organization through establishing relationships Having fun--storyboards are simply fun to create and share Creating interest in the information by using an eye-catching communications medium Writing the main moments of your story in visual form can help you shape the images you want to include. If you can picture the story in your head as you are telling it, it will be more real for you... and for the audience as well.
+Visually presenting an idea Comprehensively showing activities, including timing and sequence Involving different audience groups Removing international and language barriers Facilitating audience recognition of an idea Enabling immediate audience feedback Helping to think clearly through an action Improving organization through establishing relationships Having fun, storyboards are simply fun to create and share Creating interest in the information by using an eye-catching communications medium Writing the main moments of your story in visual form can help you shape the images you want to include. If you can picture the story in your head as you are telling it, it will be more real for you... and for the audience as well.
 Ways to tell Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
@@ -10843,7 +10844,7 @@ back for the big picture. Visual stories can be
 unpacked just like verbal stories can.
 Think back to the story about Tanner:
 Tanner was deep into a Skatepunkz
-game--all the way up to level 12--when
+game, all the way up to level 12, when
 he got a buddy message from his
 friend Steve with a question about his
 homework. He looked up with a start.
@@ -10855,7 +10856,7 @@ support or contradict this story?
 Ways to tell Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-http://www.flickr.com/photos/rosenfeldmedia/4459984008/
+
 Is this Tanner?
 The image gives fewer explicit details. For
 example, you don't know the boy's name, or
@@ -10910,13 +10911,13 @@ not only blends spoken words, written words,
 and images of the concept or interface in
 action, but it can also reveal more about the
 experience than simply how the product works.
-Google Voice, New Google products, like are often released with just one page describing what it is and how to use it-- all of the explanations are short videos. The instructions for adjusting the settings for multi-touch gestures in Apple's OS X consist of a video demonstrating multitouch gestures. Duh. Starfire, which we talked about in
+Google Voice, New Google products, like are often released with just one page describing what it is and how to use it, all of the explanations are short videos. The instructions for adjusting the settings for multi-touch gestures in Apple's OS X consist of a video demonstrating multitouch gestures. Duh. Starfire, which we talked about in
 show how new technologies could change
 how you interact with computers.
 Ways to tell Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-Common Craft creates A company called video explanations that tell short stories about how people use a product. One of their samples is Twitter in Plain English (www.commoncraft.com/Twitter). Type the name of almost any new consumer electronics product with the word "unboxing" into a YouTube search to see more examples. Unboxing videos demonstrate the experience of first receiving a product, taking it and its accessories out of its box, and often setting it up and turning it on. Each of these examples uses video to explain something technical and set it in a context so that you can understand why you might use the product. Twitter in Plain English is particularly effective at putting a human face on an experience that is difficult to explain before trying it. from writing to shooting Simply reading a script in front of a camera can be deadly boring, unless the words being spoken are incredibly interesting and you are
+Common Craft creates A company called video explanations that tell short stories about how people use a product. One of their samples is Twitter in Plain English ( Type the name of almost any new consumer electronics product with the word "unboxing" into a YouTube search to see more examples. Unboxing videos demonstrate the experience of first receiving a product, taking it and its accessories out of its box, and often setting it up and turning it on. Each of these examples uses video to explain something technical and set it in a context so that you can understand why you might use the product. Twitter in Plain English is particularly effective at putting a human face on an experience that is difficult to explain before trying it. from writing to shooting Simply reading a script in front of a camera can be deadly boring, unless the words being spoken are incredibly interesting and you are
 Ways to tell Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
@@ -10950,7 +10951,7 @@ you can use time and space to emphasize
 points and make the story more interesting,
 similar to how you would use your voice in
 an oral story.
-Audio: The audio can be as simple as text read by an off-camera voice, but it can also include music, sound effects, and oncamera sound. People's standards for audio are fairly high, so you have to consider what audio you want to include and how best to record it. Editing and Rhythm: All stories have a rhythm, whether they are spoken live or recorded. In a video, you have the pacing of the narrative, as well as three other rhythmic lines--visual, aural, and editorial.
+Audio: The audio can be as simple as text read by an off-camera voice, but it can also include music, sound effects, and oncamera sound. People's standards for audio are fairly high, so you have to consider what audio you want to include and how best to record it. Editing and Rhythm: All stories have a rhythm, whether they are spoken live or recorded. In a video, you have the pacing of the narrative, as well as three other rhythmic lines, visual, aural, and editorial.
 Ways to tell Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
@@ -10959,7 +10960,7 @@ see, such as the swing of the arms and legs of
 someone walking down the street.
 Aural rhythm is the rhythm of what you
 hear, which includes speech, as well as other
-sounds, music, and silence--often the most
+sounds, music, and silence, often the most
 important effect.
 Editorial rhythm is the rhythm of video editing,
 including the frequency of cutting from one
@@ -10981,7 +10982,7 @@ rosenfeld Media, 2010; version 1.0
 effective stories without the complexities of a
 live "shoot."
 One example is the software Photo to Movie
-(www.lqgraphics.com/software/phototomovie.
+(
 php). It can take images and glide smoothly
 across them, fly and spin over them, or zoom
 in to a small region. The result is a QuickTime
@@ -11001,7 +11002,7 @@ home in the future.
 Ways to tell Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-http://www.flickr.com/photos/rosenfeldmedia/4459204671/
+
 Home electronics of the past.
 To create this animation, Kevin started with a
 large image of the layout of a house. He placed
@@ -11034,13 +11035,13 @@ experience reports summed this up for us:
 see that I do this all the time. I read out
 quotes or re-enact what I saw, describing
 what people were looking for and what
-happened."--Lara Keffer
+happened.", Lara Keffer
 "One of the things that holds us back
 is the way we frame our presentations
 as 'research reports.' This influences
 their structure. Really, we should not be
 trying to just report on data, but to tell a
-story."--Daniel Szuc
+story.", Daniel Szuc
 Ways to tell Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
@@ -11048,15 +11049,15 @@ We've seen many reports that include quotes
 from users to support important points and help
 bring the research to life. Figures 15.9, 15.10, and
 15.11 show various layouts that you can use.
-http://www.flickr.com/photos/rosenfeldmedia/4459985450/
+
 If you include stories within the body of the report, you can use a
 layout or visual style to distinguish them from the rest of the text.
 Ways to tell Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-http://www.flickr.com/photos/rosenfeldmedia/4459985732/
+
 Short stories or quotes can be placed in the margins.
-http://www.flickr.com/photos/rosenfeldmedia/4459985828/
+
 If you have photographs or screen shots, you can add talk balloons
 around them to represent the voices of those users.
 Ways to tell Stories
@@ -11074,7 +11075,7 @@ screen shots, explanations of the interaction, and
 quotes from the users helped tell the story of how
 and why users got lost. Figure 15.12 shows what it
 might look like on a page.
-http://www.flickr.com/photos/rosenfeldmedia/4459205503/
+
 This mockup shows a story illustrated with screen shots and a brief
 summary of the user characteristics.
 Ways to tell Stories
@@ -11153,7 +11154,7 @@ Triangle again, as shown in Figure 15.13.
 Ways to tell Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-http://www.flickr.com/photos/rosenfeldmedia/4459986170/
+
 The Story Triangle for presentations has two story forms working
 simultaneously: the oral story and the visual one.
 Your goal is to help the audience create the
@@ -11163,7 +11164,7 @@ contains stories. When you are dealing with
 a story-within-a-story, you will probably find
 that relying on a clear, simple story structure
 (see Chapter 14, "Developing Structure and
-Plot") will help you--and your audience--
+Plot") will help you, and your audience,
 stay on track.
 Ways to tell Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
@@ -11174,7 +11175,7 @@ straddles the worlds of design, technology,
 and business," gives great presentations that
 mix visuals, storytelling, and performance
 style with compelling content. Each piece of
-his presentation can stand alone--for example,
+his presentation can stand alone, for example,
 if you look at his slides, you will still get the
 main points of the presentation. But they work
 together, with his own performance style, to
@@ -11229,7 +11230,7 @@ landscape that social media has created.
 Ways to tell Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-http://www.flickr.com/photos/rosenfeldmedia/4459991324/
+
 Before Kelsey Ruger creates any slides, he outlines the presentation
 in four acts. He starts on the wall, so he can see the shape of the
 presentation and keep the main points right in front of him.
@@ -11244,7 +11245,7 @@ kids stop believing in things they don't see."
 The Setting: The very act of communicating
 with employees and clients has been
 changed.
-We aren't passive masses--technology has
+We aren't passive masses, technology has
 made us active participants.
 We live in an attention type of economy
 where people do a lot more talking than
@@ -11292,7 +11293,7 @@ Only when you have the entire story should
 you create the actual slides. With a clear
 story to tell, your slides can be bold and vivid,
 providing richness to the presentation. But they
-are not the presentation--that's the mix of all of
+are not the presentation, that's the mix of all of
 the elements, plus you telling the story.
 As you can see in these samples of Kelsey
 Ruger's slides (in Figure 15.15), the visuals
@@ -11308,10 +11309,10 @@ case, visual and auditory. These modalities do
 not have to provide the same information all
 the time. In fact, it's usually more interesting if
 they don't.
-http://www.flickr.com/photos/rosenfeldmedia/4459991888/
-http://www.flickr.com/photos/rosenfeldmedia/4459211777/
+
+
 You can see the slides for this presentation on SlideShare:
-www.slideshare.net/themoleskin/crucial-conversations-in-social-media.
+
 Choosing the medium
 for your story
 This chapter has focused on the different
@@ -11330,14 +11331,17 @@ Oral storytelling allows you to create a rich experience, interacting directly w
 Ways to tell Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
-Technically mediated story forms like video and multimedia are informed by oral storytelling practices and visual language, using their own techniques and language. More reading Oral storytelling. Improving Your Storytelling Doug Lipman ,. The Power of Personal Storytelling, Jack Maguire. , The Storyteller's Start-Up Book Margaret Read MacDonald. , Storytelling and the Art of Imagination Nancy Mellon Storytelling performance. National Storytelling Festival:. Local storytelling festivals and events: storynet.org
+Technically mediated story forms like video and multimedia are informed by oral storytelling practices and visual language, using their own techniques and language. More reading Oral storytelling. Improving Your Storytelling Doug Lipman,. The Power of Personal Storytelling, Jack Maguire., The Storyteller's Start-Up Book Margaret Read MacDonald., Storytelling and the Art of Imagination Nancy Mellon Storytelling performance. National Storytelling Festival:. Local storytelling festivals and events: storynet.org
 Ways to tell Stories
 Storytelling for User Experience by Whitney Quesenbery & Kevin Brooks
 Rosenfeld Media, 2010; version 1.0
-The Moth:. MassMouth: http://massmouth.ning.com/ Visual stories. Understanding Comics scottmccloud.com , Scott McCloud:. The Back of the Napkin , Dan Roam: Digital storytelling. The Center for Digital Storytelling:
-www.tech-head.com/dstory.htm
+The Moth:. MassMouth:
+
+Visual stories
+Understanding Comics scottmccloud.com, Scott McCloud:. The Back of the Napkin, Dan Roam: Digital storytelling. The Center for Digital Storytelling:
+
 Presentations
-The Cognitive Style of PowerPoint , Edward Tufte: www.edwardtufte.com/ tufte/powerpoint. Beyond Bullet Points:. Pecha Kucha:
+The Cognitive Style of PowerPoint, Edward Tufte: tufte/powerpoint. Beyond Bullet Points:. Pecha Kucha:
 Ways to Tell Stories
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
@@ -11399,7 +11403,7 @@ conjured up this fanciful description of how
 stories work.
 "The reader took up the descriptive power of
 the book and translated it into his or her own
-unique interpretation of the event--channeled from [the book] through the massive
+unique interpretation of the event, channeled from [the book] through the massive
 Imaginotransference Storycode Engines back
 at Text Grand Central and into the reader's
 imagination...But the beauty of the whole
@@ -11409,7 +11413,7 @@ rosenfeld Media, 2010; version 1.0
 process was that the reader in the Outland
 never suspected that there was any sort of
 process at all."
---Jasper Fforde,
+, Jasper Fforde,
 Thursday Next: First Among Sequels
 The relationships within the Story Triangle
 give stories their power to explain, to
@@ -11439,7 +11443,7 @@ that dialogue is effective but impractical for
 large change, and that only storytelling can
 empower one person to persuade many by
 igniting the listeners' creativity.
-Most--though not all--stories in user
+Most, though not all, stories in user
 experience design start with really listening
 to other people. When you take the time to
 listen and observe real people, you have more
@@ -11471,7 +11475,7 @@ It can be scary to try something new, but we
 hope you will try adding stories and storytelling
 to your work or using them in some new ways.
 Tell us how you're using stories at our blog:
-www.rosenfeldmedia.com/books/storytelling/.
+
 We'll end with Kevin's story about how he
 discovered stories and what happened when he
 brought storytelling and a particular storyteller
@@ -11479,16 +11483,16 @@ into an environment that seemed like the
 antithesis of a place that could be moved by its
 power. You can learn more about the storyteller
 who changed Kevin's life and to whom this
-book is dedicated at www.brotherblue.com.
+book is dedicated at
 Try Something New
 Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 There are those who tell stories and those
-who live stories--there is a difference.
+who live stories, there is a difference.
 When I first got up in front of people to tell a
 story, all I spoke about was my name. That's it.
 I don't have a long name, nor an exotic name.
-It's a relatively normal sounding name--Kevin
+It's a relatively normal sounding name, Kevin
 Michael Brooks. My simple story was about
 what my name meant to me growing up, and
 what it meant to my mother who named me. It
@@ -11573,13 +11577,13 @@ stories for no other reason than to change
 the world. This is big, but still in my lab he
 represented a departure from the norm. The
 butterfly images on his face and clothing, for
-example--that was a departure. The balloons
-and ribbons tied around his arms and legs--
+example, that was a departure. The balloons
+and ribbons tied around his arms and legs,
 that was a departure. A black man standing up
 in front of one of the world's most prestigious,
 predominately white, technical institutions
 talking about the power of story to change the
-world--big departure! I was afraid that people
+world, big departure! I was afraid that people
 would be unable to listen, unable to absorb a
 message for which a mathematical equation
 did not exist. "Would this work?" I wondered.
@@ -11588,7 +11592,7 @@ Storytelling for User experience by Whitney Quesenbery & Kevin Brooks
 rosenfeld Media, 2010; version 1.0
 It fell to me to make a poster advertising the
 event. Posters would be hung all over campus
-to help ensure a good turnout--but what to
+to help ensure a good turnout, but what to
 say? Come see the storyteller? No, not enough.
 Black man scheduled to change the world on
 December 11th at 4:30 p.m.? No, might give
@@ -12772,7 +12776,7 @@ book, that is, putting the idea in one's mind and
 keeping it there through all the ups and downs
 of the process, fighting to hold it there against
 all of life's competing attention attractors, is
-more than just hard--it's somewhat miraculous.
+more than just hard, it's somewhat miraculous.
 Fortunately, miracles happen with help.
 I want to thank the storytelling community for
 their talent and support, and all those people
@@ -12810,7 +12814,7 @@ lighting designer. Like every other element
 of the production, lighting has to help tell
 the story. The scenery, lighting, costumes,
 direction, and acting all have to work
-together--tell the same story. She learned a lot
+together, tell the same story. She learned a lot
 about the craft of storytelling from watching
 hours of rehearsals.
 about the authors
@@ -12834,7 +12838,7 @@ John Pruitt and Tamara Adlin. She's also proud
 that her chapter, "Dimensions of Usability," in
 Content and Complexity turns up on so many
 course reading lists.
-You can find her online at www.WQusability.com
+You can find her online at
 and on Twitter @whitneyq.
 about the authors
 Kevin Brooks
@@ -12888,9 +12892,9 @@ Communications from Drexel University and
 an MA in Documentary Film from Stanford
 University. Kevin has several published papers
 on storytelling and interactive story design.
-You can find him online at http://alumni.media.
+You can find him online at
 mit.edu/~brooks and read his creative nonfiction
-at http://wordsaboutwater.blogspot.com.
+at
 How they got together to write
 this book
 Kevin and Whitney met at the 2006 Usability
@@ -12907,7 +12911,7 @@ about the authors
 and performance storytelling background
 together with Whitney's emphasis on user
 research and using stories to connect to the
-"user" in UX, and ... you can read the results
+"user" in UX, and... you can read the results
 for yourself.
 about the authors
 contriBUtorS

@@ -1,8 +1,7 @@
 This eBook is for the use of anyone anywhere in the United States and
 most other parts of the world at no cost and with almost no restrictions
 whatsoever. You may copy it, give it away or re-use it under the terms
-of the Project Gutenberg License included with this eBook or online
-at www.gutenberg.org. If you are not located in the United States,
+at If you are not located in the United States,
 you will have to check the laws of the country where you are located
 before using this eBook.
 
@@ -16,15 +15,13 @@ Most recently updated: October 23, 2024
 
 Language: English
 
-Other information and formats: www.gutenberg.org/ebooks/42317
+Other information and formats:
 
 Credits: Produced by Chris Curnow, Mark Young and the Online
-Distributed Proofreading Team at http://www.pgdp.net (This
+Distributed Proofreading Team at (This
 file was produced from images generously made available
 by The Internet Archive)
 
-
-*** START OF THE PROJECT GUTENBERG EBOOK INDUSTRIAL ARTS DESIGN ***
 
 [Illustration: Firing the Kiln
 
@@ -157,7 +154,7 @@ upon some whim or fancy, the popular fashion of the times, or a desire
 to possess a duplicate of something he has seen. As a consumer with
 purchasing power, he should have the ability to _analyze intelligently_
 the contents of catalogs and store windows with the thought of securing
-the best in industrial art--something that may be accepted as standard
+the best in industrial art, something that may be accepted as standard
 one hundred years from now.
 
 It is, therefore, the intention to present design of industrial
@@ -227,7 +224,7 @@ utilitarian objects are seldom carried past this stage of development.
 
 PLATE 2]
 
-Plate 2 indicates the next logical division--Contour Enrichment--or the
+Plate 2 indicates the next logical division, Contour Enrichment, or the
 period of the enrichment of the structural outline or contour. The
 bounding lines, or contours, of the structure may be enriched in many
 ways, as, for example, curving certain portions to soften the severity
@@ -601,7 +598,7 @@ divisions or spaces, regardless of the complexity of the project.
 
 Rule 2a. _If the primary mass is divided into two horizontal divisions,
 the dominance should be either in the upper or the lower section._ Plate
-7 shows this division of the primary mass--the simplest division of the
+7 shows this division of the primary mass, the simplest division of the
 space. A space divided just half way from top to bottom would be
 monotonous and expressive of the ratio of one to one. This arrangement
 as we have already discovered in the second chapter is not conducive to
@@ -1333,7 +1330,7 @@ classed as an appendage. This will explain the need of a curve at the
 junction points and the feature of the decorative twists in Figure 49.
 Both designs may be analyzed into three horizontal divisions.
 
-[Illustration: EXAMPLES OF APPENDAGES IN CLASS 3. METAL ... SEE
+[Illustration: EXAMPLES OF APPENDAGES IN CLASS 3. METAL... SEE
 
 PLATE 18]
 
@@ -1778,7 +1775,7 @@ that will not destroy the unity of the project.
 
 (_g_) Construct the project.
 
-_Note_.--If the designer is not properly equipped to prepare
+_Note_., If the designer is not properly equipped to prepare
 his own mouldings, he should consult moulding catalogs or the
 stock of some local lumber company.
 
@@ -1829,7 +1826,7 @@ In the medium we are now about to consider there is a tendency for the
 enthusiastic beginner to over-elaborate the outline into meaningless
 forms. This possibly is due to the ease with which clay is manipulated.
 It would be well then to ask two questions before starting with the work
-of enriching the simple structure. First, why should it be enriched--is
+of enriching the simple structure. First, why should it be enriched, is
 there a positive gain by so doing? Second, (if the decision is favorable
 to enrichment) where should it be enriched? Let us co-ordinate the parts
 to assist in this process.
@@ -2085,7 +2082,7 @@ likewise dictated by the laws of beauty. The transition from one plane
 surface to another is assisted by a rounded edge, as the eye takes
 kindly to the softened play of light and shade.
 
-This gives us the simplest form of enrichment--the beveled, chamfered,
+This gives us the simplest form of enrichment, the beveled, chamfered,
 or rounded edge, Figures 143 and 144, Plate 27. The rim of a thin
 18-gauge plate is likewise improved and strengthened by lapping the edge
 as shown in Figure 145, giving the rounded effect shown in Figure 144.
@@ -2507,7 +2504,7 @@ as a result, should be discarded.
 
 Carving is difficult for the average beginner in wood working design,
 therefore merely the simplest forms of the craft are suggested as
-advisable. Figure 205a. If an elaborate design is desired (Figure 205c),
+advisable. Figure 205a. If an elaborate design is desired,
 it should be first drawn in outline and finally modeled in relief by
 Plastelene. This model is then an effective guide for the carver,
 supplementing the original outline drawing.
@@ -2708,7 +2705,7 @@ This proportion gives a full and rich effect and may be adopted in most
 instances as satisfactory.
 
 
-PLATE 35.--Instruction Sheet]
+PLATE 35., Instruction Sheet]
 
 
 When a border is used to parallel a rectangle it is customary to
@@ -2812,7 +2809,7 @@ wood and base it upon a vertical inceptive axis. Treat as in A,
 strengthened by a band or border.
 
 
-SURFACE ENRICHMENT OF SMALL PRIMARY MASSES IN WOOD--Continued
+SURFACE ENRICHMENT OF SMALL PRIMARY MASSES IN WOOD, Continued
 
 
 Chapter IX dealt with methods of developing continuous or repeating
@@ -3183,7 +3180,7 @@ the geometric center is balanced by a similar mass on the other side.
 Indeed, in Figure 244 this may be carried even to the point of
 duplicating in reverse order the outside panels of the Triptych.
 
-[Illustration: RULES 7D TO 7E--ENCLOSED SURFACE ENRICHMENT WITH
+[Illustration: RULES 7D TO 7E, ENCLOSED SURFACE ENRICHMENT WITH
 
 PLATE 40]
 
@@ -3875,7 +3872,7 @@ forming an
 [Illustration: APPLIED AND CONSTRUCTIVE DESIGN
 
 
-PLATE 51.--Instruction Sheet]
+PLATE 51., Instruction Sheet]
 
 [Sidenote: Marginal Enrichment]
 
@@ -4169,7 +4166,7 @@ PLATE 52]
 [Sidenote: Piercing]
 
 Bridges of metal should be left to support firmly all portions of the
-design. Test this by careful study of the design. Rendering--shade all
+design. Test this by careful study of the design. Rendering, shade all
 pierced portions of the design in solid black. Slightly tint portions of
 the design passing under other parts. Illustration, Figure 336.
 
@@ -4182,13 +4179,13 @@ thought to their coherence._
 
 followed by immersion of the article in an acid bath. Allow the
 unprotected portion to be attacked and eaten by the acid to a slight
-depth. Rendering--slightly tint all depressed or etched parts of the
+depth. Rendering, slightly tint all depressed or etched parts of the
 design. Illustration, Figure 339.
 
 [Sidenote: Chasing or Repousséing]
 
 application of the hammer and punches. The work is conducted mainly from
-the top surface. Rendering--stipple all parts of the background not
+the top surface. Rendering, stipple all parts of the background not
 raised by the process. Chasing should seem an integral part of the
 background and not appear stuck upon it. Illustration, Figure 342. Rule
 10k.
@@ -4196,7 +4193,7 @@ background and not appear stuck upon it. Illustration, Figure 342. Rule
 
 into a series of shallow troughs into which the enamel is melted.
 Exercise reserve in the use of enamel. Over-decoration tends to cheapen
-this valuable form of decoration. Rendering--shade the lower and
+this valuable form of decoration. Rendering, shade the lower and
 right-hand sides of all enameled areas to suggest relief. Illustration,
 
 [Illustration: SURFACE ENRICHMENT OF SMALL PRIMARY MASSES IN PRECIOUS
@@ -4214,7 +4211,7 @@ the primary mass._
 
 [Sidenote: Inlaying]
 
-burnishing or fusing the metal into the cavities. Rendering--tint the
+burnishing or fusing the metal into the cavities. Rendering, tint the
 darker metal or, if possible, render in color. Illustration, Figure 348.
 
 [Sidenote: Stone Cutting]
@@ -4222,7 +4219,7 @@ darker metal or, if possible, render in color. Illustration, Figure 348.
 precious stones. Other enrichment is generally subordinated to the stone
 which then becomes the point of concentration. All enrichment should
 lead toward the stone. Small stones may, however, be used to accentuate
-other points of concentration in surface enrichment. Rendering--shade
+other points of concentration in surface enrichment. Rendering, shade
 the lower and right-side of the stone to suggest relief. Pierced
 subordinate enrichment should be shaded in solid black. A concentric
 line should be drawn outside of the contour of the stone to designate
@@ -4244,14 +4241,14 @@ three combined._
 [Sidenote: Building]
 
 surface enrichment to the plane of the metal. These may afterwards be
-carved or chased. Rendering--shade the lower and right-hand lines;
+carved or chased. Rendering, shade the lower and right-hand lines;
 slightly tint the lower planes of the metal. Illustration, Figure 354.
 
 
 surface by means of chisels and gravers. By the use of these tools the
 surface is modeled into planes of light and shade, to which interest
 is added if the unaggressive tool marks are permitted to remain on the
-surface. Rendering--shade the raised and depressed portions to express
+surface. Rendering, shade the raised and depressed portions to express
 the modeling planes. As this is a difficult technical process the
 designer is advised to model the design in plastelene or jewelers' wax
 first. Illustration, Figure 357.
@@ -4271,17 +4268,17 @@ of the metal with a steel planishing hammer. The hammer strokes give an
 interesting texture to the surface which may be varied, from the heavily
 indented to the smooth surface, at the will of the craftsman. The more
 obvious hammer strokes are not to be desired as they bring a tool
-process into too much prominence for good taste. Rendering--print
+process into too much prominence for good taste. Rendering, print
 desired finish on the drawing.
 
 [Sidenote: Frosting]
 
-produce an opaque or "satin" finish. Rendering--similar to planishing.
+produce an opaque or "satin" finish. Rendering, similar to planishing.
 
 [Sidenote: Oxidizing]
 
 chemicals. Potassium sulphite will supply a deep, rich black to silver
-and copper. Rendering--see Planishing.
+and copper. Rendering, see Planishing.
 
 [Sidenote: Design of Pins and Brooches]
 
@@ -4509,7 +4506,7 @@ contour of the primary mass._
 Rule 10m. _Transparent and opaque stones or enamel should not
 be used in the same design._
 
-Postulate.--_The design should conform to the limitations and
+Postulate., _The design should conform to the limitations and
 requirements of tools, processes, and materials, and should be
 durable and suitable for service._
 
@@ -5069,9 +5066,9 @@ various hues.
 
 [Sidenote: Approximate Related Standard Hues]
 
---------------+-----------------------------------+------------+-------
+,,,, +,,,,,,,,, -+,,, +,, -
 HUES | PIGMENTS | VALUES |SYMBOLS
---------------+-----------------------------------+------------+-------
+,,,, +,,,,,,,,, -+,,, +,, -
 Red | Pure crimson madder | High dark | R-HD
 Orange | Crimson madder and vermilion | Middle | OR-M
 Orange | Vermilion and light chrome yellow | Low light | O-LL
@@ -5085,7 +5082,7 @@ Blue | Pure cobalt blue | High dark | B-HD
 Blue violet | Ultramarine and crimson madder | Dark | BV-D
 Violet | Ultramarine and crimson madder | Low dark | V-LD
 Red violet | Ultramarine and crimson madder | Dark | RV-D
---------------+-----------------------------------+------------+-------
+,,,, +,,,,,,,,, -+,,, +,, -
 
 [Sidenote: Locating Standard Hues]
 
@@ -6581,7 +6578,7 @@ PLATE 77]
 
 PLATE 78]
 
-[Illustration: FIGURE 470.--Inceptive Axes. Partial Illustration of the
+[Illustration: FIGURE 470., Inceptive Axes. Partial Illustration of the
 Metal Course]
 
 [Illustration: APPLIED ARTS: CLAY. POTTERY
@@ -7162,13 +7159,7 @@ Although referred to on page 75, no illustration is captioned as
 "Plate 23" in the original text.
 
 
-End of Project Gutenberg's Industrial Arts Design, by William H. Varnum
-
-
-*** END OF THE PROJECT GUTENBERG EBOOK INDUSTRIAL ARTS DESIGN ***
-
-
-Updated editions will replace the previous one--the old editions will
+Updated editions will replace the previous one, the old editions will
 be renamed.
 
 Creating the works from print editions not protected by U.S. copyright
@@ -7177,69 +7168,47 @@ so the Foundation (and you!) can copy and distribute it in the United
 States without permission and without paying copyright
 royalties. Special rules, set forth in the General Terms of Use part
 of this license, apply to copying and distributing Project
-Gutenberg™ electronic works to protect the PROJECT GUTENBERG™
-concept and trademark. Project Gutenberg is a registered trademark,
 and may not be used if you charge for an eBook, except by following
 the terms of the trademark license, including paying royalties for use
-of the Project Gutenberg trademark. If you do not charge anything for
 copies of this eBook, complying with the trademark license is very
 easy. You may use this eBook for nearly any purpose such as creation
 of derivative works, reports, performances and research. Project
-Gutenberg eBooks may be modified and printed and given away--you may
+Gutenberg eBooks may be modified and printed and given away, you may
 do practically ANYTHING in the United States with eBooks not protected
 by U.S. copyright law. Redistribution is subject to the trademark
 license, especially commercial redistribution.
 
 
-THE FULL PROJECT GUTENBERG™ LICENSE
-
-
-To protect the Project Gutenberg™ mission of promoting the free
 distribution of electronic works, by using or distributing this work
 (or any other work associated in any way with the phrase "Project
 Gutenberg"), you agree to comply with all the terms of the Full
-Project Gutenberg License available with this file or online at
-www.gutenberg.org/license.
 
-Section 1. General Terms of Use and Redistributing Project Gutenberg
+
 electronic works
 
-1.A. By reading or using any part of this Project Gutenberg
 electronic work, you indicate that you have read, understand, agree to
 and accept all the terms of this license and intellectual property
 (trademark/copyright) agreement. If you do not agree to abide by all
 the terms of this agreement, you must cease using and return or
-destroy all copies of Project Gutenberg electronic works in your
 possession. If you paid a fee for obtaining a copy of or access to a
-Project Gutenberg electronic work and you do not agree to be bound
 by the terms of this agreement, you may obtain a refund from the person
 or entity to whom you paid the fee as set forth in paragraph 1.E.8.
 
-1.B. "Project Gutenberg" is a registered trademark. It may only be
 used on or associated in any way with an electronic work by people who
 agree to be bound by the terms of this agreement. There are a few
-things that you can do with most Project Gutenberg electronic works
 even without complying with the full terms of this agreement. See
 paragraph 1.C below. There are a lot of things you can do with Project
 Gutenberg electronic works if you follow the terms of this
-agreement and help preserve free future access to Project Gutenberg
 electronic works. See paragraph 1.E below.
 
-1.C. The Project Gutenberg Literary Archive Foundation ("the
 Foundation" or PGLAF), owns a compilation copyright in the collection
-of Project Gutenberg electronic works. Nearly all the individual
 works in the collection are in the public domain in the United
 States. If an individual work is unprotected by copyright law in the
 United States and you are located in the United States, we do not
 claim a right to prevent you from copying, distributing, performing,
 displaying or creating derivative works based on the work as long as
-all references to Project Gutenberg are removed. Of course, we hope
-that you will support the Project Gutenberg mission of promoting
-free access to electronic works by freely sharing Project Gutenberg
 works in compliance with the terms of this agreement for keeping the
-Project Gutenberg name associated with the work. You can easily
 comply with the terms of this agreement by keeping this work in the
-same format with its attached full Project Gutenberg License when
 you share it without charge with others.
 
 1.D. The copyright laws of the place where you are located also govern
@@ -7248,28 +7217,20 @@ in a constant state of change. If you are outside the United States,
 check the laws of your country in addition to the terms of this
 agreement before downloading, copying, displaying, performing,
 distributing or creating derivative works based on this work or any
-other Project Gutenberg work. The Foundation makes no
 representations concerning the copyright status of any work in any
 country other than the United States.
 
-1.E. Unless you have removed all references to Project Gutenberg:
 
 1.E.1. The following sentence, with active links to, or other
-immediate access to, the full Project Gutenberg License must appear
-prominently whenever any copy of a Project Gutenberg work (any work
-on which the phrase "Project Gutenberg" appears, or with which the
-phrase "Project Gutenberg" is associated) is accessed, displayed,
 performed, viewed, copied or distributed:
 
 This eBook is for the use of anyone anywhere in the United States and most
 other parts of the world at no cost and with almost no restrictions
 whatsoever. You may copy it, give it away or re-use it under the terms
-of the Project Gutenberg™ License included with this eBook or online
-at www.gutenberg.org. If you
+at If you
 are not located in the United States, you will have to check the laws
 of the country where you are located before using this eBook.
 
-1.E.2. If an individual Project Gutenberg electronic work is
 derived from texts not protected by U.S. copyright law (does not
 contain a notice indicating that it is posted with permission of the
 copyright holder), the work can be copied and distributed to anyone in
@@ -7277,20 +7238,15 @@ the United States without paying any fees or charges. If you are
 redistributing or providing access to a work with the phrase "Project
 Gutenberg" associated with or appearing on the work, you must comply
 either with the requirements of paragraphs 1.E.1 through 1.E.7 or
-obtain permission for the use of the work and the Project Gutenberg
 trademark as set forth in paragraphs 1.E.8 or 1.E.9.
 
-1.E.3. If an individual Project Gutenberg electronic work is posted
 with the permission of the copyright holder, your use and distribution
 must comply with both paragraphs 1.E.1 through 1.E.7 and any
 additional terms imposed by the copyright holder. Additional terms
-will be linked to the Project Gutenberg License for all works
 posted with the permission of the copyright holder found at the
 beginning of this work.
 
-1.E.4. Do not unlink or detach or remove the full Project Gutenberg
 License terms from this work, or any files containing a part of this
-work or any other work associated with Project Gutenberg.
 
 1.E.5. Do not copy, display, perform, distribute or redistribute this
 electronic work, or any part of this electronic work, without
@@ -7301,55 +7257,44 @@ Gutenberg License.
 1.E.6. You may convert to and distribute this work in any binary,
 compressed, marked up, nonproprietary or proprietary form, including
 any word processing or hypertext form. However, if you provide access
-to or distribute copies of a Project Gutenberg work in a format
 other than "Plain Vanilla ASCII" or other format used in the official
-version posted on the official Project Gutenberg website
-(www.gutenberg.org), you must, at no additional cost, fee or expense
+( you must, at no additional cost, fee or expense
 to the user, provide a copy, a means of exporting a copy, or a means
 of obtaining a copy upon request, of the work in its original "Plain
 Vanilla ASCII" or other form. Any alternate format must include the
-full Project Gutenberg License as specified in paragraph 1.E.1.
 
 1.E.7. Do not charge a fee for access to, viewing, displaying,
-performing, copying or distributing any Project Gutenberg works
 unless you comply with paragraph 1.E.8 or 1.E.9.
 
 1.E.8. You may charge a reasonable fee for copies of or providing
-access to or distributing Project Gutenberg electronic works
 provided that:
 
-You pay a royalty fee of 20% of the gross profits you derive from the use of Project Gutenberg works calculated using the method you already use to calculate your applicable taxes. The fee is owed to the owner of the Project Gutenberg trademark, but he has agreed to donate royalties under this paragraph to the Project
+You pay a royalty fee of 20% of the gross profits you derive from you already use to calculate your applicable taxes. The fee is owed agreed to donate royalties under this paragraph to the Project
 Gutenberg Literary Archive Foundation. Royalty payments must be paid
 within 60 days following each date on which you prepare (or are
 legally required to prepare) your periodic tax returns. Royalty
 payments should be clearly marked as such and sent to the Project
 Gutenberg Literary Archive Foundation at the address specified in
-Section 4, "Information about donations to the Project Gutenberg
 Literary Archive Foundation."
 
-You provide a full refund of any money paid by a user who notifies you in writing (or by e-mail) within 30 days of receipt that s/he does not agree to the terms of the full Project Gutenberg™
+You provide a full refund of any money paid by a user who notifies you in writing (or by e-mail) within 30 days of receipt that s/he
 License. You must require such a user to return or destroy all
 copies of the works possessed in a physical medium and discontinue
-all use of and all access to other copies of Project Gutenberg™
 works.
 
 You provide, in accordance with paragraph 1.F.3, a full refund of any money paid for a work or a replacement copy, if a defect in the electronic work is discovered and reported to you within 90 days of receipt of the work.
 
-You comply with all other terms of this agreement for free distribution of Project Gutenberg™ works.
+You comply with all other terms of this agreement for free
 
 
 1.E.9. If you wish to charge a fee or distribute a Project
 Gutenberg™ electronic work or group of works on different terms than
 are set forth in this agreement, you must obtain permission in writing
-from the Project Gutenberg Literary Archive Foundation, the manager of
-the Project Gutenberg™ trademark. Contact the Foundation as set
 forth in Section 3 below.
 
 
-1.F.1. Project Gutenberg volunteers and employees expend considerable
 effort to identify, do copyright research on, transcribe and proofread
 works not protected by U.S. copyright law in creating the Project
-Gutenberg™ collection. Despite these efforts, Project Gutenberg™
 electronic works, and the medium on which they may be stored, may
 contain "Defects," such as, but not limited to, incomplete, inaccurate
 or corrupt data, transcription errors, a copyright or other
@@ -7392,53 +7337,38 @@ remaining provisions.
 
 1.F.6. INDEMNITY - You agree to indemnify and hold the Foundation, the
 trademark owner, any agent or employee of the Foundation, anyone
-providing copies of Project Gutenberg™ electronic works in
 accordance with this agreement, and any volunteers associated with the
-production, promotion and distribution of Project Gutenberg™
 electronic works, harmless from all liability, costs and expenses,
 including legal fees, that arise directly or indirectly from any of
 the following which you do or cause to occur: (a) distribution of this
-or any Project Gutenberg work, (b) alteration, modification, or
-additions or deletions to any Project Gutenberg work, and (c) any
 Defect you cause.
 
-Section 2. Information about the Mission of Project Gutenberg
 
-Project Gutenberg is synonymous with the free distribution of
 electronic works in formats readable by the widest variety of
 computers including obsolete, old, middle-aged and new computers. It
 exists because of the efforts of hundreds of volunteers and donations
 from people in all walks of life.
 
 Volunteers and financial support to provide volunteers with the
-assistance they need are critical to reaching Project Gutenberg's
-goals and ensuring that the Project Gutenberg collection will
 remain freely available for generations to come. In 2001, the Project
 Gutenberg Literary Archive Foundation was created to provide a secure
-and permanent future for Project Gutenberg and future
-generations. To learn more about the Project Gutenberg Literary
 Archive Foundation and how your efforts and donations can help, see
-Sections 3 and 4 and the Foundation information page at www.gutenberg.org.
+Sections 3 and 4 and the Foundation information page at
 
-Section 3. Information about the Project Gutenberg Literary Archive Foundation
 
-The Project Gutenberg Literary Archive Foundation is a non-profit
 501(c)(3) educational corporation organized under the laws of the
 state of Mississippi and granted tax exempt status by the Internal
 Revenue Service. The Foundation's EIN or federal tax identification
-number is 64-6221541. Contributions to the Project Gutenberg Literary
 Archive Foundation are tax deductible to the full extent permitted by
 U.S. federal laws and your state's laws.
 
 The Foundation's business office is located at 41 Watchung Plaza #516,
 Montclair NJ 07042, USA, +1 (862) 621-9288. Email contact links and up
 to date contact information can be found at the Foundation's website
-and official page at www.gutenberg.org/contact
+and official page at
 
-Section 4. Information about Donations to the Project Gutenberg
 Literary Archive Foundation
 
-Project Gutenberg™ depends upon and cannot survive without widespread
 public support and donations to carry out its mission of
 increasing the number of public domain and licensed works that can be
 freely distributed in machine-readable form accessible by the widest
@@ -7453,7 +7383,7 @@ considerable effort, much paperwork and many fees to meet and keep up
 with these requirements. We do not solicit donations in locations
 where we have not received written confirmation of compliance. To SEND
 DONATIONS or determine the status of compliance for any particular state
-visit www.gutenberg.org/donate.
+visit
 
 While we cannot and do not solicit contributions from states where we
 have not met the solicitation requirements, we know of no prohibition
@@ -7464,29 +7394,23 @@ International donations are gratefully accepted, but we cannot make
 any statements concerning tax treatment of donations received from
 outside the United States. U.S. laws alone swamp our small staff.
 
-Please check the Project Gutenberg web pages for current donation
 methods and addresses. Donations are accepted in a number of other
 ways including checks, online payments and credit card donations. To
-donate, please visit: www.gutenberg.org/donate.
+donate, please visit:
 
-Section 5. General Information About Project Gutenberg electronic works
 
 Professor Michael S. Hart was the originator of the Project
 Gutenberg concept of a library of electronic works that could be
 freely shared with anyone. For forty years, he produced and
-distributed Project Gutenberg eBooks with only a loose network of
 volunteer support.
 
-Project Gutenberg eBooks are often created from several printed
 editions, all of which are confirmed as not protected by copyright in
 the U.S. unless a copyright notice is included. Thus, we do not
 necessarily keep eBooks in compliance with any particular paper
 edition.
 
 Most people start at our website which has the main PG search
-facility: www.gutenberg.org.
+facility:
 
-This website includes information about Project Gutenberg,
-including how to make donations to the Project Gutenberg Literary
 Archive Foundation, how to help produce our new eBooks, and how to
 subscribe to our email newsletter to hear about new eBooks.

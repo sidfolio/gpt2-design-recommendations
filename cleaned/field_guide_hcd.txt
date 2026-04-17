@@ -4,13 +4,13 @@ By IDEO.org
 This work is licensed under the creative commons
 attribution, noncommercial, no derivatives 3.0
 unported license.
-Attribution -- You must attribute the work in the
+Attribution, You must attribute the work in the
 manner specified by the author or licensor (but not
 in any way that suggests that they endorse you or
 your use of the work).
-Noncommerical -- You may not use this work for
+Noncommerical, You may not use this work for
 commercial purposes.
-NoDerivatives -- If you remix, transform, or build
+NoDerivatives, If you remix, transform, or build
 upon the material, you may not distribute the
 modified material.
 Printed in Canada
@@ -111,7 +111,7 @@ Field Guide, you're now armed with the tools needed to bring that
 belief to life.
 Adopt the Mindsets
 Human-centered designers are unlike other
-problem solvers--we tinker and test, we fail
+problem solvers, we tinker and test, we fail
 early and often, and we spend a surprising
 amount of time not knowing the answer to the
 challenge at hand. And yet, we forge ahead.
@@ -198,7 +198,7 @@ Trust the Process Even if
 It Feels Uncomfortable
 Human-centered design is a unique approach
 to problem solving, one that can occasionally
-feel more like madness than method--but
+feel more like madness than method, but
 you rarely get to new and innovative solutions
 if you always know precisely where you're
 going. The process is designed to get you to
@@ -247,7 +247,7 @@ Introduction
 Introduction
 The Field Guide to Human-Centered Design
 Creative Confidence
---David Kelley, Founder, IDEO
+, David Kelley, Founder, IDEO
 Anyone can approach the world like a designer.
 Often all it takes to unlock that potential as
 a dynamic problem solver is a bit of creative
@@ -277,6 +277,7 @@ find yourself in the mindset that you are a wildly
 creative person.
 Mindsets
 Make It
+, Krista Donaldson, CEO, D-Rev
 As human-centered designers, we make because
 we believe in the power of tangibility. And we know
 that making an idea real reveals so much that mere
@@ -310,7 +311,7 @@ candid, actionable feedback from people, we
 won't know how to push our ideas forward.
 The Field Guide to Human-Centered Design
 Learn from Failure
---Tim Brown, CEO, IDEO
+, Tim Brown, CEO, IDEO
 Thomas Edison put it well when he said, "I have
 not failed. I've just found 10,000 ways that won't
 work." And for human-centered designers, sorting
@@ -344,7 +345,7 @@ solvers actually close themselves off from a real
 chance to innovate.
 Mindsets
 Empathy
---Emi Kolawole, Editor-in-Residence,
+, Emi Kolawole, Editor-in-Residence,
 Stanford University d.school
 Empathy is the capacity to step into other people's
 shoes, to understand their lives, and start to
@@ -373,7 +374,7 @@ opportunities to improve it, through a new and
 powerful lens.
 The Field Guide to Human-Centered Design
 Embrace Ambiguity
---Patrice Martin, Co-Lead and Creative Director,
+, Patrice Martin, Co-Lead and Creative Director,
 IDEO.org
 a generative process, and because we work so
 collaboratively, it's easy to discard bad ideas, hold
@@ -409,13 +410,13 @@ than we have to because we know that we'll have
 more. Because human-centered design is such
 Mindsets
 Optimism
---John Bielenberg, Founder, Future Partners
+, John Bielenberg, Founder, Future Partners
 Human-centered designers are persistently
 focused on what could be, not the countless
 obstacles that may get in the way. Constraints are
 inevitable, and often they push designers toward
 unexpected solutions. But it's our core animating
-belief--that every problem is solvable--that shows
+belief, that every problem is solvable, that shows
 just how deeply optimistic human-centered
 designers are.
 We believe that design is inherently optimistic.
@@ -435,7 +436,7 @@ energy and drive that you need to navigate the
 thorniest problems.
 The Field Guide to Human-Centered Design
 Iterate, Iterate, Iterate
---Gaby Brink, Founder, Tomorrow Partners
+, Gaby Brink, Founder, Tomorrow Partners
 At base, we iterate because we know that we won't
 get it right the first time. Or even the second.
 Iteration allows us the opportunity to explore, to
@@ -614,8 +615,8 @@ Human-centered design works best with cross-disciplinary teams. You could
 put three business designers to work on a new social enterprise, but if you
 throw a graphic designer, a journalist, or an industrial designer into the mix,
 you're going to bring new modes of thinking to your team. It's smart to have
-a hunch about what kind of talent your team will need--if you're designing a
-social enterprise, a business designer is probably a good bet--but you won't get
+a hunch about what kind of talent your team will need, if you're designing a
+social enterprise, a business designer is probably a good bet, but you won't get
 unexpected solutions with an expected team.
 60 minutes
 Hard
@@ -627,7 +628,7 @@ availability, and when your project should start and end.
 Look at the core members of your team and determine what they're
 good at and what they're not so good at.
 Is there a clear technical capability that you'll need but don't
-currently have--maybe a mechanical engineer, a graphic designer, a
+currently have, maybe a mechanical engineer, a graphic designer, a
 skilled writer? Remember that you can always add a team member for
 a shorter period of time when their skills are most important.
 Methods: Inspiration Phase
@@ -647,11 +648,11 @@ really need to hear from?
 Be sensitive to gender when making your Interview plan. Some
 communities may not be comfortable with men interviewing women. Or if
 you're working on a touchy topic, like open defecation, make sure that you
-understand social dynamics before you begin your Interviews (p. 39).
-Group Interviews (p. 42) can be a highly useful tool and also help
+understand social dynamics before you begin your Interviews.
+Group Interviews can be a highly useful tool and also help
 you identify who you might like to speak more with in an individual
 Interview.
-Refer to Extremes and Mainstreams (p. 49) to make sure that you're
+Refer to Extremes and Mainstreams to make sure that you're
 talking to a broad spectrum of people.
 30-60 minutes
 Moderate
@@ -679,7 +680,7 @@ possible will help you ask great questions.
 Take a look at other solutions in your area. Which ones worked? Which
 ones didn't? Are there any that feel similar to what you might design? Any
 solutions that have inspired you to make one of your own?
-Because Interviews (p. 39) can be highly subjective, use your Secondary
+Because Interviews can be highly subjective, use your Secondary
 Research to get the facts and figures you'll need to understand the
 context of your challenge.
 1-2 days
@@ -788,7 +789,7 @@ You can come to a quick understanding of a
 community's life, dynamics, and needs by conducting
 a Group Interview.
 Though a Group Interview may not offer the depth of an individual
-Interview (p. 39) in someone's home, it can give you a compelling look at
+Interview in someone's home, it can give you a compelling look at
 how a larger set of the people you're designing for operates. The best Group
 Interviews seek to hear everyone's voice, get diverse opinions, and are
 strategic about group makeup. For example, an all-female group might give
@@ -808,7 +809,7 @@ Come prepared with a strategy to engage the quieter members of the
 group. This can mean asking them questions directly or finding ways to
 make the more vocal members of the group recede for a moment.
 Group Interviews are a great setting to identify who you might want to go
-deeper with in a Co-Creation Session (p. 109).
+deeper with in a Co-Creation Session.
 90-120 minutes
 Moderate
 Pens, paper, camera
@@ -826,7 +827,7 @@ and innovations.
 Though the crux of the Inspiration phase is talking with the people you're
 designing for, you can gain valuable perspective by talking to experts. Experts
 can often give you a systems-level view of your project area, tell you about
-recent innovations--successes and failures--and offer the perspectives of
+recent innovations, successes and failures, and offer the perspectives of
 organizations like banks, governments, or NGOs. You might also look to
 experts for specific technical advice.
 Determine what kind of expert you need. If you're working in
@@ -986,7 +987,7 @@ Extremes and Mainstreams
 Designing a solution that will work for everyone means
 talking to both extreme users and those squarely in
 the middle of your target audience.
-When recruiting people to Interview (p. 39), go after both the big broad
+When recruiting people to Interview, go after both the big broad
 mainstream and those on either extreme of the spectrum. An idea that suits
 an extreme user will nearly certainly work for the majority of others. And
 without understanding what people on the far reaches of your solution need,
@@ -1042,8 +1043,8 @@ understanding is to talk to them in person, where they live, work, and lead
 their lives. Once you're in-context, there are lots of ways to observe the people
 you're designing for. Spend a day shadowing them, have them walk you
 through how they make decisions, play fly on the wall and observe them as
-they cook, socialize, visit the doctor--whatever is relevant to your challenge.
-As you Create a Project Plan (p. 34), budget enough time and money
+they cook, socialize, visit the doctor, whatever is relevant to your challenge.
+As you Create a Project Plan, budget enough time and money
 to send team members into the field to spend time with the people
 you're designing for. Try to organize a homestay if possible.
 Once you're there, observe as much as you can. It's crucial to record
@@ -1221,9 +1222,9 @@ own attitudes and hopes, you'll learn more than you ever could on your own.
 There are a number of ways you can get a person you're designing
 for to observe and document her peers and community. Start by
 determining how you want to learn. It could be through Interviews
-(p. 39), photos, Collages (p. 61), Card Sorts (p. 57), etc.
-Outfit the person you're designing for with what she'll need--a camera
-perhaps, art supplies, a notebook pen--and take her through the
+, photos, Collages, Card Sorts, etc.
+Outfit the person you're designing for with what she'll need, a camera
+perhaps, art supplies, a notebook pen, and take her through the
 observation and reporting process.
 Offer support throughout the observation and reporting process.
 Make certain that she knows that there is no right answer and that
@@ -1289,7 +1290,7 @@ words, and magazines and told the participants
 simply to create something.
 Going into this process, the team assumed that its
 audience would want to see medical imagery like
-doctors, clinics, and medications--images that
+doctors, clinics, and medications, images that
 spoke to the credibly of the service. What surprised
 them, however, was that community health was far
 more nuanced in the minds of this group. People
@@ -1334,7 +1335,7 @@ Taking a Guided Tour through the home or workplace
 of the person you're designing for can reveal their
 habits and values.
 A Guided Tour is a great method to employ when you're in the field. Immersion
-(p. 52) is one of the primary ways we learn about the people we're designing
+is one of the primary ways we learn about the people we're designing
 for at IDEO.org. Having one of them give you a Guided Tour of their home,
 workplace, or daily activities will reveal not just the physical details of the
 person's life, but the routines and habits that animate it.
@@ -1376,7 +1377,7 @@ dedicated to a certain crop?
 The person you're designing for may feel intimidated or that she's not a
 good artist. Help her over that fear. Or be the one to draw first so that she
 doesn't feel embarrassed.
-You can use the drawings as Conversation Starters (p. 45). This Method
+You can use the drawings as Conversation Starters. This Method
 can get you to a deeper understanding of the person you're designing for
 so investigate what they've drawn.
 30 minutes
@@ -1393,9 +1394,9 @@ Kik, Snapchat, and others to fully grasp how these
 teens use their phones and to help inform how they
 might prototype their designs.
 By immersing themselves in the Moneythink
-students' lives--both physical and digital--the
+students' lives, both physical and digital, the
 team came to key insights. They noticed that
-money for these teens was highly social--it came
+money for these teens was highly social, it came
 in on birthdays, for example, and flowed out while
 in the company of friends. The team realized
 that by adding a social component to the app (a la
@@ -1436,7 +1437,7 @@ By organizing and visualizing how a person or family
 spends money, you'll see how it comes in, goes out,
 and opportunities for more efficiency in the system.
 A Resource Flow is an exercise you can try while you're conducting an
-Interview (p. 39). It consists of listing--or better, drawing--every asset that
+Interview. It consists of listing, or better, drawing, every asset that
 comes into a household and how those assets are spent. Remember that
 assets aren't always money, so be sure to include livestock, seeds, labor, and
 the like. Likewise, not every payment is perceived as such. Obligatory giving,
@@ -1483,7 +1484,7 @@ financial awareness and decision making of local
 farmers and their families through an exercise
 called Resource Flow. In this exercise, they learned
 what revenues a typical farmer would see and
-then what their costs looked like--from both
+then what their costs looked like, from both
 seasonal farming inputs, such as seeds or animal
 feed, to monthly household costs, like school fees.
 Sometimes the full picture went well beyond just
@@ -1642,7 +1643,7 @@ Cluster the Post-its together as you put them on the wall or on a board so
 that you have a record of your discussion.
 When it's not your turn, pay close attention. Feel free to ask questions if
 something isn't clear.
-This process is best done the day of an Interview (p. 39) or after a day in
+This process is best done the day of an Interview or after a day in
 the field. Download while your experiences and perceptions are fresh.
 30 minutes per download
 Moderate
@@ -1718,9 +1719,9 @@ Find Themes
 As you share your learnings with your team, patterns
 and themes are likely to emerge. Here's how to spot
 and make sense of them.
-Once you've had a chance to Download Your Learnings (p. 77) and Share
-Inspiring Stories (p. 78), you're ready to Find Themes. Take a good long
-look across your Interviews (p. 39), Analogous Inspiration (p. 53), and other
+Once you've had a chance to Download Your Learnings and Share
+Inspiring Stories, you're ready to Find Themes. Take a good long
+look across your Interviews, Analogous Inspiration, and other
 learnings. Have any patterns emerged? Is there a compelling insight you
 heard again and again? A consistent problem the people you're designing for
 face? What feels significant? What surprised you? These themes are bound to
@@ -1735,8 +1736,8 @@ themes and then to translate them into opportunities for design.
 Arrange and rearrange the Post-its, discuss, debate, and talk through
 what's emerging. Don't stop until everyone is satisfied that the clusters
 represent rich opportunities for design.
-Identifying these themes will help you Create Frameworks (p. 89) and
-write Design Principles (p. 105).
+Identifying these themes will help you Create Frameworks and
+write Design Principles.
 60-90 minutes
 Moderate
 Your Post-its and boards from
@@ -1751,11 +1752,11 @@ You've heard a lot from a lot of different people, downloaded learnings, and
 identified key themes from your research. The next step in the synthesis
 process is to Create Insight Statements, succinct sentences that will point the
 way forward. Insight statements are incredibly valuable as they'll help you
-frame How Might We (p. 85) questions and give shape and form to subsequent
-Brainstorms (p. 94). It's not always easy to create them, and it will probably
+frame How Might We questions and give shape and form to subsequent
+Brainstorms. It's not always easy to create them, and it will probably
 take some work editing them down to the three to five main insights that will
 help you drive toward solutions.
-Take the themes that you identified in Find Themes (p. 80) and put them
+Take the themes that you identified in Find Themes and put them
 up on a wall or board.
 Now, take one of the themes and rephrase it as a short statement. You're
 not looking for a solution here, merely transforming a theme into what
@@ -1838,8 +1839,8 @@ an idea you had before the project started, or one that cropped up as you've
 been working. Either way, there are lots of ways to test your hunch, and you're
 destined to learn something when you do.
 There are lots of ways to Explore Your Hunch. You could run a quick
-Brainstorm (p. 94). Or build a prototype. Or maybe run your idea past
-someone in an Expert Interview (p. 43).
+Brainstorm. Or build a prototype. Or maybe run your idea past
+someone in an Expert Interview.
 Start by articulating your hunch to your teammates and get their
 feedback. It could be that one of them is thinking along the same lines.
 Next, determine the best way to explore the idea. What do you need to
@@ -1855,7 +1856,7 @@ How Might We
 Translate your insight statements into opportunities
 for design by reframing them as "How Might We"
 questions.
-By Finding Themes (p. 80) and Creating Insight Statements (p. 81), you've
+By Finding Themes and Creating Insight Statements, you've
 identified problem areas that pose challenges to the people you're designing
 for. Now, try reframing your insight statements as How Might We questions
 to turn those challenges into opportunities for design. We use the How Might
@@ -1871,7 +1872,7 @@ several How Might We questions that's great.
 Now take a look at your How Might We question and ask yourself if it
 allows for a variety of solutions. If it doesn't, broaden it. Your How Might
 We should generate a number of possible answers and will become a
-launchpad for your Brainstorms (p. 94).
+launchpad for your Brainstorms.
 Finally, make sure that your How Might We's aren't too broad. It's a tricky
 process but a good How Might We should give you both a narrow enough
 frame to let you know where to start your Brainstorm, but also enough
@@ -1885,7 +1886,7 @@ Design team
 Methods: Ideation Phase
 How Might We
 As you may recall from the example that
-accompanies Create Insight Statements (p. 81),
+accompanies Create Insight Statements,
 manufacturer in Southern India, to make their
 electronic toilet more intuitive, user-friendly,
 and safe.
@@ -1960,7 +1961,7 @@ experiment with a new crop were at the other end.
 At first they broke the smallholder farmers they
 met into seven different categories, but after a bit
 of refinement, they were able to group them in
-only three--Stable Farmers, Transitional Farmers,
+only three, Stable Farmers, Transitional Farmers,
 and Unstable Farmers. The team represented
 this trio of smallholder types with a pyramid, a
 framework and image that swiftly expressed the
@@ -1992,7 +1993,7 @@ our learnings and find clarity in what are often highly complex challenges.
 Frameworks like 2x2s, relational maps, and journey maps help you start to
 visualize patterns, understand the perspectives of the people you're designing
 for, and help you unpack the context you're working in.
-As you Share Inspiring Stories (p. 78), listen for moments when the
+As you Share Inspiring Stories, listen for moments when the
 topic seems to fit into a larger system or feels related to something else
 you heard.
 When patterns start to emerge, draw them. At first they can be simple
@@ -2000,8 +2001,8 @@ frameworks like Venn diagrams or 2x2 matrices. These simple diagrams
 can help you map a few forces at work at once.
 As the systems you hear about become more complex, and you start to
 think about what you might design, your frameworks will too. For example,
-a journey map--which charts the steps from first hearing of your product
-to trying it to recommending it to a friend--might become relevant.
+a journey map, which charts the steps from first hearing of your product
+to trying it to recommending it to a friend, might become relevant.
 Keep refining your frameworks as you move through the Ideation phase
 and feel free to invent new ones. Your frameworks are bound to change,
 and that's OK. Frameworks are only meant to help you visualize your
@@ -2064,8 +2065,8 @@ workers, the team was able to effectively identify
 opportunity areas and brainstorm potential
 healthcare interventions.
 Following dozens of in-depth interviews across
-four countries--Kenya, South Africa, Thailand,
-and the Philippines--the team used 2x2
+four countries, Kenya, South Africa, Thailand,
+and the Philippines, the team used 2x2
 frameworks to help them sort through what they
 heard from people and to identify key insights. For
 instance, by mapping levels of disposable income
@@ -2077,10 +2078,10 @@ could be articulated in segments. Segmentation
 then helped them to better define characteristics
 of the people they were designing for and create
 opportunities for design around each group. This
-particular 2x2 identified the Caretakers--those
+particular 2x2 identified the Caretakers, those
 who have some level of disposable income and go
-out of their way to care for those around them--
-and the Survivors--those who are living day-to-day
+out of their way to care for those around them,
+and the Survivors, those who are living day-to-day
 with little or no support.
 In addition to the example used on the following
 page, the team mapped out a number of variables
@@ -2117,7 +2118,7 @@ of innovative ideas.
 At IDEO.org, we use Brainstorms to tap into a broad body of knowledge
 and creativity. Over the course of your project you should do them not only
 with your design team, but also with partners and the people you're designing
-for. Refer to Brainstorm Rules (p. 95) for the specifics of what makes for a
+for. Refer to Brainstorm Rules for the specifics of what makes for a
 fruitful brainstorm, but remember that the best policy is to promote openness,
 lots of ideas, and creativity over immediate feasibility. Brainstorms work best
 when the group is positive, optimistic, and focused on generating as many
@@ -2140,7 +2141,7 @@ The Field Guide to Human-Centered Design
 Brainstorm Rules
 At IDEO.org we have seven little rules that unlock the
 creative power of a brainstorming session.
-We've all been in Brainstorms (p. 94) that went nowhere. At IDEO.org, the
+We've all been in Brainstorms that went nowhere. At IDEO.org, the
 goal isn't a perfect idea, it's lots of ideas, collaboration, and openness to wild
 solutions. The last thing you want in a Brainstorm is someone who, instead of
 coming up with ideas, only talks about why the ones already mentioned won't
@@ -2181,7 +2182,7 @@ Bundling Ideas takes you from strong individual concepts to solutions of
 substance. Think of it as a game of mix and match, with the end goal of
 putting the best parts of several ideas together to create more complex
 concepts. You've probably noticed that many ideas start to resemble each
-other--which is a good thing. Try different combinations; keep the best
+other, which is a good thing. Try different combinations; keep the best
 parts of some, get rid of the ones that aren't working, and consolidate your
 thinking into a few concepts you can start to share.
 You've got lots of drawings and ideas up on the wall, so now it's time to
@@ -2236,13 +2237,13 @@ Get Visual
 Incorporating drawing, sculpting, and building
 into the Ideation phase can unlock all kinds of
 innovative solutions.
-A typical IDEO.org Brainstorm (p. 94) or synthesis session is a flurry of charts,
+A typical IDEO.org Brainstorm or synthesis session is a flurry of charts,
 drawings, cartoons, and words. Even though some people are naturally more
 visual and will express themselves easily through pictures, everyone can
 benefit from thinking visually. Getting visual makes ideas more tangible,
 and helps clarify your thoughts for your team. Even a super low-resolution
 drawing of an idea will help others understand and build upon it. And don't
-limit your visual thinking to just pictures. Sculpt, build, or Collage (p. 61)--
+limit your visual thinking to just pictures. Sculpt, build, or Collage,
 anything that helps get your ideas out!
 Throughout the entire process
 Easy
@@ -2291,7 +2292,7 @@ Mash-Ups
 What would the Harvard of agricultural extension
 services look like? Mash up two existing brands or
 concepts to explore new ideas.
-Mash-Ups are similar to Analogous Inspiration (p. 53) in that each Method
+Mash-Ups are similar to Analogous Inspiration in that each Method
 relies on isolating the exact quality you're looking to design into your
 solution. For Mash-Ups, however, this is more of a thought exercise, a chance
 to pose bold, even unreasonable questions to speed your thinking. If you're
@@ -2302,7 +2303,7 @@ trick is to layer a real-world example of the quality you need onto your design.
 The first, and hardest, part of Mash-Ups is to isolate the quality that you're
 looking to add to your solution. Is it efficiency, speed, cleanliness, glamour?
 Write it down on a Post-it and put it on the wall.
-Now that you've got the quality you're after, Brainstorm (p. 94) real-world
+Now that you've got the quality you're after, Brainstorm real-world
 examples of businesses, brands, and services that embody that quality.
 Now, layer that brand on top of your challenge and ask your
 Mash-Up question.
@@ -2318,7 +2319,7 @@ Design Principles
 As you build out your ideas, you'll notice that certain
 unifying elements are starting to guide the design.
 Here's how to recognize them.
-Design Principles are the guardrails of your solution--quick, memorable
+Design Principles are the guardrails of your solution, quick, memorable
 recipes that will help keep further iterations consistent. These principles
 describe the most important elements of your solution and give integrity
 and form to what you're designing. Odds are, they will align with the themes
@@ -2327,7 +2328,7 @@ as you design things, so don't be afraid to revise them. Keep them short and
 memorable, like, "Talk like people talk" or "Keep women at the center of the
 business." Lower-level ideas like "The logo is blue" are not Design Principles.
 Look at your most important Post-its and what you came to in Finding
-Themes (p. 80) in particular.
+Themes in particular.
 Consider the core principles underpinning those themes. Frame these
 as positive statements that might tell you how and what to design.
 Remember, Design Principles operate as a group, and it's likely that you'll
@@ -2383,18 +2384,18 @@ Move from a handful of ideas and insights into a
 fully-fledged concept, one that you'll refine and push
 forward.
 So far you've come up with, shared, and even discarded scores of ideas. You
-further refined things as you Bundled Ideas (p. 97) and now it's time to turn
+further refined things as you Bundled Ideas and now it's time to turn
 them into a concept. A concept is more polished and complete than an idea. It's
 more sophisticated, something that you'll want to test with the people you're
 designing for, and it's starting to look like an answer to your design challenge.
 This is the moment where you move from problem to solution and it drives
 everything that comes next.
 Take the ideas that you bundled and put them up on the wall on Post-its.
-Now might be a good time to Create Frameworks (p. 89) out of those
+Now might be a good time to Create Frameworks out of those
 bundled ideas. Start to visualize where your bundles are pointing, but think
 especially hard about making them into a system.
-Don't worry too much about all the details of your solution now--you don't
-need a finely tuned Funding Strategy (p. 145) just yet. The goal is to get a
+Don't worry too much about all the details of your solution now, you don't
+need a finely tuned Funding Strategy just yet. The goal is to get a
 robust, flexible concept that addresses the problem you're trying to solve.
 Keep referring back to your design challenge. Are you answering it? Are
 there elements missing in your solution? What else can you incorporate to
@@ -2425,12 +2426,12 @@ it's a particular demographic like teens or female farmers or people
 without jobs.
 Once you know who you want, arrange a space, get the necessary supplies
 (often pens, Post-its, paper, art supplies), and invite them to join.
-Maximize a Co-Creation Session with Conversation Starters (p. 45), a
-Brainstorm (p. 94), Role Playing (p. 118), Rapid Prototyping (p. 119), or
+Maximize a Co-Creation Session with Conversation Starters, a
+Brainstorm, Role Playing, Rapid Prototyping, or
 other activities to get your group engaged.
 Capture the feedback your group gives you. The goal isn't just to hear
 from people, it's to get them on your team. Make sure that you're treating
-your co-creators as designers, not as Interview (p. 39) subjects.
+your co-creators as designers, not as Interview subjects.
 Methods: Ideation Phase
 Gut Check
 You've been generating a ton of ideas. Here's a chance
@@ -2450,7 +2451,7 @@ patient privacy.
 Now, list all the constraints and barriers that stand in your way. Put them
 on Post-its and display them for everyone to see. Don't feel daunted if the
 list is long. Constraints make for great design!
-This might be a great time to have a quick Brainstorm (p. 94) about how
+This might be a great time to have a quick Brainstorm about how
 to evolve your idea within the constraints you just listed. How can you
 keep the core of your idea but push it so that it remains within your
 capabilities?
@@ -2479,7 +2480,7 @@ Now pick a few questions to answer. If you want to prototype an
 interaction, consider putting on a skit with your team. If you're testing a
 logo, print it out and stick it on a t-shirt to solicit feedback.
 Think through what kind of prototype makes the most sense to answer
-these questions. You might consider holding a Brainstorm (p. 94) now.
+these questions. You might consider holding a Brainstorm now.
 Remember, this process is about learning, not getting it right the first
 time. Better to test a miserable failure and learn from it, rather than take
 ages making a beautiful, highly refined prototype.
@@ -2511,8 +2512,8 @@ use them.
 A hallmark of human-centered design is rapid
 prototyping and iterating on the fly. A project team
 working in Ethiopia on designing a new device
-to plant teff--a grain and staple of Ethiopian
-cuisine--put our process to the test when a
+to plant teff, a grain and staple of Ethiopian
+cuisine, put our process to the test when a
 prototype of their planter came face to face with
 the Ethiopian soil.
 Transporting the planter from San Francisco to
@@ -2569,7 +2570,7 @@ to come up with a loan product that would help
 people get back on their feet and give them access
 to increasing amounts of credit. In addition to
 offering credit, one of the novel elements of the
-loan product--named a PabilinKO loan--was that
+loan product, named a PabilinKO loan, was that
 it would incorporate a fund to pay for a person's
 burial costs.
 A Storyboard was the perfect tool to show how a
@@ -2680,7 +2681,7 @@ you're designing for.
 Decide which of your ideas you want to Role Play and assign the necessary
 roles to your team members.
 Take about 30 minutes to determine the necessary roles, who will play
-them, and what it is that you're looking to test--is it a type of interaction,
+them, and what it is that you're looking to test, is it a type of interaction,
 whether a person will respond to a type of product, the effectiveness of a
 sales pitch?
 Costumes and props can be highly effective tools in bringing your
@@ -2694,20 +2695,20 @@ immediately, and keep on learning.
 For human-centered designers, Rapid Prototyping is an incredibly effective
 way to make ideas tangible, to learn through making, and to quickly get key
 feedback from the people you're designing for. Because prototypes are meant
-only to convey an idea--not to be perfect--you can quickly move through a
+only to convey an idea, not to be perfect, you can quickly move through a
 variety of iterations, building on what you've learned from the people you're
 designing for. Rapid Prototyping means that you're building only enough to
 test your idea, and that you're right back in there making it better once you've
 gotten feedback.
-Once you've Determined What to Prototype (p. 111), it's time to build it.
-You can make any number of prototypes: Storyboards (p. 113), Role Playing
-(p. 118), models, mock-ups. The goal here it to make something tangible
+Once you've Determined What to Prototype, it's time to build it.
+You can make any number of prototypes: Storyboards, Role Playing
+, models, mock-ups. The goal here it to make something tangible
 that conveys the idea you want to test. No need to make it perfect, just
 make it good enough to get the idea across.
 Now take your prototype out and test it with people you're designing for.
 Put it in their hands and ask them what they make of it. Make sure to
-Get Feedback (p. 126).
-Here is where you can Integrate Feedback and Iterate (p. 127). Once
+Get Feedback.
+Here is where you can Integrate Feedback and Iterate. Once
 you've quickly built another prototype you'll do it all over again until it's
 just right.
 120 minutes
@@ -2741,7 +2742,7 @@ business. At the end of the screening, they
 gave out a call center telephone number where
 farmers could call in with questions and talk to
 an agricultural expert. To build this as a rough
-prototype--without building a whole call center--
+prototype, without building a whole call center,
 the team compiled questions that came in over the
 course of a week with call back numbers. Then,
 they hired an agriculturist to come in for just one
@@ -2802,8 +2803,8 @@ in Zambia, an IDEO.org team set out to design
 the brand and business model for a pit latrine
 emptying service.
 To make sure they were leveraging a new vacuum
-truck technology--which allowed for more
-effective and efficient emptying of pit latrines--
+truck technology, which allowed for more
+effective and efficient emptying of pit latrines,
 in a way that best suited the community, the
 designers set to work thinking about what type of
 business and service model should be built around
@@ -2831,17 +2832,17 @@ The Field Guide to Human-Centered Design
 ,
 .
 /
-ff A. - o t -. - -. - / - > -- > -- /. /. Methods: Ideation Phase Get Feedback You've learned and built. Now share what you've made with the people you're designing for and see what they think. Soliciting feedback on your ideas and prototypes is a core element of the Ideation phase, and it helps keep the people you're designing for at the center of your project. It's also a direct path to designing something that those same people will adopt. If the point of a prototype is to test an idea, then collecting feedback from potential users is what pushes things forward.
+ff A. - o t -. - -. - / - >, >, /. /. Methods: Ideation Phase Get Feedback You've learned and built. Now share what you've made with the people you're designing for and see what they think. Soliciting feedback on your ideas and prototypes is a core element of the Ideation phase, and it helps keep the people you're designing for at the center of your project. It's also a direct path to designing something that those same people will adopt. If the point of a prototype is to test an idea, then collecting feedback from potential users is what pushes things forward.
 Now that you've got a prototype to share, get it in front of the people
 you're designing for. There are lots of ways to do it: Reconvene a Group
-Interview (p. 42), intercept people in markets for Interviews (p. 39), do
-another Expert Interview (p. 43) with your prototype, or perhaps run a
-Co-Creation Session (p. 109) designed to elicit feedback.
+Interview, intercept people in markets for Interviews, do
+another Expert Interview with your prototype, or perhaps run a
+Co-Creation Session designed to elicit feedback.
 Capturing honest feedback is crucial. People may praise your prototype to
 be nice, so assure them that this is only a tool by which to learn and that
 you welcome honest, even negative feedback.
 Share with lots of people so that you get a variety of reactions. Refer
-back to Extremes and Mainstreams (p. 49) to make sure you're capturing a
+back to Extremes and Mainstreams to make sure you're capturing a
 cross-section of potential users.
 Write down the feedback you hear and use this opportunity with the
 people you're designing for to ask more questions and push your
@@ -2863,15 +2864,15 @@ think. Integrating their feedback into your work and then coming up with
 another prototype is the best way to refine your idea until it's something that's
 bound to be adopted and embraced.
 Sit with your design team and share the feedback that you collected.
-Use the Share Inspiring Stories (p. 78) or Download Your Learnings (p. 77)
+Use the Share Inspiring Stories or Download Your Learnings
 Methods to share what you learned.
 You'll now probably want to synthesize some of the feedback you got.
-You can Create Frameworks (p. 89) based on what you heard and how it
-applies to your idea. You might also now try a Brainstorm (p. 94) around
+You can Create Frameworks based on what you heard and how it
+applies to your idea. You might also now try a Brainstorm around
 how your idea could change based on your feedback.
 Get tangible and start building the next iteration of your prototype.
 Integrating Feedback and Iterating is closely tied to Rapid Prototyping
-(p. 119). So once you've determined how your prototype should change to
+. So once you've determined how your prototype should change to
 reflect the feedback you got, build it.
 Remember that this is a method for refining your idea, not for getting to
 the ultimate solution the first time. You'll probably do it a few times to
@@ -3018,21 +3019,21 @@ you'll need to create a plan for how you're going to implement it. A Roadmap
 helps you gather the key stakeholders in your project and collectively
 figure out a timeline, assign responsibility for each element of the project,
 and establish milestones. This is a great Method to do alongside Resource
-Assessment (p. 137) and Staff Your Project (p. 144) to give you a full picture of
+Assessment and Staff Your Project to give you a full picture of
 how to build your Roadmap.
 Assemble your design team as well as all the critical stakeholders and
 partners responsible for implementing your idea.
 Print out a big calendar for the next year or 18 months and use it to map
 out what needs to happen when. Start putting Post-its on the calendar
-with key dates like Pilot (p. 146) launch, go-to-market date, etc.
+with key dates like Pilot launch, go-to-market date, etc.
 It's easy to get lost in all that needs to happen, so think about your
 calendar in chunks. Figure out what needs to occur in the next month, in
 three months, in a year. Themes will emerge around the various tracks of
 work that will need to take place.
-Think about the major milestones in your project timeline--when you go
+Think about the major milestones in your project timeline, when you go
 to market, when you need to start manufacturing, when you launch your
-website--and get them on the calendar. Use a different colored Post-it for
-milestones--perhaps even flip them so they look like diamonds instead of
+website, and get them on the calendar. Use a different colored Post-it for
+milestones, perhaps even flip them so they look like diamonds instead of
 squares to stand out.
 As you add Post-its to the calendar, assign a team member or partner to
 each track of work. Find someone to own or champion each element of
@@ -3050,16 +3051,16 @@ be enough.
 Devising an innovative solution and putting it into practice are two different
 propositions. This Method will help you understand the feasibility of your
 solution and where your organization will have to seek help. It makes sense to
-do this exercise in conjunction with Staff Your Project (p. 144) and Roadmap
-(p. 136). Taken as a whole, these three Methods will help point you toward the
+do this exercise in conjunction with Staff Your Project and Roadmap
+. Taken as a whole, these three Methods will help point you toward the
 practical implementation of your work.
 The main elements of implementation that you'll want to understand here
 are the distribution of your solution, the partners you might need, and
 the capabilities necessary to execute. Your latest Business Model Canvas
-(p. 123) should have some of these answers.
+should have some of these answers.
 Start to fill out the Resource Assessment worksheet on p. 182. List
 what you've already got and what you'll need. You may want to have a
-Brainstorm (p. 94) about what needs to happen for each of the main
+Brainstorm about what needs to happen for each of the main
 categories: Distribution, Activities, Capabilities, and Responsibilities.
 For example, under Distribution, perhaps you're considering selling
 through a storefront model and indirectly through wholesale. Fill out a
@@ -3153,15 +3154,15 @@ You may need some help getting your concept to
 market. Build the partnerships you'll need now.
 As you move through the Implementation phase you may realize that you'll
 need to rely on a variety of partners. You can identify the funding partners
-you'll need by using the Funding Strategy (p. 145) and Sustainable Revenue
-(p. 152) Methods. And you can use the Business Model Canvas (p. 123) and
-Resource Assessment (p. 137) to see who is necessary for getting your idea off
+you'll need by using the Funding Strategy and Sustainable Revenue
+Methods. And you can use the Business Model Canvas and
+Resource Assessment to see who is necessary for getting your idea off
 the ground. The key idea here is to identify the partners you'll need and to
 build relationships with them.
 Get your design team together with other key stakeholders and partners.
 Ideally these same people will or already have worked on your Roadmap
-(p. 136), Funding Strategy, and Sustainable Revenue.
-Start with a Brainstorm (p. 94) around what your primary partnership
+, Funding Strategy, and Sustainable Revenue.
+Start with a Brainstorm around what your primary partnership
 needs are. Maybe you need greater access to the press, maybe you need
 to raise money. Determine what you need.
 Next, take those key partnership needs and have another Brainstorm
@@ -3303,14 +3304,14 @@ A Funding Strategy will get you the money you need to get your solution out
 into the world. It's best to design a Funding Strategy into your project from
 the start, though having a great design project can help you raise money along
 the way. Get any key funding partners together with your design team and
-Brainstorm (p. 94) the best ways to get your project started. And remember,
+Brainstorm the best ways to get your project started. And remember,
 your Funding Strategy may be different than your ultimate Sustainable
-Revenue (p. 152) approach so focus on your short-term financial approach here.
+Revenue approach so focus on your short-term financial approach here.
 Sit down with your design team, key stakeholders, and partners and start
 with a Brainstorm about how you might fund the launch of your idea.
 If you need to apply for grants or raise money, determine which
 relationships you may need to develop to help your chances. Creating a
-Pitch (p. 149) will be very helpful in raising money.
+Pitch will be very helpful in raising money.
 There are lots of ways to raise money outside of traditional channels.
 Could a crowdfunding platform like Kickstarter or Indiegogo make sense
 for your idea?
@@ -3329,10 +3330,10 @@ Methods: Implementation Phase
 Pilot
 A Pilot is a longer-term test of your solution and a
 critical step before going to market.
-If a Live Prototype (p. 135) is a quick look at how your solution behaves in
+If a Live Prototype is a quick look at how your solution behaves in
 the marketplace, a Pilot is a sustained engagement. Pilots can last months
 and will fully expose your solution to market forces. At this point you're not
-testing an idea--Should my product be green? Do I need a different logo?--
+testing an idea, Should my product be green? Do I need a different logo?,
 you're testing an entire system. Ideally you'll have run a few Live Prototypes
 before going to Pilot so that some of the kinks are worked out. During a Pilot
 you'll fully execute on your idea finding out if it truly works the way you
@@ -3376,7 +3377,7 @@ organization and the people you're designing for. What does success look like
 in terms of how you've affected them?
 Start by returning to your original design challenge. Use that as a lens to
 think about what success looks like.
-Look at your Roadmap (p. 136) and find key delivery dates and milestones.
+Look at your Roadmap and find key delivery dates and milestones.
 Hitting those dates might be a good indicator of early success. How can
 you plan to make sure you stay on target?
 Imagine what success would look like from different angles. Maybe
@@ -3387,7 +3388,7 @@ Are there any external measures of success that you need to consider?
 Are funders or partners going to hold you accountable to certain
 standards? Plan for those as you Define Success.
 You can refine how you want to Define Success as you undertake the
-Monitor and Evaluate (p. 153) Method. They're related and the one will
+Monitor and Evaluate Method. They're related and the one will
 feed the other.
 Methods: Implementation Phase
 Keep Iterating
@@ -3415,7 +3416,7 @@ Even if your product, service, or experience is in a good place, think
 about how you're marketing it, if you have the right talent on staff, if you
 could deliver your solution more effectively. These are all opportunities
 to iterate.
-Rapid Prototyping (p. 119) and Live Prototyping (p. 135) are great
+Rapid Prototyping and Live Prototyping are great
 opportunities to iterate on the fly and quickly test your ideas.
 The Field Guide to Human-Centered Design
 Create a Pitch
@@ -3426,7 +3427,7 @@ A pitch is a great way to communicate your idea, how it works, why it counts,
 and who it benefits. And in the process of making it, you'll clarify the key
 elements of your idea and refine how you talk about them. A pitch is one of
 the primary ways that you'll present your idea, and you'll be using it to
-convince different types of people--from banks to potential customers--to
+convince different types of people, from banks to potential customers, to
 rally to your cause.
 The first thing you'll want to articulate is the essence of your product,
 service, or experience. Offer context, the main thrust of your idea, why it's
@@ -3510,7 +3511,7 @@ maximum impact.
 There are many kinds of revenue strategies you might use to fund your
 solution, just be sure that you've got the right one. You've been thinking
 about revenue throughout your project as you put together your Business
-Model Canvas (p. 123) and your Funding Strategy (p. 145), but this is another
+Model Canvas and your Funding Strategy, but this is another
 moment to sit down with your design team and key partners and assess if your
 thinking needs an update. Here, you'll want to answer some critical questions
 that will affect how you deliver your idea to the people you're designing for.
@@ -3628,7 +3629,7 @@ An IDEO.org team working with Marie Stopes
 International (MSI) and Hewlett Foundation on
 how to empower teens to take control of their
 reproductive health arrived at a truly novel
-solution--a pop-up nail salon where teenage girls
+solution, a pop-up nail salon where teenage girls
 can get contraception information and services.
 But to truly expose the nascent service to market
 forces, to test it in real-world conditions, they
@@ -3639,9 +3640,9 @@ generate more than short-term interest. And
 because we learned that teens routinely got
 questionable information from schools, churches,
 and their parents, we also wanted to test
-whether a series of teen connectors--trained,
+whether a series of teen connectors, trained,
 college-aged women who can approach teens on a
-peer level--would work.
+peer level, would work.
 Because we're always testing our solutions with
 the communities we're looking to serve, this live
 prototype was the perfect opportunity to test three
@@ -3657,9 +3658,9 @@ then spark the kinds of conversations that MSI
 staff and nurses wanted to have with local teens.
 Could leading with an aspiration instead of a
 treatment lead to better outcomes?
-Finally, a redesign of the clinic space itself--
+Finally, a redesign of the clinic space itself,
 where historically girls had been reluctant to get
-services--was also a major concern. The team took
+services, was also a major concern. The team took
 a teen-centric approach by outfitting part of an
 MSI clinic in bright colors and posting signage
 with the Divine Divas. Could a more approachable
@@ -3679,8 +3680,8 @@ it's ever been, you still need the input of the people
 you're designing for.
 Gathering feedback from the people you're designing for is a never-ending
 process and is critical as you push your idea forward. As you run Live
-Prototypes (p. 135), Pilot (p. 146) your idea, and determine how to Define
-Success (p. 147) and Monitor and Evaluate (p. 153) your work, you'll want to
+Prototypes, Pilot your idea, and determine how to Define
+Success and Monitor and Evaluate your work, you'll want to
 have team members dedicated to getting feedback from key partners and the
 people you're looking to serve.
 90 minutes
@@ -3690,15 +3691,15 @@ Design team, people
 you're designing for, key
 stakeholders, partners
 As you move into Live Prototyping and Pilot, make sure that you're
-collecting feedback. Interviews (p. 39) and Group Interviews (p. 42) are a
+collecting feedback. Interviews and Group Interviews are a
 great way to learn from the people you're designing for.
 Reach out to key partners as well for their input. They'll often have
 expertise that the design team may not and can help point the way
 forward. Convening the right group of stakeholders all at once can bring
 up a lot of feedback in a single session.
 Capture feedback in your notebook and share back with the design team.
-You can do this by Sharing Inspiring Stories (p. 78) and Downloading Your
-Learnings (p. 77).
+You can do this by Sharing Inspiring Stories and Downloading Your
+Learnings.
 Methods: Implementation Phase
 The Field Guide to Human-Centered Design
 Case Study: Clean Team

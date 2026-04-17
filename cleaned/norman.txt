@@ -2,25 +2,25 @@ The DESIGN
 of EVERYDAY
 "Part operating manual for designers and part manifesto on the power of designing for people,
 The Design of Everyday Things is even more relevant today than it was when fi rst published."
---TIM BROWN, CEO, IDEO, and author of Change by Design
+, TIM BROWN, CEO, IDEO, and author of Change by Design
 Even the smartest among us can feel inept as we try to fi gure out the shower control in a hotel or
 attempt to navigate an unfamiliar television set or stove. When The Design of Everyday Things
 was published in 1988, cognitive scientist Don Norman provocatively proposed that the fault
 lies not in ourselves but in design that ignores the needs and psychology of people. Alas, bad design
 is everywhere, but fortunately, it isn't diffi cult to design things that are understandable, usable, and
 enjoyable. Thoughtfully revised to keep the timeless principles of psychology up to date with everchanging new technologies, The Design of Everyday Things is a powerful appeal for good design, and
-a reminder of how--and why--some products satisfy while others only disappoint.
-"Design may be our top competitive edge. This book is a joy--fun and of the utmost importance."
---TOM PETERS, author of In Search of Excellence
+a reminder of how, and why, some products satisfy while others only disappoint.
+"Design may be our top competitive edge. This book is a joy, fun and of the utmost importance."
+, TOM PETERS, author of In Search of Excellence
 "This book changed the fi eld of design. As the pace of technological change accelerates, the
 principles in this book are increasingly important. The new examples and ideas
 about design and product development make it essential reading."
---PATRICK WHITNEY, Dean, Institute of Design, and Steelcase/Robert C. Pew
+, PATRICK WHITNEY, Dean, Institute of Design, and Steelcase/Robert C. Pew
 Professor of Design, Illinois Institute of Technology
 "Norman enlightened me when I was a student of psychology decades ago and he
 continues to inspire me as a professor of design. The cumulated insights and wisdom of the crossdisciplinary genius Donald Norman are a must for designers and a joy for
 those who are interested in artifacts and people."
---CEES DE BONT, Dean, School of Design, and Chair Professor of
+, CEES DE BONT, Dean, School of Design, and Chair Professor of
 Industrial Design, The Hong Kong Polytechnic University
 DON NORMAN is a co-founder of the Nielsen Norman Group, and holds graduate degrees
 in both engineering and psychology. His many books include Emotional Design, The Design of Future
@@ -80,13 +80,13 @@ Street, Suite 200, Philadelphia, PA 19103, or call (800) 810-4145,
 ext. 5000, or e-mail special.markets@perseusbooks.com.
 Norman, Donald A.
 [Psychology of everyday things]
-The design of everyday things / Don Norman.--Revised
+The design of everyday things / Don Norman., Revised
 and expanded edition.
 pages cm
-ISBN 978-0-465-05065-9 (pbk.)--ISBN 978-0-465-00394-5
-(ebook) 1. Industrial design--Psychological aspects. 2. Human
+ISBN 978-0-465-05065-9 (pbk.), ISBN 978-0-465-00394-5
+(ebook) 1. Industrial design, Psychological aspects. 2. Human
 engineering. I. Title.
-745.2001'9--dc23
+745.2001'9, dc23
 10 9 8 7 6 5 4 3 2 1
 For Julie
 Preface to the Revised Edition
@@ -308,7 +308,7 @@ Aside from improved and updated examples, the most important
 addition to this chapter is a section on culture, which is of special
 importance to my discussion of "natural mappings." What seems
 natural in one culture may not be in another. The section examines
-the way different cultures view time--the discussion might surprise you.
+the way different cultures view time, the discussion might surprise you.
 Preface to the Revised Edition xv
 Chapter. 4: Knowing What to Do:
 Constraints, Discoverability, and Feedback
@@ -319,8 +319,8 @@ is for the better.
 The basics are unchanged, but the chapter itself has been heavily
 revised. I update the classification of errors to fit advances since
 the publication of the first edition. In particular, I now divide slips
-into two main categories--action-based and memory lapses; and
-mistakes into three categories--rule-based, knowledge-based,
+into two main categories, action-based and memory lapses; and
+mistakes into three categories, rule-based, knowledge-based,
 and memory lapses. (These distinctions are now common, but I
 introduce a slightly different way to treat memory lapses.)
 Although the multiple classifications of slips provided in the
@@ -380,11 +380,11 @@ and light switches, water faucets and stoves? "Doors?" I
 can hear the reader saying. "You have trouble opening doors?" Yes.
 I push doors that are meant to be pulled, pull doors that should be
 pushed, and walk into doors that neither pull nor push, but slide.
-Moreover, I see others having the same troubles--unnecessary
+Moreover, I see others having the same troubles, unnecessary
 troubles. My problems with doors have become so well known
 that confusing doors are often called "Norman doors." Imagine
 becoming famous for doors that don't work right. I'm pretty sure
-into your favorite search engine--be sure to include the quote
+into your favorite search engine, be sure to include the quote
 marks: it makes for fascinating reading.)
 How can such a simple thing as a door be so confusing? A door
 would seem to be about as simple a device as possible. There is not
@@ -393,7 +393,7 @@ are in an office building, walking down a corridor. You come to a
 door. How does it open? Should you push or pull, on the left or the
 right? Maybe the door slides. If so, in which direction? I have seen
 doors that slide to the left, to the right, and even up into the ceiling.
-F IGU R E 1 .1 . Coffeepot for Masochists. The
+F IGU R E 1.1. Coffeepot for Masochists. The
 French artist Jacques Carelman in his series of
 books Catalogue d'objets introuvables (Catalog of
 unfindable objects) provides delightful examples
@@ -451,7 +451,7 @@ do: no labels needed.
 With complex devices, discoverability and understanding require the aid of manuals or personal instruction. We accept this
 if the device is indeed complex, but it should be unnecessary for
 simple things. Many products defy understanding simply because
-they have too many functions and controls. I don't think that simple home appliances--stoves, washing machines, audio and television sets--should look like Hollywood's idea of a spaceship
+they have too many functions and controls. I don't think that simple home appliances, stoves, washing machines, audio and television sets, should look like Hollywood's idea of a spaceship
 control room. They already do, much to our consternation. Faced
 with a bewildering array of controls and displays, we simply memorize one or two fixed settings to approximate what is desired.
 In England I visited a home with a fancy new Italian washerdryer combination, with super-duper multisymbol controls, all to
@@ -618,7 +618,7 @@ that truly meet the needs of people. Doing HCD within the rigid
 time, budget, and other constraints of industry can be a challenge:
 Where does HCD fit into the earlier discussion of the several different forms of design, especially the areas called industrial, interaction, and experience design? These are all compatible. HCD is a
 philosophy and a set of procedures, whereas the others are areas of
-focus (see Table 1.1). The philosophy and procedures of HCD add
+focus. The philosophy and procedures of HCD add
 deep consideration and study of human needs to the design process, whatever the product or service, whatever the major focus.
 Fundamental Principles of Interaction
 Great designers produce pleasurable experiences. Experience: note
@@ -627,9 +627,9 @@ I ask them about their favorite automobile or test equipment, they
 will smile delightedly as they discuss the fit and finish, the sensation of power during acceleration, their ease of control while shifting or steering, or the wonderful feel of the knobs and switches on
 the instrument. Those are experiences.
 Experience is critical, for it determines how fondly people remember their interactions. Was the overall experience positive, or
-was it frustrating and confusing? When our home technology behaves in an uninterpretable fashion we can become confused, frustrated, and even angry--all strong negative emotions. When there
+was it frustrating and confusing? When our home technology behaves in an uninterpretable fashion we can become confused, frustrated, and even angry, all strong negative emotions. When there
 is understanding it can lead to a feeling of control, of mastery, and
-of satisfaction or even pride--all strong positive emotions. Cognition and emotion are tightly intertwined, which means that the
+of satisfaction or even pride, all strong positive emotions. Cognition and emotion are tightly intertwined, which means that the
 designers must design with both in mind.
 When we interact with a product, we need to figure out how to
 work it. This means discovering what it does, how it works, and
@@ -661,8 +661,8 @@ properties of both the object and the agent.
 Glass affords transparency. At the same time, its physical structure blocks the passage of most physical objects. As a result, glass
 affords seeing through and support, but not the passage of air or
 most physical objects (atomic particles can pass through glass).
-The blockage of passage can be considered an anti-affordance--the
-prevention of interaction. To be effective, affordances and antiaffordances have to be discoverable--perceivable. This poses a
+The blockage of passage can be considered an anti-affordance, the
+prevention of interaction. To be effective, affordances and antiaffordances have to be discoverable, perceivable. This poses a
 difficulty with glass. The reason we like glass is its relative invisibility, but this aspect, so useful in the normal window, also hides
 its anti-affordance property of blocking passage. As a result, birds
 often try to fly through windows. And every year, numerous people injure themselves when they walk (or run) through closed glass
@@ -679,14 +679,14 @@ simply picked them up through "direct perception." I argued that
 nothing could be direct: the brain had to process the information
 arriving at the sense organs to put together a coherent interpretation. "Nonsense," he loudly proclaimed; "it requires no interpretation: it is directly perceived." And then he would put his hand to
 his ears, and with a triumphant flourish, turn off his hearing aids:
-my counterarguments would fall upon deaf ears--literally.
-When I pondered my question--how do people know how to act
-when confronted with a novel situation--I realized that a large
+my counterarguments would fall upon deaf ears, literally.
+When I pondered my question, how do people know how to act
+when confronted with a novel situation, I realized that a large
 part of the answer lay in Gibson's work. He pointed out that all the
 senses work together, that we pick up information about the world
 by the combined result of all of them. "Information pickup" was one
-of his favorite phrases, and Gibson believed that the combined information picked up by all of our sensory apparatus--sight, sound,
-smell, touch, balance, kinesthetic, acceleration, body position--
+of his favorite phrases, and Gibson believed that the combined information picked up by all of our sensory apparatus, sight, sound,
+smell, touch, balance, kinesthetic, acceleration, body position,
 determines our perceptions without the need for internal processing or cognition. Although he and I disagreed about the role
 played by the brain's internal processing, his brilliance was in focusing attention on the rich amount of information present in the
 world. Moreover, the physical objects conveyed important information about how people could interact with them, a property he
@@ -712,7 +712,7 @@ touched, slid upward, downward, or sideways, or tapped upon.
 The actions could be done with a mouse, stylus, or fingers. Some
 systems responded to body motions, gestures, and spoken words,
 with no touching of any physical device. How could designers describe what they were doing? There was no word that fit, so they
-took the closest existing word--affordance. Soon designers were
+took the closest existing word, affordance. Soon designers were
 saying such things as, "I put an affordance there," to describe why
 they displayed a circle on a screen to indicate where the person
 should touch, whether by mouse or by finger. "No," I said, "that is not
@@ -747,14 +747,14 @@ the best path. Or how we might use the presence or absence of
 people waiting at a train station to determine whether we have
 missed the train. (I explain these ideas in more detail in my book
 Living with Complexity.)
-F IGU RE 1. 2 . Problem Doors: Signifiers Are Needed. Door hardware
+F IGU RE 1. 2. Problem Doors: Signifiers Are Needed. Door hardware
 can signal whether to push or pull without signs, but the hardware of the
 two doors in the upper photo, A, are identical even though one should be
 pushed, the other pulled. The flat, ribbed horizontal bar has the obvious
 perceived affordance of pushing, but as the signs indicate, the door on the
 left is to be pulled, the one on the right is to be pushed. In the bottom pair of
 photos, B and C, there are no visible signifiers or affordances. How does one
-know which side to push? Trial and error. When external signifiers--signs--
+know which side to push? Trial and error. When external signifiers, signs,
 have to be added to something as simple as a door, it indicates bad design.
 (Photographs by the author.)
 The signifier is an important communication device to the recipient, whether or not communication was intended. It doesn't matter
@@ -884,7 +884,7 @@ Oh. Now I understand my confusion.
 Yes, a signifier is what signifies. It
 is a sign. Now it seems perfectly
 obvious.
-Not quite--you called them affordances even though they afford
+Not quite, you called them affordances even though they afford
 nothing new: they signify what to do
 and where to do it. So call them by
 their right name: "signifiers."
@@ -962,7 +962,7 @@ time for the signals to change, wondering all the time whether the
 detection circuits noticed your vehicle (a common problem with
 bicycles)? What is missing in all these cases is feedback: some way
 of letting you know that the system is working on your request.
-Feedback--communicating the results of an action--is a wellknown concept from the science of control and information theory.
+Feedback, communicating the results of an action, is a wellknown concept from the science of control and information theory.
 Imagine trying to hit a target with a ball when you cannot see the
 target. Even as simple a task as picking up a glass with the hand requires feedback to aim the hand properly, to grasp the glass, and to
 lift it. A misplaced hand will spill the contents, too hard a grip will
@@ -1032,7 +1032,7 @@ accurate as long as it is useful. The files, folders, and icons you see
 displayed on a computer screen help people create the conceptual
 model of documents and folders inside the computer, or of apps
 or applications residing on the screen, waiting to be summoned. In
-fact, there are no folders inside the computer--those are effective
+fact, there are no folders inside the computer, those are effective
 conceptualizations designed to make them easier to use. Sometimes these depictions can add to the confusion, however. When
 reading e-mail or visiting a website, the material appears to be on
 the device, for that is where it is displayed and manipulated. But
@@ -1062,10 +1062,10 @@ manuals. Usually the device itself offers very little assistance, so
 the model is constructed by experience. Quite often these models
 are erroneous, and therefore lead to difficulties in using the device.
 The major clues to how things work come from their perceived
-structure--in particular from signifiers, affordances, constraints,
+structure, in particular from signifiers, affordances, constraints,
 and mappings. Hand tools for the shop, gardening, and the house
 tend to make their critical parts sufficiently visible that concep26 The Design of Everyday Things
-F IGU R E 1. 8 . Junghans Mega 1000 Digital Radio
+F IGU R E 1. 8. Junghans Mega 1000 Digital Radio
 Controlled Watch. There is no good conceptual model
 for understanding the operation of my watch. It has five
 buttons with no hints as to what each one does. And yes,
@@ -1077,20 +1077,20 @@ author.)
 tual models of their operation and function are readily derived.
 Consider a pair of scissors: you can see that the number of possible actions is limited. The holes are clearly there to put something
 into, and the only logical things that will fit are fingers. The holes
-are both affordances--they allow the fingers to be inserted--and
-signifiers--they indicate where the fingers are to go. The sizes of
+are both affordances, they allow the fingers to be inserted, and
+signifiers, they indicate where the fingers are to go. The sizes of
 the holes provide constraints to limit the possible fingers: a big
 hole suggests several fingers; a small hole, only one. The mapping
-between holes and fingers--the set of possible operations--is signified and constrained by the holes. Moreover, the operation is not
+between holes and fingers, the set of possible operations, is signified and constrained by the holes. Moreover, the operation is not
 sensitive to finger placement: if you use the wrong fingers (or the
 wrong hand), the scissors still work, although not as comfortably.
 You can figure out the scissors because their operating parts are
 visible and the implications clear. The conceptual model is obvious,
 and there is effective use of signifiers, affordances, and constraints.
 What happens when the device does not suggest a good conceptual model? Consider my digital watch with five buttons: two along
-the top, two along the bottom, and one on the left side (Figure 1.8).
+the top, two along the bottom, and one on the left side.
 What is each button for? How would you set the time? There is no
-way to tell--no evident relationship between the operating controls
+way to tell, no evident relationship between the operating controls
 and the functions, no constraints, no apparent mappings. Moreover,
 the buttons have multiple ways of being used. Two of the buttons
 do different things when pushed quickly or when kept depressed
@@ -1113,10 +1113,10 @@ devices. There is no need to understand the underlying physics or
 chemistry of each device we own, just the relationship between
 the controls and the outcomes. When the model presented to us is
 inadequate or wrong (or, worse, nonexistent), we can have difficulties. Let me tell you about my refrigerator.
-I used to own an ordinary, two-compartment refrigerator--nothing
+I used to own an ordinary, two-compartment refrigerator, nothing
 very fancy about it. The problem was that I couldn't set the temperature properly. There were only two things to do: adjust the
-temperature of the freezer compartment and adjust the temperaF IGU RE 1.9. Refrigerator Controls. Two compartments--
-fresh food and freezer--and two controls (in the fresh food
+temperature of the freezer compartment and adjust the temperaF IGU RE 1.9. Refrigerator Controls. Two compartments,
+fresh food and freezer, and two controls (in the fresh food
 unit). Your task: Suppose the freezer is too cold, the fresh food
 section just right. How would you adjust the controls so as to
 make the freezer warmer and keep the fresh food the same?
@@ -1319,7 +1319,7 @@ how wonderful the product is if not enough people buy it. If a
 product does not sell, the company must often stop producing it,
 even if it is a great product. Few companies can sustain the huge
 cost of keeping an unprofitable product alive long enough for its
-sales to reach profitability--with new products, this period is usually measured in years, and sometimes, as with the adoption of
+sales to reach profitability, with new products, this period is usually measured in years, and sometimes, as with the adoption of
 high-definition television, decades.
 Designing well is not easy. The manufacturer wants something
 that can be produced economically. The store wants something
@@ -1363,9 +1363,9 @@ was probably out of alignment. This conceptual model gave me
 a plan: wiggle the drawer. That failed. That caused me to modify
 my plan: wiggling may have been appropriate but not forceful
 enough, so I resorted to brute force to try to twist the cabinet back
-into its proper alignment. This felt good to me--the cabinet drawer
-moved slightly--but it still didn't open. So I resorted to the most
-powerful tool employed by experts the world around--I banged
+into its proper alignment. This felt good to me, the cabinet drawer
+moved slightly, but it still didn't open. So I resorted to the most
+powerful tool employed by experts the world around, I banged
 on the cabinet. And yes, it opened. In my mind, I decided (without
 any evidence) that my hit had jarred the mechanism sufficiently to
 allow the drawer to open.
@@ -1383,7 +1383,7 @@ of this chapter translate into principles of design.
 How People Do Things:
 The Gulfs of Execution and Evaluation
 When people use something, they face two gulfs: the Gulf of Execution, where they try to figure out how it operates, and the Gulf
-of Evaluation, where they try to figure out what happened (Figure 2.1). The role of the designer is to help people bridge the
+of Evaluation, where they try to figure out what happened. The role of the designer is to help people bridge the
 two gulfs.
 In the case of the filing cabinet, there were visible elements that
 helped bridge the Gulf of Execution when everything was working perfectly. The drawer handle clearly signified that it should be
@@ -1413,9 +1413,9 @@ is easy to interpret, and matches the way the person thinks about
 the system. What are the major design elements that help bridge the
 Gulf of Evaluation? Feedback and a good conceptual model.
 The gulfs are present for many devices. Interestingly, many people do experience difficulties, but explain them away by blaming
-themselves. In the case of things they believe they should be capable of using--water faucets, refrigerator temperature controls, stove
-tops--they simply think, "I'm being stupid." Alternatively, for complicated-looking devices--sewing machines, washing machines,
-digital watches, or almost any digital controls--they simply give up,
+themselves. In the case of things they believe they should be capable of using, water faucets, refrigerator temperature controls, stove
+tops, they simply think, "I'm being stupid." Alternatively, for complicated-looking devices, sewing machines, washing machines,
+digital watches, or almost any digital controls, they simply give up,
 deciding that they are incapable of understanding them. Both explanations are wrong. These are the things of everyday household use.
 None of them has a complex underlying structure. The difficulties
 reside in their design, not in the people attempting to use them.
@@ -1441,7 +1441,7 @@ many possible plans of action to follow. But even when I decide
 to turn on the nearby light, I still have to determine how to get it
 done. I could ask someone to do it for me, I could use my left hand
 or my right. Even after I have decided upon a plan, I still have to
-specify how I will do it. Finally, I must execute--do--the action.
+specify how I will do it. Finally, I must execute, do, the action.
 When I am doing a frequent act, one for which I am quite experienced and skilled, most of these stages are subconscious. When I
 am still learning how to do it, determining the plan, specifying the
 sequence, and interpreting the result are conscious.
@@ -1471,14 +1471,14 @@ seven stages in all.
 The specific actions bridge the gap between what we would
 like to have done (our goals) and all possible physical actions to
 achieve those goals. After we specify what actions to make, we
-must actually do them--the stages of execution. There are three
+must actually do them, the stages of execution. There are three
 stages of execution that follow from the goal: plan, specify, and
 perform (the left side of Figure 2.2). Evaluating what happened has
 three stages: first, perceiving what happened in the world; second,
 trying to make sense of it (interpreting it); and, finally, comparing
 what happened with what was wanted (the right side of Figure 2.2).
 There we have it. Seven stages of action: one for goals, three for
-execution, and three for evaluation (Figure 2.2).
+execution, and three for evaluation.
 The seven-stage action cycle is simplified, but it provides a useful framework for understanding human action and for guiding
 design. It has proven to be helpful in designing interaction. Not all
 of the activity in the stages is conscious. Goals tend to be, but even
@@ -1495,7 +1495,7 @@ activities in which goals are forgotten, discarded, or reformulated.
 Let's go back to my act of turning on the light. This is a case of
 event-driven behavior: the sequence starts with the world, causing evaluation of the state and the formulation of a goal. The trigger was an environmental event: the lack of light, which made
 reading difficult. This led to a violation of the goal of reading, so
-it led to a subgoal--get more light. But reading was not the highlevel goal. For each goal, one has to ask, "Why is that the goal?"
+it led to a subgoal, get more light. But reading was not the highlevel goal. For each goal, one has to ask, "Why is that the goal?"
 Why was I reading? I was trying to prepare a meal using a new
 recipe, so I needed to reread it before I started. Reading was thus
 a subgoal. But cooking was itself a subgoal. I was cooking in order to eat, which had the goal of satisfying my hunger. So the
@@ -1555,7 +1555,7 @@ than actions. Most of us start by believing we already understand
 both human behavior and the human mind. After all, we are all human: we have all lived with ourselves all of our lives, and we like
 to think we understand ourselves. But the truth is, we don't. Most
 of human behavior is a result of subconscious processes. We are
-unaware of them. As a result, many of our beliefs about how people behave--including beliefs about ourselves--are wrong. That is
+unaware of them. As a result, many of our beliefs about how people behave, including beliefs about ourselves, are wrong. That is
 why we have the multiple social and behavioral sciences, with a
 good dash of mathematics, economics, computer science, information science, and neuroscience.
 Consider the following simple experiment. Do all three steps:
@@ -1591,7 +1591,7 @@ happening as you tried to remember.
 You might have had trouble with the phone number of a friend
 because most of us have turned over to our technology the job
 of remembering phone numbers. I don't know anybody's phone
-number--I barely remember my own. When I wish to call someone, I just do a quick search in my contact list and have the telephone place the call. Or I just push the "2" button on the phone
+number, I barely remember my own. When I wish to call someone, I just do a quick search in my contact list and have the telephone place the call. Or I just push the "2" button on the phone
 for a few seconds, which autodials my home. Or in my auto, I can
 simply speak: "Call home." What's the number? I don't know: my
 technology knows. Do we count our technology as an extension
@@ -1639,7 +1639,7 @@ whether a situation is safe or threatening, whether something that
 is happening is good or bad, desirable or not. Cognition provides
 understanding: emotion provides value judgments. A human without a working emotional system has difficulty making choices. A
 human without a cognitive system is dysfunctional.
-Because much human behavior is subconscious--that is, it occurs without conscious awareness--we often don't know what we
+Because much human behavior is subconscious, that is, it occurs without conscious awareness, we often don't know what we
 are about to do, say, or think until after we have done it. It's as
 if we had two minds: the subconscious and the conscious, which
 don't always talk to each other. Not what you have been taught?
@@ -1657,7 +1657,7 @@ wrong, and it may not distinguish the common from the rare. Subconscious thought
 is limited in formal power. It may not be capable of symbolic manipulation, of careful reasoning through a sequence of steps.
 Conscious thought is quite different. It is slow and labored.
 Here is where we slowly ponder decisions, think through alternatives, compare different choices. Conscious thought considers
-first this approach, then that--comparing, rationalizing, finding
+first this approach, then that, comparing, rationalizing, finding
 explanations. Formal logic, mathematics, decision theory: these are
 the tools of conscious thought. Both conscious and subconscious
 modes of thought are powerful and essential aspects of human life.
@@ -1729,12 +1729,12 @@ tastes and the liking of sweet tastes, and so on. Note that the visceral
 level responds to the immediate present and produces an affective
 state, relatively unaffected by context or history. It simply assesses
 the situation: no cause is assigned, no blame, and no credit.
-F IGU RE 2 . 3. Three Levels of Processing: Visceral, Behavioral, and Reflective.
+F IGU RE 2. 3. Three Levels of Processing: Visceral, Behavioral, and Reflective.
 Visceral and behavioral levels are subconscious and the home of basic emotions.
 The reflective level is where conscious
 thought and decision-making reside, as
 well as the highest level of emotions.
-The visceral level is tightly coupled to the body's musculature--
+The visceral level is tightly coupled to the body's musculature,
 the motor system. This is what causes animals to fight or flee, or to
 relax. An animal's (or person's) visceral state can often be read by
 analyzing the tension of the body: tense means a negative state; relaxed, a positive state. Note, too, that we often determine our own
@@ -1789,13 +1789,13 @@ Behavioral states are learned. They give rise to a feeling of control when there
 and frustration and anger when things do not go as planned, and
 especially when neither the reason nor the possible remedies are
 known. Feedback provides reassurance, even when it indicates a
-negative result. A lack of feedback creates a feeling of lack of control, which can be unsettling. Feedback is critical to managing expectations, and good design provides this. Feedback--knowledge
-of results--is how expectations are resolved and is critical to learning and the development of skilled behavior.
+negative result. A lack of feedback creates a feeling of lack of control, which can be unsettling. Feedback is critical to managing expectations, and good design provides this. Feedback, knowledge
+of results, is how expectations are resolved and is critical to learning and the development of skilled behavior.
 Expectations play an important role in our emotional lives. This
 is why drivers tense when trying to get through an intersection before the light turns red, or students become highly anxious before
 an exam. The release of the tension of expectation creates a sense of
 relief. The emotional system is especially responsive to changes in
-states--so an upward change is interpreted positively even if it is
+states, so an upward change is interpreted positively even if it is
 only from a very bad state to a not-so-bad state, just as a change is
 interpreted negatively even if it is from an extremely positive state
 to one only somewhat less positive.
@@ -1820,7 +1820,7 @@ agency and cause, such as guilt and blame or praise and pride. Reflective respon
 far longer than the immediate experience or the period of usage,
 which are the domains of the visceral and behavioral levels. It is
 reflection that drives us to recommend a product, to recommend
-that others use it--or perhaps to avoid it.
+that others use it, or perhaps to avoid it.
 Reflective memories are often more important than reality. If
 we have a strongly positive visceral response but disappointing
 usability problems at the behavioral level, when we reflect back
@@ -1858,7 +1858,7 @@ flee. Here is where the cognition sets off the fear and the action.
 Most products do not cause fear, running, or fleeing, but badly
 designed devices can induce frustration and anger, a feeling of
 helplessness and despair, and possibly even hate. Well-designed
-devices can induce pride and enjoyment, a feeling of being in control and pleasure--possibly even love and attachment. Amusement parks are experts at balancing the conflicting responses of
+devices can induce pride and enjoyment, a feeling of being in control and pleasure, possibly even love and attachment. Amusement parks are experts at balancing the conflicting responses of
 the emotional stages, providing rides and fun houses that trigger
 fear responses from the visceral and behavioral levels, while all
 the time providing reassurance at the reflective level that the park
@@ -1872,8 +1872,8 @@ The stages of action can readily be associated with the three different levels o
 are the visceral levels of calmness or anxiety when approaching a
 task or evaluating the state of the world. Then, in the middle level,
 are the behavioral ones driven by expectations on the execution
-side--for example, hope and fear--and emotions driven by the
-confirmation of those expectations on the evaluation side--for example, relief or despair. At the highest level are the reflective emotions, ones that assess the results in terms of the presumed causal
+side, for example, hope and fear, and emotions driven by the
+confirmation of those expectations on the evaluation side, for example, relief or despair. At the highest level are the reflective emotions, ones that assess the results in terms of the presumed causal
 agents and the consequences, both immediate and long-term. Here
 is where satisfaction and pride occur, or perhaps blame and anger.
 One important emotional state is the one that accompanies complete immersion into an activity, a state that the social scientist
@@ -1907,7 +1907,7 @@ level, so full attention is continually required. Flow requires that the
 activity be neither too easy nor too difficult relative to our level of skill.
 The constant tension coupled with continual progress and success can
 be an engaging, immersive experience sometimes lasting for hours.
-F IGU R E 2 . 4 . Levels of Processing and the
+F IGU R E 2. 4. Levels of Processing and the
 Stages of the Action Cycle. Visceral response is
 at the lowest level: the control of simple muscles
 and sensing the state of the world and body. The
@@ -1956,7 +1956,7 @@ Or to cool a room most quickly, should you set the air conditioner
 thermostat to its lowest temperature setting?
 If you think that the room or oven will cool or heat faster if the
 thermostat is turned all the way to the maximum setting, you are
-wrong--you hold an erroneous folk theory of the heating and cooling system. One commonly held folk theory of the working of a
+wrong, you hold an erroneous folk theory of the heating and cooling system. One commonly held folk theory of the working of a
 thermostat is that it is like a valve: the thermostat controls how
 much heat (or cold) comes out of the device. Hence, to heat or cool
 something most quickly, set the thermostat so that the device is on
@@ -2017,7 +2017,7 @@ a reassuring sign that work is in progress. When the delay can be
 predicted, some systems provide time estimates as well as progress
 bars to indicate how far along the task has gone. More systems
 should adopt these sensible displays to provide timely and meaningful feedback of results.
-Some studies show it is wise to underpredict--that is, to say an
+Some studies show it is wise to underpredict, that is, to say an
 operation will take longer than it actually will. When the system
 computes the amount of time, it can compute the range of possible
 them outward, and when that failed, they would push harder. The proper design,
@@ -2054,7 +2054,7 @@ Now consider Tom's point of view. "I really had a hard day," Tom
 explains. "I woke up late because my alarm clock failed to go off: I
 didn't even have time for my morning coffee. Then I couldn't find
 a parking spot because I was late. And there wasn't any coffee in
-the office machine; it was all out. None of this was my fault--I had
+the office machine; it was all out. None of this was my fault, I had
 a run of really bad events. Yes, I was a bit curt, but who wouldn't
 be under the same circumstances?"
 Tom's colleagues don't have access to his inner thoughts or to his
@@ -2099,7 +2099,7 @@ Consider the normal mathematics curriculum, which continues
 relentlessly on its way, each new lesson assuming full knowledge
 and understanding of all that has passed before. Even though each
 point may be simple, once you fall behind it is hard to catch up.
-The result: mathematics phobia--not because the material is difficult, but because it is taught so that difficulty in one stage hinders
+The result: mathematics phobia, not because the material is difficult, but because it is taught so that difficulty in one stage hinders
 further progress. The problem is that once failure starts, it is soon
 generalized by self-blame to all of mathematics. Similar processes
 are at work with technology. The vicious cycle starts: if you fail
@@ -2109,7 +2109,7 @@ you believe you can't, so you don't even try. The result is that you
 can't, just as you thought.
 You're trapped in a self-fulfilling prophecy.
 Just as we learn to give up after repeated failure, we can learn optimistic, positive responses to life. For years, psychologists focused
-upon the gloomy story of how people failed, on the limits of human abilities, and on psychopathologies--depression, mania, paranoia, and so on. But the twenty-first century sees a new approach:
+upon the gloomy story of how people failed, on the limits of human abilities, and on psychopathologies, depression, mania, paranoia, and so on. But the twenty-first century sees a new approach:
 to focus upon a positive psychology, a culture of positive thinking,
 of feeling good about oneself. In fact, the normal emotional state
 of most people is positive. When something doesn't work, it can
@@ -2128,10 +2128,10 @@ Failure can be such a powerful learning tool that many designers
 take pride in their failures that happen while a product is still in
 development. One design firm, IDEO, has it as a creed: "Fail often,
 fail fast," they say, for they know that each failure teaches them a
-lot about what to do right. Designers need to fail, as do researchers. I have long held the belief--and encouraged it in my students
-and employees--that failures are an essential part of exploration
+lot about what to do right. Designers need to fail, as do researchers. I have long held the belief, and encouraged it in my students
+and employees, that failures are an essential part of exploration
 and creativity. If designers and researchers do not sometimes fail, it
-is a sign that they are not trying hard enough--they are not thinking the great creative thoughts that will provide breakthroughs in
+is a sign that they are not trying hard enough, they are not thinking the great creative thoughts that will provide breakthroughs in
 how we do things. It is possible to avoid failure, to always be safe.
 But that is also the route to a dull, uninteresting life.
 The designs of our products and services must also follow this
@@ -2140,9 +2140,9 @@ some advice:
 Do not blame people when they fail to use your products properly. Take people's difficulties as signifiers of where the product can be improved.
 Eliminate all error messages from electronic or computer systems.
 Instead, provide help and guidance.
-Make it possible to correct problems directly from help and guidance messages. Allow people to continue with their task: Don't impede progress--help make it smooth and continuous. Never make people start over. Assume that what people have done is partially correct, so if it is inappropriate, provide the guidance that allows them to correct the problem and be on their way. Think positively, for yourself and for the people you interact with.
+Make it possible to correct problems directly from help and guidance messages. Allow people to continue with their task: Don't impede progress, help make it smooth and continuous. Never make people start over. Assume that what people have done is partially correct, so if it is inappropriate, provide the guidance that allows them to correct the problem and be on their way. Think positively, for yourself and for the people you interact with.
 Falsely Blaming Yourself
-I have studied people making errors--sometimes serious ones--
+I have studied people making errors, sometimes serious ones,
 with mechanical devices, light switches and fuses, computer operating systems and word processors, even airplanes and nuclear
 power plants. Invariably people feel guilty and either try to hide
 the error or blame themselves for "stupidity" or "clumsiness." I
@@ -2244,7 +2244,7 @@ edition of this book have been removed. I look forward to great improvements in 
 and lower costs of displays make it possible to implement the ideas.
 My thermostat, for example (designed by Nest Labs), has a colorful
 display that is normally off, turning on only when it senses that I
-F IGU RE 2 .6. A Thermostat with an Explicit Conceptual Model. This thermostat, manufactured by Nest Labs,
+F IGU RE 2.6. A Thermostat with an Explicit Conceptual Model. This thermostat, manufactured by Nest Labs,
 helps people form a good conceptual model of its operation. Photo A shows the thermostat. The background, blue,
 indicates that it is now cooling the home. The current temperature is 75°F (24°C) and the target temperature is 72°F
 (22°C), which it expects to reach in 20 minutes. Photo B
@@ -2270,7 +2270,7 @@ Many machines are programmed to be very fussy about the form
 of input they require, where the fussiness is not a requirement of
 the machine but due to the lack of consideration for people in the
 design of the software. In other words: inappropriate programming. Consider these examples.
-Many of us spend hours filling out forms on computers--forms
+Many of us spend hours filling out forms on computers, forms
 that require names, dates, addresses, telephone numbers, monetary sums, and other information in a fixed, rigid format. Worse,
 often we are not even told the correct format until we get it wrong.
 Why not figure out the variety of ways a person might fill out a
@@ -2382,7 +2382,7 @@ combine? Because neither alone will suffice.
 It is easy to demonstrate the faulty nature of human knowledge
 and memory. The psychologists Ray Nickerson and Marilyn Adams
 showed that people do not remember what common coins look
-like (Figure 3.1). Even though the example is for the American onecent piece, the penny, the finding holds true for currencies across
+like. Even though the example is for the American onecent piece, the penny, the finding holds true for currencies across
 the world. But despite our ignorance of the coins' appearance, we
 use our money properly.
 Why the apparent discrepancy between the precision of behavior
@@ -2395,7 +2395,7 @@ this is an old study using American coins, the results still hold true today usi
 of any currency. (From Nickerson & Adams, 1979, Cognitive Psychology, 11 (3). Reproduced with
 permission of Academic Press via Copyright Clearance Center.)
 edge required for precise behavior has to be in the head. It can be
-distributed--partly in the head, partly in the world, and partly in
+distributed, partly in the head, partly in the world, and partly in
 the constraints of the world.
 Precise Behavior from Imprecise Knowledge
 Precise behavior can emerge from imprecise knowledge for four
@@ -2411,7 +2411,7 @@ the combined knowledge in the head and in the world is sufficient to
 distinguish an appropriate choice from all others.
 things as the order in which parts can go together and the ways
 by which an object can be moved, picked up, or otherwise manipulated. This is knowledge in the world. Each object has physical
-features--projections, depressions, screw threads, appendages--
+features, projections, depressions, screw threads, appendages,
 that limit its relationships with other objects, the operations that
 can be performed on it, what can be attached to it, and so on.
 head. Cultural constraints and conventions are learned artificial restrictions on behavior that reduce the set of likely actions, in many
@@ -2431,9 +2431,9 @@ copying their behavior or getting them to do the required actions.
 It is actually quite amazing how often it is possible to hide one's
 ignorance, to get by without understanding or even much interest.
 Although it is best when people have considerable knowledge and
-experience using a particular product--knowledge in the head--
-the designer can put sufficient cues into the design--knowledge
-in the world--that good performance results even in the absence
+experience using a particular product, knowledge in the head,
+the designer can put sufficient cues into the design, knowledge
+in the world, that good performance results even in the absence
 of previous knowledge. Combine the two, knowledge in the head
 and in the world, and performance is even better. How can the
 designer put knowledge into the device itself?
@@ -2451,7 +2451,7 @@ interpreted and usable.
 Whenever knowledge needed to do a task is readily available in
 the world, the need for us to learn it diminishes. For example, we
 lack knowledge about common coins, even though we recognize
-them just fine (Figure 3.1). In knowing what our currency looks
+them just fine. In knowing what our currency looks
 like, we don't need to know all the details, simply sufficient knowledge to distinguish one value of currency from another. Only a
 small minority of people must know enough to distinguish counterfeit from legitimate money.
 Or consider typing. Many typists have not memorized the keyboard. Usually each key is labeled, so nontypists can hunt and peck
@@ -2478,7 +2478,7 @@ tasks done. Because so much knowledge is available in the environment, it is sur
 reason people can function well in their environment and still be
 unable to describe what they do.
 People function through their use of two kinds of knowledge:
-knowledge of and knowledge how. Knowledge of--what psychologists call declarative knowledge--includes the knowledge of facts
+knowledge of and knowledge how. Knowledge of, what psychologists call declarative knowledge, includes the knowledge of facts
 key out of the ignition of a Saab car, the gearshift must be in reverse." Declarative knowledge is easy to write and to teach. Note
 that knowledge of the rules does not mean they are followed. The
 drivers in many cities are often quite knowledgeable about the official driving regulations, but they do not necessarily obey them.
@@ -2486,7 +2486,7 @@ Moreover, the knowledge does not have to be true. New York City
 is actually south of Rome. China has only slightly more people
 than India (roughly 10 percent). People may know many things:
 that doesn't mean they are true.
-Knowledge how--what psychologists call procedural knowledge--
+Knowledge how, what psychologists call procedural knowledge,
 is the knowledge that enables a person to be a skilled musician,
 to return a serve in tennis, or to move the tongue properly when
 saying the phrase "frightening witches." Procedural knowledge is
@@ -2563,7 +2563,7 @@ the website Wikicoins.com:
 Someday, a leading psychologist may weigh in on one of the perplexing
 questions of our time: if the American public was constantly confusing
 the Susan B. Anthony dollar with the roughly similar-sized quarter, how
-come they weren't also constantly confusing the $20 bill with the identical-sized $1 bill? (James A. Capp, "Susan B. Anthony Dollar," at www.wiki
+come they weren't also constantly confusing the $20 bill with the identical-sized $1 bill? (James A. Capp, "Susan B. Anthony Dollar," at
 coins.com. Retrieved May 29, 2012)
 Here is the answer. Why not any confusion? We learn to discriminate among things by looking for distinguishing features. In
 the United States, size is one major way of distinguishing among
@@ -2678,7 +2678,7 @@ home that an adventuresome person might attempt to repair include a door lock, t
 to have tens of parts. What has to be remembered to be able to put
 the parts together again in a proper order? Not as much as might
 appear from an initial analysis. In the extreme case, if there are ten
-parts, there are 10! (ten factorial) different ways in which to reassemble them--a little over 3.5 million alternatives.
+parts, there are 10! (ten factorial) different ways in which to reassemble them, a little over 3.5 million alternatives.
 But few of these possibilities are possible: there are numerous
 physical constraints on the ordering. Some pieces must be assembled before it is even possible to assemble the others. Some pieces
 are physically constrained from fitting into the spots reserved for
@@ -2691,7 +2691,7 @@ less visible part (bottom, side, or interior); wood screws and machine screws lo
 of materials. In the end, the apparently large number of decisions
 is reduced to only a few choices that should have been learned
 or otherwise noted during the disassembly. The constraints by
-themselves are often not sufficient to determine the proper reassembly of the device--mistakes do get made--but the constraints
+themselves are often not sufficient to determine the proper reassembly of the device, mistakes do get made, but the constraints
 reduce the amount that must be learned to a reasonable quantity.
 Constraints are powerful tools for the designer: they are examined in detail in Chapter 4.
 Memory Is Knowledge in the Head
@@ -2755,8 +2755,8 @@ the security requirements at schools, businesses, and government are technologis
 They understand crime, but not human behavior. They believe
 that "strong" passwords, ones difficult to guess, are required,
 and that they must be changed frequently. They do not seem
-to recognize that we now need so many passwords--even easy
-ones--that it is difficult to remember which goes with which requirement. This creates a new layer of vulnerability.
+to recognize that we now need so many passwords, even easy
+ones, that it is difficult to remember which goes with which requirement. This creates a new layer of vulnerability.
 The more complex the password requirements, the less secure
 the system. Why? Because people, unable to remember all these
 combinations, write them down. And then where do they store this
@@ -2901,8 +2901,8 @@ Short-term memory is invaluable in the performance of everyday
 tasks, in letting us remember words, names, phrases, and parts
 of tasks: hence its alternative name, working memory. But the material being maintained in STM is quite fragile. Get distracted by
 some other activity and, poof, the stuff in STM disappears. It is capable of holding a postal code or telephone number from the time
-you look it up until the time it is used--as long as no distractions
-occur. Nine- or ten-digit numbers give trouble, and when the number starts to exceed that--don't bother. Write it down. Or divide
+you look it up until the time it is used, as long as no distractions
+occur. Nine- or ten-digit numbers give trouble, and when the number starts to exceed that, don't bother. Write it down. Or divide
 the number into several shorter segments, transforming the long
 number into meaningful chunks.
 Memory experts use special techniques, called mnemonics, to
@@ -2937,7 +2937,7 @@ can this be? I suspect that STM holds something akin to a pointer
 to an already encoded item in long-term memory, which means
 the memory capacity is the number of pointers it can keep. This
 would account for the fact that the length or complexity of the item
-has little impact--simply the number of items. It doesn't neatly
+has little impact, simply the number of items. It doesn't neatly
 account for the fact that we make acoustical errors in STM, unless
 the pointers are held in a kind of acoustical memory. This remains
 an open topic for scientific exploration.
@@ -2991,8 +2991,8 @@ kinds of units should be used. Whatever the size, it is so large as
 not to impose any practical limit.
 The role of sleep in the strengthening of LTM is still not well understood, but there are numerous papers investigating the topic.
 One possible mechanism is that of rehearsal. It has long been
-known that rehearsal of material--mentally reviewing it while still
-active in working memory (STM)--is an important component of
+known that rehearsal of material, mentally reviewing it while still
+active in working memory (STM), is an important component of
 the formation of long-term memory traces. "Whatever makes you
 rehearse during sleep is going to determine what you remember
 later, and conversely, what you're going to forget," said Professor
@@ -3000,7 +3000,7 @@ Ken Paller of Northwestern University, one of the authors of a recent study on t
 But although rehearsal in sleep strengthens memories, it might
 also falsify them: "Memories in our brain are changing all of the
 time. Sometimes you improve memory storage by rehearsing all
-the details, so maybe later you remember better--or maybe worse
+the details, so maybe later you remember better, or maybe worse
 if you've embellished too much."
 Remember how you answered this question from Chapter 2?
 In the house you lived in three houses ago, as you entered the front door,
@@ -3137,7 +3137,7 @@ I am sure all of you remember the conversion equation:
 Plug in 55 for °F, and ºC = (55-32) × 5 / 9 = 12.8°. But most people
 can't do this without pencil and paper because there are too many
 intermediate numbers to maintain in STM.
-Want a simpler way? Try this approximation--you can do it in
+Want a simpler way? Try this approximation, you can do it in
 your head, there is no need for paper or pencil:
 °C = (°F-30) / 2
 Plug in 55 for °F, and ºC = (55-30) / 2 = 12.5º. Is the equation an
@@ -3178,7 +3178,7 @@ special exercises to convince riders that this is what they are doing.
 You can test this counterintuitive concept on a bicycle or motorcycle by getting up to a comfortable speed, placing the palm of the
 hand on the end of the left handlebar, and gently pushing it forward.
 The handlebars and front wheel will turn to the right and the body
-will lean to the left, resulting in the bike--and the handlebars--
+will lean to the left, resulting in the bike, and the handlebars,
 turning to the left.
 Professor Sayeki was fully aware of this contradiction between
 his mental scheme and reality, but he wanted his memory aid to
@@ -3276,7 +3276,7 @@ are common numbers and a familiar pattern for a takeoff. "Frasca
 of these instructions. The first critical item to remember is to turn
 left to a compass direction of 090, then climb to an altitude of 2,000
 feet. Write those two numbers down. Enter the radio frequency
-124.3 into the radio as you hear it--but most of the time this frequency is known in advance, so the radio is probably already set
+124.3 into the radio as you hear it, but most of the time this frequency is known in advance, so the radio is probably already set
 to it. All you have to do is look at it and see that it is set properly.
 Similarly, setting the "squawk box to 5270" is the special code the
 airplane sends whenever it is hit by a radar signal, identifying the
@@ -3335,8 +3335,8 @@ might still forget the book.)
 There are two different aspects to a reminder: the signal and the
 message. Just as in doing an action we can distinguish between
 knowing what can be done and knowing how to do it, in reminding
-we must distinguish between the signal--knowing that something
-is to be remembered, and the message--remembering the information itself. Most popular reminding methods typically provide
+we must distinguish between the signal, knowing that something
+is to be remembered, and the message, remembering the information itself. Most popular reminding methods typically provide
 only one or the other of these two critical aspects. The famous "tie
 a string around your finger" reminder provides only the signal. It
 gives no hint of what is to be remembered. Writing a note to yourself
@@ -3351,7 +3351,7 @@ can be effective: the bing of my cell phone reminds me of the next
 appointment. Location-based reminders can be effective in giving
 the cue at the precise place where it will be needed. All the knowledge needed can reside in the world, in our technology.
 The need for timely reminders has created loads of products that
-make it easier to put the knowledge in the world--timers, diaries,
+make it easier to put the knowledge in the world, timers, diaries,
 calendars. The need for electronic reminders is well known, as the
 proliferation of apps for smart phones, tablets, and other portable
 devices attests. Yet surprisingly in this era of screen-based devices,
@@ -3365,8 +3365,8 @@ The Tradeoff Between Knowledge
 in the World and in the Head
 Knowledge in the world and knowledge in the head are both essential in our daily functioning. But to some extent we can choose
 to lean more heavily on one or the other. That choice requires a
-tradeoff--gaining the advantages of knowledge in the world
-means losing the advantages of knowledge in the head (Table 3.1).
+tradeoff, gaining the advantages of knowledge in the world
+means losing the advantages of knowledge in the head.
 Knowledge in the world acts as its own reminder. It can help
 us recover structures that we otherwise would forget. Knowledge
 in the head is efficient: no search and interpretation of the environment is required. The tradeoff is that to use our knowledge in
@@ -3412,7 +3412,7 @@ skills of the graphics and industrial
 designer play major roles.
 Nothing needs to be visible, which
 gives more freedom to the designer.
-This leads to cleaner, more pleasing appearance--at the cost of ease
+This leads to cleaner, more pleasing appearance, at the cost of ease
 of use at first encounter, learning,
 and remembering.
 is ephemeral: here now, gone later. We can't count on something
@@ -3454,8 +3454,8 @@ Wegner labels as "cybermind," the principle is basically the same.
 The cybermind doesn't always produce the answer, but it can
 produce sufficient clues so that we can generate the answer. Even
 where the technology produces the answer, it is often buried in a
-list of potential answers, so we have to use our own knowledge--
-or the knowledge of our friends--to determine which of the potential items is the correct one.
+list of potential answers, so we have to use our own knowledge,
+or the knowledge of our friends, to determine which of the potential items is the correct one.
 What happens when we rely too much upon external knowledge,
 be it knowledge in the world, knowledge of friends, or knowledge
 provided by our technology? On the one hand, there no such thing
@@ -3651,7 +3651,7 @@ toward them.
 Some cultures represent the time line vertically: up for the future,
 down for the past. Other cultures have rather different views. For
 example, does the future lie ahead or behind? To most of us, the
-question makes no sense: of course, the future lies ahead--the past
+question makes no sense: of course, the future lies ahead, the past
 is behind us. We speak this way, discussing the "arrival" of the future; we are pleased that many unfortunate events of the past have
 been "left behind."
 But why couldn't the past be in front of us and the future behind? Does that sound strange? Why? We can see what is in front
@@ -3690,8 +3690,8 @@ The choice of metaphor dictates the proper design for interaction. Similar issue
 the scrolling control move the text or the window? This was a
 fierce debate in the early years of display terminals, long before the
 development of modern computer systems. Eventually, there was
-mutual agreement that the cursor arrow keys--and then, later on,
-the mouse--would follow the moving window metaphor. Move
+mutual agreement that the cursor arrow keys, and then, later on,
+the mouse, would follow the moving window metaphor. Move
 the window down to see more text at the bottom of the screen.
 What this meant in practice is that to see more text at the bottom
 of the screen, move the mouse down, which moves the window
@@ -3761,7 +3761,7 @@ upon the knowledge in the world: how designers can provide
 the critical information that allows people to know what to do,
 even when experiencing an unfamiliar device or situation.
 Let me illustrate with an example: building a motorcycle
-from a Lego set (a children's construction toy). The Lego motorcycle shown in Figure 4.1 has fifteen pieces, some rather specialized. Of those fifteen pieces, only two pairs are alike--two
+from a Lego set (a children's construction toy). The Lego motorcycle shown in Figure 4.1 has fifteen pieces, some rather specialized. Of those fifteen pieces, only two pairs are alike, two
 rectangles with the word police on them, and the two hands of
 in pieces (B). It has fifteen pieces so cleverly constructed that even an adult can put
 them together. The design exploits constraints to specify just which pieces fit where.
@@ -3771,8 +3771,8 @@ the user from putting the head backward on the body or the pieces labeled "polic
 upside down.
 the policeman. Other pieces match one another in size and shape
 but are different colors. So, a number of the pieces are physically
-interchangeable--that is, the physical constraints are not sufficient
-to identify where they go--but the appropriate role for every single
+interchangeable, that is, the physical constraints are not sufficient
+to identify where they go, but the appropriate role for every single
 piece of the motorcycle is still unambiguously determined. How?
 By combining cultural, semantic, and logical constraints with the
 physical ones. As a result, it is possible to construct the motorcycle
@@ -3786,8 +3786,8 @@ shapes of the parts suggested their operation. Physical constraints
 limited what parts would fit together. Cultural and semantic constraints provided strong restrictions on what would make sense
 for all but one of the remaining pieces, and with just one piece left
 and only one place it could possibly go, simple logic dictated the
-placement. These four classes of constraints--physical, cultural,
-semantic, and logical--seem to be universal, appearing in a wide
+placement. These four classes of constraints, physical, cultural,
+semantic, and logical, seem to be universal, appearing in a wide
 variety of situations.
 Constraints are powerful clues, limiting the set of possible actions. The thoughtful use of constraints in design lets people readily determine the proper course of action, even in a novel situation.
 Four Kinds of Constraints:
@@ -3797,7 +3797,7 @@ peg cannot fit into a small hole. With the Lego motorcycle, the
 windshield would fit in only one place. The value of physical constraints is that they rely upon properties of the physical world for
 their operation; no special training is necessary. With the proper
 use of physical constraints, there should be only a limited number
-of possible actions--or, at least, desired actions can be made obvious, usually by being especially salient.
+of possible actions, or, at least, desired actions can be made obvious, usually by being especially salient.
 Physical constraints are made more effective and useful if they are
 easy to see and interpret, for then the set of actions is restricted before anything has been done. Otherwise, a physical constraint prevents a wrong action from succeeding only after it has been tried.
 The traditional cylindrical battery, Figure 4.2A, lacks sufficient
@@ -3840,13 +3840,13 @@ to a single orientation. So why can't our everyday batteries be
 the same?
 Why does inelegant design persist for so long? This is called the
 legacy problem, and it will come up several times in this book. Too
-many devices use the existing standard--that is the legacy. If the
+many devices use the existing standard, that is the legacy. If the
 symmetrical cylindrical battery were changed, there would also
 have to be a major change in a huge number of products. The new
 batteries would not work in older equipment, nor the old batteries
 in new equipment. Microsoft's design of contacts would allow us
 to continue to use the same batteries we are used to, but the products would have to switch to the new contacts. Two years after Microsoft's introduction of InstaLoad, despite positive press, I could
-find no products that use them--not even Microsoft products.
+find no products that use them, not even Microsoft products.
 Locks and keys suffer from a similar problem. Although it is usually easy to distinguish the smooth top part of a key from its jagged
 underside, it is difficult to tell from the lock just which orientation of the key is required, especially in dark environments. Many
 electrical and electronic plugs and sockets have the same problem.
@@ -3869,7 +3869,7 @@ affect the decision of whether to purchase something, but still, the
 lack of attention to customer needs on even simple things is often
 symptomatic of larger issues that have greater impact.
 Note that a superior solution would be to solve the fundamental
-need--solving the root need. After all, we don't really care about
+need, solving the root need. After all, we don't really care about
 keys and locks: what we need is some way of ensuring that only
 authorized people can get access to whatever is being locked.
 Instead of redoing the shapes of physical keys, make them irrelevant. Once this is recognized, a whole set of solutions present
@@ -3881,7 +3881,7 @@ the pocket or carrying case. Biometric devices could identify the
 person through face or voice recognition, fingerprints, or other
 biometric measures, such as iris patterns. This approach is discussed in Chapter 3, page 91.
 Each culture has a set of allowable actions for social situations.
-Thus, in our own culture we know how to behave in a restaurant--
+Thus, in our own culture we know how to behave in a restaurant,
 even one we have never been to before. This is how we manage
 to cope when our host leaves us alone in a strange room, at a
 strange party, with strange people. And this is why we sometimes
@@ -3967,7 +3967,7 @@ conventions have applied at one time or another. Today, worldwide
 standards govern many traffic situations: Drive on only one side of
 the street. The first car into an intersection has precedence. If both
 arrive at the same time, the car on the right (or left) has precedence.
-When merging traffic lanes, alternate cars--one from that lane,
+When merging traffic lanes, alternate cars, one from that lane,
 then one from this. The last rule is more of an informal convention:
 it is not part of any rule book that I am aware of, and although it
 is very nicely obeyed in the California streets on which I drive, the
@@ -3995,7 +3995,7 @@ In Chapter 1 we encountered the sad story of my friend who was
 trapped between sets of glass doors at a post office, trapped because there were no clues to the doors' operation. To operate a
 door, we have to find the side that opens and the part to be manipulated; in other words, we need to figure out what to do and where
 to do it. We expect to find some visible signal, a signifier, for the
-correct operation: a plate, an extension, a hollow, an indentation--
+correct operation: a plate, an extension, a hollow, an indentation,
 something that allows the hand to touch, grasp, turn, or fit into.
 This tells us where to act. The next step is to figure out how: we
 must determine what operations are permitted, in part by using
@@ -4011,13 +4011,13 @@ push, or slide, then it is a failure, poorly designed.
 Consider the hardware for an unlocked door. It need not have
 any moving parts: it can be a fixed knob, plate, handle, or groove.
 Not only will the proper hardware operate the door smoothly, but
-it will also indicate just how the door is to be operated: it will incorporate clear and unambiguous clues--signifiers. Suppose the
+it will also indicate just how the door is to be operated: it will incorporate clear and unambiguous clues, signifiers. Suppose the
 door opens by being pushed. The easiest way to indicate this is to
 have a plate at the spot where the pushing should be done.
 Flat plates or bars can clearly and unambiguously signify both
 the proper action and its location, for their affordances constrain
 the possible actions to that of pushing. Remember the discussion
-of the fire door and its panic bar in Chapter 2 (Figure 2.5, page 60)?
+of the fire door and its panic bar in Chapter 2 ?
 The panic bar, with its large horizontal surface, often with a secondary color on the part intended to be pushed, provides a good
 example of an unambiguous signifier. It very nicely constrains
 improper behavior when panicked people press against the door
@@ -4050,7 +4050,7 @@ inside, it is obvious that there is no room for the door to open inward;
 therefore, to push the door seems contradictory. New and infrequent users of this door usually reject pushing and open it by pulling, which often requires them to use fingernails, knife blades, or
 more ingenious methods to pry it open. A similar, counterintuitive
 type of design was the source of my difficulties in emptying the
-dirty water from my sink in a London hotel (Figure 1.4, page 17).
+dirty water from my sink in a London hotel.
 Appearances deceive. I have seen people trip and fall when
 they attempted to push open a door that worked automatically,
 the door opening inward just as they attempted to push against
@@ -4078,7 +4078,7 @@ problems in industry could be dangerous. In many control rooms,
 row upon row of identical-looking switches confront the operators.
 How do they avoid the occasional error, confusion, or accidental
 bumping against the wrong control? Or mis-aim? They don't. Fortunately, industrial settings are usually pretty robust. A few errors
-every now and then are not important--usually.
+every now and then are not important, usually.
 One type of popular small airplane has identical-looking switches
 for flaps and for landing gear, right next to one another. You might
 be surprised to learn how many pilots, while on the ground, have
@@ -4251,7 +4251,7 @@ canceled.
 Constraints That Force the Desired Behavior
 Forcing functions are a form of physical constraint: situations in
 which the actions are constrained so that failure at one stage prevents the next step from happening. Starting a car has a forcing
-function associated with it--the driver must have some physical
+function associated with it, the driver must have some physical
 object that signifies permission to use the car. In the past, it was a
 physical key to unlock the car doors and also to be placed into the
 ignition switch, which allowed the key to turn on the electrical system and, if rotated to its extreme position, to activate the engine.
@@ -4297,7 +4297,7 @@ when the operator is incapacitated.
 A lock-in keeps an operation active, preventing someone from prematurely stopping it. Standard lock-ins exist on many computer
 applications, where any attempt to exit the application without
 saving work is prevented by a message prompt asking whether
-that is what is really wanted (Figure 4. 6). These are so effective that
+that is what is really wanted. These are so effective that
 I use them deliberately as my standard way of exiting. Rather than
 saving a file and then exiting the program, I simply exit, knowing
 that I will be given a simple way to save my work. What was once
@@ -4401,7 +4401,7 @@ use the keypad inside the elevator to indicate their destination
 floor. As a result, five people might get into the same elevator each
 wanting a different floor. With destination control, the destination
 keypads are located in the hallway outside the elevators and there
-are no keypads inside the elevators (Figure 4.8A and D). People
+are no keypads inside the elevators. People
 are directed to whichever elevator will most efficiently reach their
 floor. Thus, if there were five people desiring elevators, they might
 be assigned to five different elevators. The result is faster trips for
@@ -4412,7 +4412,7 @@ Now, decades later, it is starting to appear more frequently as developers of ta
 better service to passengers, or equal service with fewer elevators.
 Horrors! As Figure 4.8D confirms, there are no controls inside the
 elevator to specify a floor. What if passengers change their minds
-F IG U R E 4 . 8 . Destination-Control Elevators. In a destinationcontrol system, the desired destination floor is entered into the control
+F IG U R E 4. 8. Destination-Control Elevators. In a destinationcontrol system, the desired destination floor is entered into the control
 panel outside the elevators (A and B). After entering the destination
 floor into B, the display directs the traveler to the appropriate elevator,
 as shown in C, where "32" has been entered as the desired floor destination, and the person is directed to elevator "L" (the first elevator on the
@@ -4522,7 +4522,7 @@ the inventor of the scheme, it works as long as you always use
 two hands to adjust both faucets simultaneously. It fails miserably, however, when one hand is used to alternate between the two
 controls. Then you cannot remember which direction does what.
 Once again, notice that this can be corrected without replacing the
-individual faucets: just replace the handles with blades. It is psychological perceptions that matter--the conceptual model--not
+individual faucets: just replace the handles with blades. It is psychological perceptions that matter, the conceptual model, not
 physical consistency.
 The operation of faucets needs to be standardized so that the
 psychological conceptual model of operation is the same for all
@@ -4535,7 +4535,7 @@ round ones? I leave this as an exercise for the reader.
 What about the evaluation problem? Feedback in the use of most
 faucets is rapid and direct, so turning them the wrong way is easy
 to discover and correct. The evaluate-action cycle is easy to traverse.
-As a result, the discrepancy from normal rules is often not noticed--
+As a result, the discrepancy from normal rules is often not noticed,
 unless you are in the shower and the feedback occurs when you
 scald or freeze yourself. When the faucets are far removed from the
 spout, as is the case where the faucets are located in the center of
@@ -4546,8 +4546,8 @@ the temperature rather difficult. Turn the faucet the wrong way and
 then dance around inside the shower while the water is scalding
 hot or freezing cold, madly turning the faucet in what you hope is
 the correct direction, hoping the temperature will stabilize quickly.
-Here the problem comes from the properties of fluid flow--it takes
-time for water to travel the 2 meters or so of pipe that might connect the faucets with the spout--so it is not easily remedied. But
+Here the problem comes from the properties of fluid flow, it takes
+time for water to travel the 2 meters or so of pipe that might connect the faucets with the spout, so it is not easily remedied. But
 the problem is exacerbated by poor design of the controls.
 Now let's turn to the modern single-spout, single-control faucet. Technology to the rescue. Move the control one way, it adjusts temperature. Move it another, it adjusts volume. Hurrah!
 We control exactly the variables of interest, and the mixing spout
@@ -4576,7 +4576,7 @@ Finally, many violate the principle of desperation:
 If all else fails, standardize.
 Standardization is indeed the fundamental principle of desperation: when no other solution appears possible, simply design everything the same way, so people only have to learn once. If all
 makers of faucets could agree on a standard set of motions to control amount and temperature (how about up and down to control
-amount--up meaning increase--and left and right to control temperature, left meaning hot?), then we could all learn the standards
+amount, up meaning increase, and left and right to control temperature, left meaning hot?), then we could all learn the standards
 once, and forever afterward use the knowledge for every new faucet we encountered.
 If you can't put the knowledge on the device (that is, knowledge
 in the world), then develop a cultural constraint: standardize what
@@ -4605,7 +4605,7 @@ take out those noises and you are less certain that the connection is being made
 Real, natural sound is as essential as visual information because
 sound tells us about things we can't see, and it does so while our
 eyes are occupied elsewhere. Natural sounds reflect the complex
-interaction of natural objects: the way one part moves against another; the material of which the parts are made--hollow or solid,
+interaction of natural objects: the way one part moves against another; the material of which the parts are made, hollow or solid,
 metal or wood, soft or hard, rough or smooth. Sounds are generated when materials interact, and the sound tells us whether they
 are hitting, sliding, breaking, tearing, crumbling, or bouncing. Experienced mechanics can diagnosis the condition of machinery just
 by listening. When sounds are generated artificially, if intelligently
@@ -4672,7 +4672,7 @@ cars. Nissan wondered whether a hybrid automobile should sound
 like tweeting birds. Some manufacturers thought all cars should
 sound the same, with standardized sounds and sound levels,
 making it easier for everyone to learn how to interpret them. Some
-blind people thought they should sound like cars--you know, gasoline engines, following the old tradition that new technologies
+blind people thought they should sound like cars, you know, gasoline engines, following the old tradition that new technologies
 must always copy the old.
 Skeuomorphic is the technical term for incorporating old, familiar ideas into new technologies, even though they no longer
 play a functional role. Skeuomorphic designs are often comfortable for traditionalists, and indeed the history of technology
@@ -4768,7 +4768,7 @@ issues, they are blamed for not following the directions properly,
 or for not being fully alert and attentive.
 Understanding Why There Is Error
 Error occurs for many reasons. The most common is in the nature
-of the tasks and procedures that require people to behave in unnatural ways--staying alert for hours at a time, providing precise,
+of the tasks and procedures that require people to behave in unnatural ways, staying alert for hours at a time, providing precise,
 accurate control specifications, all the while multitasking, doing
 several things at once, and subjected to multiple interfering activities. Interruptions are a common reason for error, not helped by
 designs and procedures that assume full, dedicated attention yet
@@ -4823,7 +4823,7 @@ unconsciousness was not considered a contributory factor." The Air
 Force, to nobody's surprise, disagreed with the criticism. They argued that they had done a thorough review and that their conclusion "was supported by clear and convincing evidence." Their only
 fault was that the report "could have been more clearly written."
 It is only slightly unfair to parody the two reports this way:
-Air Force: It was pilot error--the pilot failed to take corrective action.
+Air Force: It was pilot error, the pilot failed to take corrective action.
 Inspector General: That's because the pilot was probably unconscious.
 Air Force: So you agree, the pilot failed to correct the problem.
 Root cause analysis is intended to determine the underlying cause
@@ -4955,12 +4955,12 @@ deliberate violations, by definition, are intentional deviations that
 are known to be risky, with the potential of doing harm.
 Two Types of Errors: Slips and Mistakes
 Many years ago, the British psychologist James Reason and I developed a general classification of human error. We divided human
-error into two major categories: slips and mistakes (Figure 5.1). This
+error into two major categories: slips and mistakes. This
 classification has proved to be of value for both theory and practice.
 It is widely used in the study of error in such diverse areas as industrial and aviation accidents, and medical errors. The discussion gets
 a little technical, so I have kept technicalities to a minimum. This
 topic is of extreme importance to design, so stick with it.
-Human error is defined as any deviance from "appropriate" behavior. The word appropriate is in quotes because in many circumstances, the appropriate behavior is not known or is only deterF IGU R E 5 .1 . Classification of
+Human error is defined as any deviance from "appropriate" behavior. The word appropriate is in quotes because in many circumstances, the appropriate behavior is not known or is only deterF IGU R E 5.1. Classification of
 Errors. Errors have two major
 forms. Slips occur when the goal
 is correct, but the required actions
@@ -4999,7 +4999,7 @@ my stove after cooking dinner.
 A mistake occurs when the wrong goal is established or the wrong
 plan is formed. From that point on, even if the actions are executed
 properly they are part of the error, because the actions themselves are
-inappropriate--they are part of the wrong plan. With a mistake, the
+inappropriate, they are part of the wrong plan. With a mistake, the
 action that is performed matches the plan: it is the plan that is wrong.
 Mistakes have three major classes: rule-based, knowledge-based,
 and memory-lapse. In a rule-based mistake, the person has appropriately diagnosed the situation, but then decided upon an erroneous course of action: the wrong rule is being followed. In a
@@ -5013,10 +5013,10 @@ in pounds instead of kilograms.
 Example of memory-lapse mistake. A mechanic failed to complete
 troubleshooting because of distraction.
 Errors can be understood through reference to the seven stages
-of the action cycle of Chapter 2 (Figure 5.2). Mistakes are errors in setting the goal or plan, and in comparing results with
-expectations--the higher levels of cognition. Slips happen in
+of the action cycle of Chapter 2. Mistakes are errors in setting the goal or plan, and in comparing results with
+expectations, the higher levels of cognition. Slips happen in
 the execution of a plan, or in the perception or interpretation of
-the outcome--the lower stages. Memory lapses can happen at any
+the outcome, the lower stages. Memory lapses can happen at any
 of the eight transitions between stages, shown by the X's in Figure
 5.2B. A memory lapse at one of these transitions stops the action
 cycle from proceeding, and so the desired action is not completed.
@@ -5043,13 +5043,13 @@ chapter).
 Most everyday errors are slips. Intending to do one action, you
 find yourself doing another. When a person says something clearly
 and distinctly to you, you "hear" something quite different. The
-study of slips is the study of the psychology of everyday errors--
+study of slips is the study of the psychology of everyday errors,
 what Freud called "the psychopathology of everyday life." Freud
 believed that slips have hidden, dark meanings, but most are accounted for by rather simple mental mechanisms.
 An interesting property of slips is that, paradoxically, they tend
 to occur more frequently to skilled people than to novices. Why?
 Because slips often result from a lack of attention to the task.
-Skilled people--experts--tend to perform tasks automatically, under subconscious control. Novices have to pay considerable conscious attention, resulting in a relatively low occurrence of slips.
+Skilled people, experts, tend to perform tasks automatically, under subconscious control. Novices have to pay considerable conscious attention, resulting in a relatively low occurrence of slips.
 Some slips result from the similarities of actions. Or an event
 in the world may automatically trigger an action. Sometimes our
 thoughts and actions may remind us of unintended actions,
@@ -5134,7 +5134,7 @@ when in reality it is in another, has resulted in serious accidents
 and loss of life.
 It is tempting to save money and space by having a single control
 serve multiple purposes. Suppose there are ten different functions
-on a device. Instead of using ten separate knobs or switches--
+on a device. Instead of using ten separate knobs or switches,
 which would take considerable space, add extra cost, and appear
 intimidatingly complex, why not use just two controls, one to select
 the function, the other to set the function to the desired condition?
@@ -5277,7 +5277,7 @@ same powers that make us so good at dealing with the common
 and the unique lead to severe error with novel events.
 What is a designer to do? Provide as much guidance as possible
 to ensure that the current state of things is displayed in a coherent
-and easily interpreted format--ideally graphical. This is a difficult
+and easily interpreted format, ideally graphical. This is a difficult
 problem. All major decision makers worry about the complexity
 of real-world events, where the problem is often too much information, much of it contradictory. Often, decisions must be made
 quickly. Sometimes it isn't even clear that there is an incident or
@@ -5317,15 +5317,15 @@ governments. The intelligence communities are swamped with
 data. How do they decide which cases are serious? The public
 hears about their mistakes, but not about the far more frequent
 cases that they got right or about the times they ignored data as not
-being meaningful--and were correct to do so.
+being meaningful, and were correct to do so.
 If every decision had to be questioned, nothing would ever get
 done. But if decisions are not questioned, there will be major
-mistakes--rarely, but often of substantial penalty.
+mistakes, rarely, but often of substantial penalty.
 The design challenge is to present the information about the state
 of the system (a device, vehicle, plant, or activities being monitored) in a way that is easy to assimilate and interpret, as well as to
 provide alternative explanations and interpretations. It is useful
-to question decisions, but impossible to do so if every action--or
-failure to act--requires close attention.
+to question decisions, but impossible to do so if every action, or
+failure to act, requires close attention.
 This is a difficult problem with no obvious solution.
 Knowledge-based behavior takes place when the situation is novel
 enough that there are no skills or rules to cover it. In this case, a
@@ -5388,7 +5388,7 @@ during takeoff into a Pan American 747 that was taxiing on the
 same runway, killing 583 people. The KLM plane had not received
 clearance to take off, but the weather was starting to get bad and
 the crew had already been delayed for too long (even being on the
-Canary Islands was a diversion from the scheduled flight--bad
+Canary Islands was a diversion from the scheduled flight, bad
 weather had prevented their landing at their scheduled destination). And the Pan American flight should not have been on the
 runway, but there was considerable misunderstanding between
 the pilots and the air traffic controllers. Furthermore, the fog was
@@ -5446,7 +5446,7 @@ people, including four who were on the bridge. The plane should
 not have taken off because there was ice on the wings, but it had already been delayed for over an hour and a half; this and other factors, the NTSB reported, "may have predisposed the crew to hurry."
 The accident occurred despite the first officer's attempt to warn
 the captain, who was flying the airplane (the captain and first
-officer--sometimes called the copilot--usually alternate flying
+officer, sometimes called the copilot, usually alternate flying
 roles on different legs of a trip). The NTSB report quotes the flight
 deck recorder's documenting that "although the first officer expressed concern that something 'was not right' to the captain four
 times during the takeoff, the captain took no action to reject the
@@ -5533,7 +5533,7 @@ their own errors, they might be fined or punished. Moreover, their
 friends may make fun of them. If a person reports that someone
 else made an error, this may lead to severe personal repercussions.
 Finally, most institutions do not wish to reveal errors made by their
-staff. Hospitals, courts, police systems, utility companies--all are
+staff. Hospitals, courts, police systems, utility companies, all are
 reluctant to admit to the public that their workers are capable of
 error. These are all unfortunate attitudes.
 The only way to reduce the incidence of errors is to admit their
@@ -5650,7 +5650,7 @@ the otherwise deviant observation.
 I've misinterpreted highway signs, as I'm sure most drivers have.
 My family was traveling from San Diego to Mammoth Lakes, California, a ski area about 400 miles north. As we drove, we noticed
 more and more signs advertising the hotels and gambling casinos
-advertise a long way off--there is even a billboard in San Diego--
+advertise a long way off, there is even a billboard in San Diego,
 but this seems excessive, advertising on the road to Mammoth."
 We stopped for gasoline and continued on our journey. Only later,
 when we tried to find a place to eat supper, did we discover that we
@@ -5734,7 +5734,7 @@ Many systems compound the problem by making it easy to err
 but difficult or impossible to discover error or to recover from it.
 It should not be possible for one simple error to cause widespread
 damage. Here is what should be done:
-Understand the causes of error and design to minimize those causes. Do sensibility checks. Does the action pass the "common sense" test? Make it possible to reverse actions--to "undo" them--or make it harder to do what cannot be reversed. Make it easier for people to discover the errors that do occur, and make them easier to correct. Don't treat the action as an error; rather, try to help the person complete the action properly. Think of the action as an approximation to what is desired.
+Understand the causes of error and design to minimize those causes. Do sensibility checks. Does the action pass the "common sense" test? Make it possible to reverse actions, to "undo" them, or make it harder to do what cannot be reversed. Make it easier for people to discover the errors that do occur, and make them easier to correct. Don't treat the action as an error; rather, try to help the person complete the action properly. Think of the action as an approximation to what is desired.
 As this chapter demonstrates, we know a lot about errors. Thus,
 novices are more likely to make mistakes than slips, whereas experts
 are more likely to make slips. Mistakes often arise from ambiguous
@@ -5770,12 +5770,12 @@ their walking route (a unicycling clown)" (Hyman, Boss, Wise,
 McKenzie, & Caggiano, 2010).
 A large percentage of medical errors are due to interruptions.
 In aviation, where interruptions were also determined to be a
-major problem during the critical phases of flying--landing and
-takeoff--the US Federal Aviation Authority (FAA) requires what
+major problem during the critical phases of flying, landing and
+takeoff, the US Federal Aviation Authority (FAA) requires what
 it calls a "Sterile Cockpit Configuration," whereby pilots are not
 allowed to discuss any topic not directly related to the control of
 the airplane during these critical periods. In addition, the flight attendants are not permitted to talk to the pilots during these phases
-(which has at times led to the opposite error--failure to inform the
+(which has at times led to the opposite error, failure to inform the
 pilots of emergency situations).
 Establishing similar sterile periods would be of great benefit to
 many professions, including medicine and other safety-critical
@@ -5895,7 +5895,7 @@ A mistake leads me to close the wrong window.
 Now suppose I really intended to close a window. I often use a
 temporary file in a window to keep notes about the chapter I am
 working on. When I am finished with it, I close it without saving its
-contents--after all, I am finished. But because I usually have multiple windows open, it is very easy to close the wrong one. The computer assumes that all commands apply to the active window--the
+contents, after all, I am finished. But because I usually have multiple windows open, it is very easy to close the wrong one. The computer assumes that all commands apply to the active window, the
 one where the last actions had been performed (and which contains
 the text cursor). But if I reviewed the temporary window prior to
 closing it, my visual attention is focused upon that window, and
@@ -5925,7 +5925,7 @@ that something was badly off. For example, there are roughly 1,000
 Korean won to the US dollar. Suppose I wanted to transfer $1,000
 into a Korean bank account in won ($1,000 is roughly ₩1,000,000).
 But suppose I enter the Korean number into the dollar field.
-Oops--I'm trying to transfer a million dollars. Intelligent systems
+Oops, I'm trying to transfer a million dollars. Intelligent systems
 would take note of the normal size of my transactions, querying if the amount was considerably larger than normal. For me, it
 would query the million-dollar request. Less intelligent systems
 would blindly follow instructions, even though I did not have a
@@ -5973,7 +5973,7 @@ meters is a sure recipe for description-similarity errors. Internal
 modes that are not very conspicuously marked are a clear driver
 of mode errors. Situations with numerous interruptions, yet where
 the design assumes undivided attention, are a clear enabler of
-memory lapses--and almost no equipment today is designed to
+memory lapses, and almost no equipment today is designed to
 support the numerous interruptions that so many situations entail. And failure to provide assistance and visible reminders for
 performing infrequent procedures that are similar to much more
 frequent ones leads to capture errors, where the more frequent actions are performed rather than the correct ones for the situation.
@@ -5985,11 +5985,11 @@ have numerous contributing causes, no single one of which is the
 root cause of the incident.
 James Reason likes to explain this by invoking the metaphor of
 multiple slices of Swiss cheese, the cheese famous for being riddled
-with holes (Figure 5.3). If each slice of cheese represents a condition in the task being done, an accident can happen only if holes
+with holes. If each slice of cheese represents a condition in the task being done, an accident can happen only if holes
 in all four slices of cheese are lined up just right. In well-designed
 systems, there can be many equipment failures, many errors, but
 they will not lead to an accident unless they all line up precisely.
-Any leakage--passageway through a hole--is most likely blocked
+Any leakage, passageway through a hole, is most likely blocked
 at the next level. Well-designed systems are resilient against failure.
 This is why the attempt to find
 "the" cause of an accident is usually
@@ -6093,8 +6093,8 @@ the question is how to design and manage these systems so that
 they can restore services with a minimum of disruption and damage. An important approach is resilience engineering, with the goal
 of designing systems, procedures, management, and the training
 of people so they are able to respond to problems as they arise. It
-strives to ensure that the design of all these things--the equipment,
-procedures, and communication both among workers and also externally to management and the public--are continually being assessed, tested, and improved.
+strives to ensure that the design of all these things, the equipment,
+procedures, and communication both among workers and also externally to management and the public, are continually being assessed, tested, and improved.
 Thus, major computer providers can deliberately cause errors in
 their systems to test how well the company can respond. This is done
 by deliberately shutting down critical facilities to ensure that the
@@ -6104,7 +6104,7 @@ customers, the only way to test these large, complex systems is by doing so. Sma
 levels, and unexpected events that characterize real system failures.
 As Erik Hollnagel, David Woods, and Nancy Leveson, the authors of an early influential series of books on the topic, have skillfully summarized:
 Resilience engineering is a paradigm for safety management that focuses on how to help people cope with complexity under pressure to
-achieve success. It strongly contrasts with what is typical today--a
+achieve success. It strongly contrasts with what is typical today, a
 paradigm of tabulating error as if it were a thing, followed by interventions to reduce this count. A resilient organisation treats safety as a core
 value, not a commodity that can be counted. Indeed, safety shows itself
 only by the events that do not happen! Rather than view past success
@@ -6112,7 +6112,7 @@ as a reason to ramp down investments, such organisations continue to
 invest in anticipating the changing potential for failure because they
 appreciate that their knowledge of the gaps is imperfect and that their
 environment constantly changes. One measure of resilience is therefore
-the ability to create foresight--to anticipate the changing shape of risk,
+the ability to create foresight, to anticipate the changing shape of risk,
 before failure and harm occurs. (Reprinted by permission of the publishers.
 Hollnagel, Woods, & Leveson, 2006, p. 6.)
 The Paradox of Automation
@@ -6270,7 +6270,7 @@ a solution until they have determined the real problem, and even
 then, instead of solving that problem, they stop to consider a wide
 range of potential solutions. Only then will they finally converge
 upon their proposal. This process is called design thinking.
-Design thinking is not an exclusive property of designers--all
+Design thinking is not an exclusive property of designers, all
 great innovators have practiced this, even if unknowingly, regardless of whether they were artists or poets, writers or scientists, engineers or businesspeople. But because designers pride
 themselves on their ability to innovate, to find creative solutions to
 fundamental problems, design thinking has become the hallmark
@@ -6292,8 +6292,8 @@ but all are variants on the common theme: iterate through the four
 stages of observation, generation, prototyping, and testing. But
 even before this, there is one overriding principle: solve the right
 problem.
-These two components of design--finding the right problem and
-meeting human needs and capabilities--give rise to two phases of
+These two components of design, finding the right problem and
+meeting human needs and capabilities, give rise to two phases of
 the design process. The first phase is to find the right problem, the
 second is to find the right solution. Both phases use the HCD process. This double-phase approach to design led the British Design
 Council to describe it as a "double diamond." So that is where we
@@ -6304,10 +6304,10 @@ they expand the scope of the problem, diverging to examine all
 the fundamental issues that underlie it. Then they converge upon
 a single problem statement. During the solution phase of their
 studies, they first expand the space of possible solutions, the divergence phase. Finally, they converge upon a proposed solution
-(Figure 6.1). This double diverge-converge pattern was first introduced in 2005 by the British Design Council, which called it the doublediamond design process model. The Design Council divided the
-design process into four stages: "discover" and "define"--for
+. This double diverge-converge pattern was first introduced in 2005 by the British Design Council, which called it the doublediamond design process model. The Design Council divided the
+design process into four stages: "discover" and "define", for
 the divergence and convergence phases of finding the right problem,
-F I G U R E 6 . 1 . T he DoubleDiamond Model of Design.
+F I G U R E 6. 1. T he DoubleDiamond Model of Design.
 Start with an idea, and through
 the initial design research, expand the thinking to explore the
 fundamental issues. Only then is
@@ -6321,7 +6321,7 @@ Divergence
 Convergence
 Divergence
 Convergence
-and "develop" and "deliver"--for the divergence and convergence
+and "develop" and "deliver", for the divergence and convergence
 phases of finding the right solution.
 The double diverge-converge process is quite effective at freeing designers from unnecessary restrictions to the problem and
 solution spaces. But you can sympathize with a product manager
@@ -6349,13 +6349,13 @@ the right problem and fulfilling human needs. But how are these
 actually done? This is where the human-centered design process comes into play: it takes place within the double-diamond
 diverge-converge process.
 There are four different activities in the human-centered design
-process (Figure 6.2):
+process:
 These four activities are iterated;
 that is, they are repeated over and
 over, with each cycle yielding more
 insights and getting closer to the desired solution. Now let us examine
 each activity separately.
-F IGU R E 6 . 2 . The Iterative Cycle
+F IGU R E 6. 2. The Iterative Cycle
 of Human-Centered Design. Make
 observations on the intended target population, generate ideas,
 produce prototypes and test them.
@@ -6454,7 +6454,7 @@ desires, and of the reasons for their activities. As a result, these
 numerical data can give a false impression of people. But the use of
 big data and market analytics is seductive: no travel, little expense,
 and huge numbers, sexy charts, and impressive statistics, all very
-persuasive to the executive team trying to decide which new products to develop. After all, what would you trust--neatly presented,
+persuasive to the executive team trying to decide which new products to develop. After all, what would you trust, neatly presented,
 colorful charts, statistics, and significance levels based on millions
 of observations, or the subjective impressions of a motley crew of
 design researchers who worked, slept, and ate in remote villages,
@@ -6525,7 +6525,7 @@ person responded, "I would like to leave on the following Tuesday, but I have to
 learned that it wasn't sufficient to understand the sentences: we
 also had to do problem-solving, using considerable knowledge
 about such things as airport and meeting locations, traffic patterns,
-delays for getting baggage and rental cars, and of course, parking--
+delays for getting baggage and rental cars, and of course, parking,
 more than our system was capable of doing. Our initial goal was to
 understand language. The studies demonstrated that the goal was
 too limited: we needed to understand human activities.
@@ -6533,7 +6533,7 @@ Prototyping during the problem specification phase is done mainly
 to ensure that the problem is well understood. If the target population is already using something related to the new product, that
 can be considered a prototype. During the problem solution phase
 of design, then real prototypes of the proposed solution are invoked.
-Gather a small group of people who correspond as closely as possible to the target population--those for whom the product is intended. Have them use the prototypes as nearly as possible to the
+Gather a small group of people who correspond as closely as possible to the target population, those for whom the product is intended. Have them use the prototypes as nearly as possible to the
 way they would actually use them. If the device is normally used
 by one person, test one person at a time. If it is normally used by a
 group, test a group. The only exception is that even if the normal
@@ -6569,7 +6569,7 @@ understand this aspect of the design process. Why would you want
 to fail? They seem to think that all that is necessary is to determine
 the requirements, then build to those requirements. Tests, they believe, are only necessary to ensure that the requirements are met. It
 is this philosophy that leads to so many unusable systems. Deliberate tests and modifications make things better. Failures are to be
-encouraged--actually, they shouldn't be called failures: they should
+encouraged, actually, they shouldn't be called failures: they should
 be thought of as learning experiences. If everything works perfectly,
 little is learned. Learning occurs when there are difficulties.
 The hardest part of design is getting the requirements right,
@@ -6610,8 +6610,8 @@ slightly modified for the requirements of a country, they are all
 basically the same the world round. The same is true for cameras,
 computers, telephones, tablets, television sets, and refrigerators.
 Yes, there are some regional differences, but remarkably little. Even
-products specifically designed for one culture--rice cookers, for
-example--get adopted by other cultures elsewhere.
+products specifically designed for one culture, rice cookers, for
+example, get adopted by other cultures elsewhere.
 How can we pretend to accommodate all of these very different,
 very disparate people? The answer is to focus on activities, not the
 individual person. I call this activity-centered design. Let the activity
@@ -6997,7 +6997,7 @@ manufacture and distribute it. Even though the
 peeler was designed for
 someone with arthritis, it
 was advertised as a better peeler for everyone. It
-was. Even though the deF IGU RE 6 . 3. Three Vegetable Peelers. The
+was. Even though the deF IGU RE 6. 3. Three Vegetable Peelers. The
 traditional metal vegetable peeler is shown on
 the left: inexpensive, but uncomfortable. The
 OXO peeler that revolutionized the industry
@@ -7123,15 +7123,15 @@ of each of the three ways, plus
 people who will argue that it is
 too early to standardize.
 Each proposal is debated at the
-F IGU RE 6.4 . The Nonstandard Clock.
+F IGU RE 6.4. The Nonstandard Clock.
 What time is it? This clock is just as logical as the standard one, except the hands
 move in the opposite direction and "12" is
 not in its usual place. Same logic, though.
 So why is it so difficult to read? What time
 is being displayed? 7:11, of course.
 standards committee meeting where it is presented, then taken back
-to the sponsoring organization--which is sometimes a company,
-sometimes a professional society--where objections and counterobjections are collected. Then the standards committee meets again
+to the sponsoring organization, which is sometimes a company,
+sometimes a professional society, where objections and counterobjections are collected. Then the standards committee meets again
 to discuss the objections. And again and again and again. Any company that is already marketing a product that meets the proposed
 standard will have a huge economic advantage, and the debates are
 therefore often affected as much by the economics and politics of
@@ -7140,14 +7140,14 @@ guaranteed to take five years, and quite often longer.
 The resulting standard is usually a compromise among the various competing positions, oftentimes an inferior compromise.
 Sometimes the answer is to agree on several incompatible standards. Witness the existence of both metric and English units; of
 left-hand- and right-hand-drive automobiles. There are several international standards for the voltages and frequencies of electricity,
-and several different kinds of electrical plugs and sockets--which
+and several different kinds of electrical plugs and sockets, which
 cannot be interchanged.
 With all these difficulties and with the continual advances in technology, are standards really necessary? Yes, they are. Take the everyday clock. It's standardized. Consider how much trouble you
 would have telling time with a backward clock, where the hands
 revolved "counterclockwise." A few such clocks exist, primarily as
 humorous conversation pieces. When a clock truly violates standards, such as the one in Figure 6.4 on the previous page, it is difficult to determine what time is being displayed. Why? The logic
 behind the time display is identical to that of conventional clocks:
-there are only two differences--the hands rotate in the opposite
+there are only two differences, the hands rotate in the opposite
 direction (counterclockwise) and the location of "12," usually at
 the top, has been moved. This clock is just as logical as the standard one. It bothers us because we have standardized on a different scheme, on the very definition of the term clockwise. Without
 such standardization, clock reading would be more difficult: you'd
@@ -7163,7 +7163,7 @@ Federal Communications Commission (FCC). But the computer industry pointed out t
 way that computers displayed images, so the FCC objected to the
 proposed standards. Apple mobilized other members of the industry and, as vice president of advanced technology, I was selected
 to be the spokesperson for Apple. (In the following description,
-ignore the jargon--it doesn't matter.) The TV industry proposed a
+ignore the jargon, it doesn't matter.) The TV industry proposed a
 wide variety of permissible formats, including ones with rectangular pixels and interlaced scan. Because of the technical limitations
 in the 1990s, it was suggested that the highest-quality picture have
 1,080 interlaced lines (1080i). We wanted only progressive scan, so
@@ -7175,7 +7175,7 @@ reached agreement. As a result, I spent many hours in lawyers'
 offices. We ended up with a crazy agreement that recognized multiple variations of the standard, with resolutions of 480i and 480p
 (called standard definition), 720p and 1080i (called high-definition),
 and two different aspect ratios for the screens (the ratio of width to
-height), 4:3 (= 1.3)--the old standard--and 16:9 (= 1.8)--the new
+height), 4:3 (= 1.3), the old standard, and 16:9 (= 1.8), the new
 standard. In addition, a large number of frame rates were supported (basically, how many times per second the image was transmitted). Yes, it was a standard, or more accurately a large number
 of standards. In fact, one of the allowed methods of transmission
 was to use any method (as long as it carried its own specifications
@@ -7230,7 +7230,7 @@ measurement standard claim they cannot afford the massive costs
 and confusion of conversion. So we are stuck with two standards,
 at least for a few more decades.
 Would you consider changing how we specify time? The current system is arbitrary. The day is divided into twenty-four rather
-arbitrary but standard units--hours. But we tell time in units of
+arbitrary but standard units, hours. But we tell time in units of
 twelve, not twenty-four, so there have to be two cycles of twelve
 hours each, plus the special convention of a.m. and p.m. so we
 know which cycle we are talking about. Then we divide each hour
@@ -7242,7 +7242,7 @@ one hundred digital minutes to the digital hour, one hundred digital seconds to 
 Each digital hour would last exactly 2.4 times an old hour: 144
 old minutes. So the old one-hour period of the schoolroom or
 television program would be replaced with a half-digital hour
-period, or 50 digital minutes--only 20 percent longer than the
+period, or 50 digital minutes, only 20 percent longer than the
 current hour. We could adapt to the differences in durations with
 relative ease.
 What do I think of it? I much prefer it. After all, the decimal system, the basis of most of the world's use of numbers and arithmetic, uses base 10 arithmetic and, as a result, arithmetic operations
@@ -7262,7 +7262,7 @@ pounds. The world still measures time in units of 12 and 60, and
 divides the circle into 360 degrees.
 In 1998, Swatch, the Swiss watch company, made its own attempt
 to introduce decimal time through what it called "Swatch International Time." Swatch divided the day into 1,000 ".beats," each
-.beat being slightly less than 90 seconds (each .beat corresponds to
+.beat being slightly less than 90 seconds (each.beat corresponds to
 one digital minute). This system did not use time zones, so people
 the world over would be in synchrony with their watches. This
 does not simplify the problem of synchronizing scheduled conversations, however, because it would be difficult to get the sun
@@ -7274,7 +7274,7 @@ up, ate, went to and from work, and went to sleep, and these times
 would vary around the world. It isn't clear whether Swatch was
 serious with its proposal or whether it was one huge advertising
 stunt. After a few years of publicity, during which the company
-manufactured digital watches that told the time in .beats, it all fizzled away.
+manufactured digital watches that told the time in.beats, it all fizzled away.
 Speaking of standardization, Swatch called its basic time unit a
 ".beat" with the first character being a period. This nonstandard
 spelling wreaks havoc on spelling correction systems that aren't set
@@ -7301,7 +7301,7 @@ be able to get out to the street without an adult. Only adults were
 large enough to operate the two latches. Violating the rules of
 ease of use is just what was needed.
 Most things are intended to be easy to use, but aren't. But some
-things are deliberately difficult to use--and ought to be. The
+things are deliberately difficult to use, and ought to be. The
 number of things that should be difficult to use is surprisingly
 large:
 Any door designed to keep people in or out. Security systems, designed so that only authorized people will be able to use them. Dangerous equipment, which should be restricted. Dangerous operations that might lead to death or injury if done accidentally or in error.
@@ -7370,7 +7370,7 @@ Competitive Forces
 Today, manufacturers around the world compete with one another.
 The competitive pressures are severe. After all, there are only a
 few basic ways by which a manufacturer can compete: three of the
-most important being price, features, and quality--unfortunately
+most important being price, features, and quality, unfortunately
 often in that order of importance. Speed is important, lest some
 other company get ahead in the rush for market presence. These
 pressures make it difficult to follow the full, iterative process of
@@ -7398,7 +7398,7 @@ product in stores and use it in their homes. The example illustrates
 the real business pressures on companies: the need for speed, the
 concern about costs, the competition that may force the company
 to change its offerings, and the need to satisfy several classes of
-customers--investors, distributors, and, of course, the people who
+customers, investors, distributors, and, of course, the people who
 will actually use the product. Where should the company focus its
 limited resources? More user studies? Faster development? New,
 unique features?
@@ -7429,7 +7429,7 @@ product is successful: many people buy it and tell their friends to
 buy it. What could be wrong with this?
 The problem is that after the product has been available for a
 while, a number of factors inevitably appear, pushing the company
-toward the addition of new features--toward creeping featurism.
+toward the addition of new features, toward creeping featurism.
 These factors include:
 Existing customers like the product, but express a wish for more features, more functions, more capability. A competing company adds new features to its products, producing competitive pressures to match that offering, but to do even more in order to get ahead of the competition. Customers are satisfied, but sales are declining because the market is saturated: everyone who wants the product already has it. Time to add wonderful enhancements that will cause people to want the new model, to upgrade.
 Featuritis is highly infectious. New products are invariably more
@@ -7444,7 +7444,7 @@ But whether the products get larger or smaller, each new edition
 invariably has more features than the previous one. Featuritis is
 an insidious disease, difficult to eradicate, impossible to vaccinate
 against. It is easy for marketing pressures to insist upon the addition
-of new features, but there is no call--or for that matter, budget--to
+of new features, but there is no call, or for that matter, budget, to
 get rid of old, unneeded ones.
 How do you know when you have encountered featuritis? By
 its major symptom: creeping featurism. Want an example? Look
@@ -7542,8 +7542,8 @@ typed so that keying can stop as soon as the correct word shows
 up. Several systems were soon developed that allowed the finger or
 stylus to trace a path among the letters of the word: word-gesture
 systems. The gestures were sufficiently different from one another
-that it wasn't even necessary to touch all the letters--it only mattered that the pattern generated by the approximation to the correct path was close enough to the desired one. This turns out to be
-a fast and easy way to type (Figure 7.2D).
+that it wasn't even necessary to touch all the letters, it only mattered that the pattern generated by the approximation to the correct path was close enough to the desired one. This turns out to be
+a fast and easy way to type.
 With gesture-based systems, a major rethinking is possible. Why
 keep the letters in the same QWERTY arrangement? The pattern
 generation would be even faster if letters were rearranged to maximize speed when using a single finger or stylus to trace out the
@@ -7601,8 +7601,8 @@ Inventors and founders of startup companies like to think the interval from idea
 time is measured in decades, sometimes centuries.
 Technology changes rapidly, but people and culture change
 slowly. Change is, therefore, simultaneously rapid and slow. It can
-take months to go from invention to product, but then decades--
-sometimes many decades--for the product to get accepted. Older
+take months to go from invention to product, but then decades,
+sometimes many decades, for the product to get accepted. Older
 products linger on long after they should have become obsolete,
 long after they should have disappeared. Much of daily life is dictated by conventions that are centuries old, that no longer make
 any sense, and whose origins have been forgotten by all except the
@@ -7728,7 +7728,7 @@ in the dark, how can they be visible? It is also interesting that although the v
 today, sound is still being picked up by trumpet-shaped telephones
 whose users need to hold the speaking tube to their face and talk
 (probably loudly). Thinking of the concept of a video connection
-was relatively easy. Thinking through the details has been very difficult, and then being able to build it and put it into practice--well,
+was relatively easy. Thinking through the details has been very difficult, and then being able to build it and put it into practice, well,
 it is now considerably over a century since that picture was drawn
 and we are just barely able to fulfill that dream. Barely.
 It took forty years for the first working videophones to be created (in the 1920s), then another ten years before the first product
@@ -7829,7 +7829,7 @@ to slow down the typing. This is wrong: the goal was to have the
 mechanical typebars approach one another at large angles, thus
 minimizing the chance of collision. In fact, we now know that the
 QWERTY arrangement guarantees a fast typing speed. By placing letters that form frequent pairs relatively far apart, typing is
-speeded because it tends to make letter pairs be typed with different hands .
+speeded because it tends to make letter pairs be typed with different hands.
 There is an unconfirmed story that a salesperson rearranged
 the keyboard to make it possible to type the word typewriter on
 the second row, a change that violated the design principle of separating letters that were typed sequentially. Figure 7.4B shows that
@@ -7886,20 +7886,20 @@ wouldn't they at least be easier to learn? Nope. Because the letters
 have to be laid out in several rows, just knowing the alphabet isn't
 enough. You also have to know where the rows break, and today,
 every alphabetic keyboard breaks the rows at different points. One
-great advantage of QWERTY--that frequent letter pairs are typed
-with opposite hands--would no longer be true. In other words,
+great advantage of QWERTY, that frequent letter pairs are typed
+with opposite hands, would no longer be true. In other words,
 forget it. In my studies, QWERTY and Dvorak typing speeds were
 considerably faster than those on alphabetic keyboards. And an
 alphabetical arrangement of the keys was no faster than a random
 arrangement.
 Could we do better if we could depress more than one finger at
 a time? Yes, court stenographers can out-type anyone else. They
-use chord keyboards, typing syllables, not individual letters, directly onto the page--each syllable represented by the simultaneous pressing of keys, each combination being called a "chord." The
+use chord keyboards, typing syllables, not individual letters, directly onto the page, each syllable represented by the simultaneous pressing of keys, each combination being called a "chord." The
 most common keyboard for American law court recorders requires
 between two and six keys to be pressed simultaneously to code the
 digits, punctuation, and phonetic sounds of English.
-Although chord keyboards can be very fast--more than three
-hundred words per minute is common--the chords are difficult
+Although chord keyboards can be very fast, more than three
+hundred words per minute is common, the chords are difficult
 to learn and to retain; all the knowledge has to be in the head.
 Walk up to any regular keyboard and you can use it right away.
 Just search for the letter you want and push that key. With a chord
@@ -8021,7 +8021,7 @@ and to communication systems and products that enable lifelong
 interaction with friends and acquaintances across the world.
 We gesture and dance to interact with our devices, and in turn
 they interact with us via sound and touch, and through multiple
-displays of all sizes--some that we wear; some on the floor, walls,
+displays of all sizes, some that we wear; some on the floor, walls,
 or ceilings; and some projected directly into our eyes. We speak to
 our devices and they speak back. And as they get more and more
 intelligent, they take over many of the activities we thought that
@@ -8094,8 +8094,8 @@ But over the years, the human brain has remained much the
 same. Human intelligence has certainly not diminished. True,
 we no longer learn how to memorize vast amounts of material.
 We no longer need to be completely proficient at arithmetic, for
-calculators--present as dedicated devices or on almost every
-computer or phone--take care of that task for us. But does that
+calculators, present as dedicated devices or on almost every
+computer or phone, take care of that task for us. But does that
 make us stupid? Does the fact that I can no longer remember my
 own phone number indicate my growing feebleness? No, on the
 contrary, it unleashes the mind from the petty tyranny of tending
@@ -8148,7 +8148,7 @@ aids that enhance cognitive abilities. How have we increased memory,
 thought and reasoning? By the invention of external aids: it is things
 that make us smart. Some assistance comes through cooperative, social
 behavior: some arises through exploitation of the information present in the environment; and some comes through the development of
-tools of thought--cognitive artifacts--that complement abilities and
+tools of thought, cognitive artifacts, that complement abilities and
 strengthen mental powers. (The opening paragraph of Chapter 3, Things
 That Make Us Smart, 1993.)
 The Future of Books
@@ -8293,7 +8293,7 @@ The design of everyday things is in great danger of becoming the
 design of superfluous, overloaded, unnecessary things.
 Design Thinking and
 Thinking About Design
-Design is successful only if the final product is successful--if people buy it, use it, and enjoy it, thus spreading the word. A design
+Design is successful only if the final product is successful, if people buy it, use it, and enjoy it, thus spreading the word. A design
 that people do not purchase is a failed design, no matter how great
 the design team might consider it.
 Designers need to make things that satisfy people's needs, in
@@ -8407,11 +8407,11 @@ nations are taking advantage, designing and building by themselves, for themselv
 advanced devices that require less power, that are simpler to make,
 maintain, and use. They develop medical procedures that don't require refrigeration or continual access to electric power. Instead of
 using handed-down technology, their results add value for all of
-us--call it handed-up technology.
+us, call it handed-up technology.
 With the rise of global interconnection, global communication,
 powerful design, and manufacturing methods that can be used
 by all, the world is rapidly changing. Design is a powerful equalizing tool: all that is needed is observation, creativity, and hard
-work--anyone can do it. With open-source software, inexpensive
+work, anyone can do it. With open-source software, inexpensive
 open-source 3-D printers, and even open-source education, we can
 transform the world.
 With massive change, a number of fundamental principles stay
@@ -8480,7 +8480,7 @@ as she does on all my books, proofing, editing, commenting, and
 encouraging. Eric Norman provided valuable advice, support, and
 photogenic feet and hands.
 Finally, my colleagues at the Institute for Cognitive Science at
-UCSD helped throughout--in part through the wizardry of international computer mail, in part through their personal assistance
+UCSD helped throughout, in part through the wizardry of international computer mail, in part through their personal assistance
 to the details of the process. I single out Bill Gaver, Mike Mozer,
 and Dave Owen for their detailed comments, but many helped out
 at one time or another during the research that preceded the book
@@ -8491,9 +8491,9 @@ to this one as well.
 I have learned a lot in the years that have passed since the first
 edition of this book. For one thing, then I was an academic scholar.
 In the interim I have worked in several different companies. The
-most important experience was at Apple, where I began to appreciate how issues--budget, schedule, competitive forces, and the
+most important experience was at Apple, where I began to appreciate how issues, budget, schedule, competitive forces, and the
 Acknowledgments 301
-established base of products--that seldom concern scientists can
+established base of products, that seldom concern scientists can
 dominate decisions in the world of business. While I was at Apple
 it had lost its way, but nothing is a better learning experience than
 a company in trouble: you have to be a fast learner.
@@ -8560,7 +8560,7 @@ thirty years, with POET being one of her first books, but who now
 has a large team of people and successful authors. Thanks, Sandy.
 Andrew Haskin and Kelly Fadem, at the time students at CCA,
 the California College of the Arts in San Francisco, did all of the
-drawings in the book--a vast improvement over the ones in the
+drawings in the book, a vast improvement over the ones in the
 first edition that I did myself.
 Janaki (Mythily) Kumar, a User Experience designer at SAP, provided valuable comments on real world practices.
 Thomas Kelleher (TJ), my editor at Basic Books for this revised
@@ -8600,7 +8600,7 @@ disciplines were struggling to bring clarity to this enterprise, but
 often with little or no interaction among the disciplines. The academic disciplines of computer science, psychology, human factors, and ergonomics all knew of one another's existence and often
 worked together, but design was not included. Why not design?
 Note that all the disciplines just listed are in the areas of science
-and engineering--in other words, technology. Design was then
+and engineering, in other words, technology. Design was then
 mostly taught in schools of art or architecture as a profession
 rather than as a research-based academic discipline. Designers had
 remarkably little contact with science and engineering. This meant
@@ -8664,18 +8664,13 @@ presents a powerful method of analyzing behavior; they have
 also produced a useful workbook (Holtzblatt, Wendell, & Wood,
 2004).
 There are many excellent books. Here are a few more:
-Buxton, W. (2007). Sketching user experience: Getting the design right and the right
 design. San Francisco, CA: Morgan Kaufmann. (And see the companion
 workbook [Greenberg, Carpendale, Marquardt, & Buxton, 2012].)
-Coates, D. (2003). Watches tell more than time: Product design, information, and the
 quest for elegance. New York: McGraw-Hill.
 Cooper, A., Reimann, R., & Cronin, D. (2007). About face 3: The essentials of
 interaction design. Indianapolis, IN: Wiley Pub.
-Hassenzahl, M. (2010). Experience design: Technology for all the right reasons. San
 Rafael, California: Morgan & Claypool.
-Moggridge, B. (2007). Designing interactions. Cambridge, MA: MIT Press. http://
-www.designinginteractions.com. Chapter 10 describes the methods of
-interaction design: http://www.designinginteractions.com/chapters/10
+interaction design:
 Two handbooks provide comprehensive, detailed treatments of the
 topics in this book:
 Jacko, J. A. (2012). The human-computer interaction handbook: Fundamentals,
@@ -8846,7 +8841,7 @@ at Stanford University, but now in the cognitive science department
 at the University of California, San Diego. See her book chapter "How
 Languages Construct Time" (2011). Studies of the Australian Aborigine
 were reported by Núñez & Sweetser (2006).
-contacts is available on its website: www.microsoft.com/hardware
+contacts is available on its website:
 /en-us/support/licensing-instaload-overview.
 Plans, Goals, and Understanding (1977) or Erving Goffman's classic and
 extremely influential books The Presentation of Self in Everyday Life (1959)
@@ -8902,10 +8897,10 @@ categories later, but not quite the same way I have done here.
 search for "Gimli Glider accident." (I recommend the Wikipedia treatment.)
 Reason (1979).
 in (Aviation Safety Network, 1992; Wikipedia contributors, 2013a). For
-a disturbing description of another design problem with the Airbus--
+a disturbing description of another design problem with the Airbus,
 that the two pilots (the captain and the first officer) can both control the
 joysticks, but there is no feedback, so one pilot does not know what the other
-pilot is doing--see the article in the British newspaper The Telegraph
+pilot is doing, see the article in the British newspaper The Telegraph
 (Ross & Tweedie, 2012).
 Brazilian and American newspapers (search the web for "Kiss nightclub
 fire"). I first learned about it from the New York Times (Romero, 2013).
@@ -8915,7 +8910,7 @@ It is perhaps not too surprising that it differs in interpretation from
 the Spanish government's report (Spanish Ministry of Transport and
 Communications, 1978), which in turn differs from the report by the
 Dutch Aircraft Accident Inquiry Board. A nice review of the 1977 Tenerife
-accident--written in 2007--that shows its long-lasting importance has
+accident, written in 2007, that shows its long-lasting importance has
 been written by Patrick Smith for the website Salon.com (Smith, 2007,
 Friday, April 6, 04:00 AM PDT).
 crash are from the report of the National Transportation Safety Board
@@ -8924,8 +8919,8 @@ Hurst, L. R., 1982). The two books are quite different. The second is better
 than the first, in part because at the time the first book was written, not
 much scientific evidence was available.
 mistakes can be found at Duke University Medical Center (2013). An
-excellent summary of the use of checklists in medicine--and the many
-social pressures that have slowed up its adoption--is provided by Atul
+excellent summary of the use of checklists in medicine, and the many
+social pressures that have slowed up its adoption, is provided by Atul
 Gawande (2009).
 Production System comes from the auto maker's website (Toyota Motor
 Europe Corporate Site, 2013). Poka-yoke is described in many books and
@@ -8973,7 +8968,7 @@ Concepts," in the book Resilience Engineering, is reprinted by permission
 of the publishers (Hollnagel, Woods, & Leveson, 2006).
 automation. An early paper, "Coffee Cups in the Cockpit," addresses this
 problem as well as the fact that when talking about incidents in a large
-country--or that occur worldwide--a "one-in-a-million chance" is not
+country, or that occur worldwide, a "one-in-a-million chance" is not
 good enough odds (Norman, 1992). My book The Design of Future Things
 deals extensively with this issue (Norman, 2007).
 with the cruise ship Royal Majesty is contained in Asaf Degani's book on
@@ -9024,9 +9019,9 @@ computer operating system (which is still active as Unix, Linux, and the
 kernel underlying Apple's Mac OS).
 wisdom pervading every company in every industry, it is the importance
 of competing hard to differentiate yourself from the competition. And
-yet going head-to-head with the competition--with respect to features,
-product augmentations, and so on--has the perverse effect of making
-you just like everyone else." (From the jacket of her book: see http://
+yet going head-to-head with the competition, with respect to features,
+product augmentations, and so on, has the perverse effect of making
+you just like everyone else." (From the jacket of her book: see
 youngmemoon.com/Jacket.html.)
 letters on the screen keyboard to type rapidly and efficiently (although
 not as fast as with a traditional ten-finger keyboard) is described in
@@ -9076,9 +9071,9 @@ of Form (1964) and Chris Jones's book Design Methods (1992; also see Jones,
 1984).
 were made in his talk at the June 2012 National Academy of Engineering
 symposium on manufacturing, design, and innovation (Brynjolfsson,
-2012). His book, coauthored with Andrew McAfee--Race Against the
+2012). His book, coauthored with Andrew McAfee, Race Against the
 Machine: How the Digital Revolution Is Accelerating Innovation, Driving
-Productivity, and Irreversibly Transforming Employment and the Economy--
+Productivity, and Irreversibly Transforming Employment and the Economy,
 contains an excellent treatment of design and innovation (Brynjolfsson
 & McAfee, 2011).
 Some of the videos from my early interactive book are still available: see
@@ -9086,32 +9081,29 @@ Norman (1994 and 2011b).
 essay written for the hundredth anniversary of the Steelcase company,
 reprinted here with Steelcase's permission (Norman, 2011a).
 Notes to Chapter 7 319
-Alexander, C. (1964). Notes on the synthesis of form. Cambridge, England:
 Harvard University Press.
-Anderson, R. J. (2008). Security engineering--A guide to building dependable
-distributed systems (2nd edition). New York, NY: Wiley. http://www.cl
+Anderson, R. J. (2008). Security engineering, A guide to building dependable
+distributed systems (2nd edition). New York, NY: Wiley.
 .cam.ac.uk/~rja14/book.html
 Anonymous. (1872). The type writer. Scientific American, 27(6, August 10), 1.
 Atance, C. M., & O'Neill, D. K. (2001). Episodic future thinking. Trends in
-Cognitive Sciences, 5(12), 533-537. http://www.sciencessociales.uottawa
+Cognitive Sciences, 5(12), 533-537.
 .ca/ccll/eng/documents/15Episodicfuturethinking_000.pdf
 Aviation Safety Network. (1992). Accident description: Airbus A320-111.
-Retrieved February 13, 2013, from http://aviation-safety.net/database
+Retrieved February 13, 2013, from
 /record.php?id=19920120-0
 Baum, L. F., & Denslow, W. W. (1900). The wonderful wizard of Oz. Chicago, IL;
-New York, NY: G. M. Hill Co. http://hdl.loc.gov/loc.rbc/gen.32405
+New York, NY: G. M. Hill Co.
 Beyer, H., & Holtzblatt, K. (1998). Contextual design: Defining customer-centered
 systems. San Francisco, CA: Morgan Kaufmann.
 Bobrow, D., Kaplan, R., Kay, M., Norman, D., Thompson, H., & Winograd,
 T. (1977). GUS, a frame-driven dialog system. Artificial Intelligence, 8(2),
 155-173.
-Boroditsky, L. (2011). How Languages Construct Time. In S. Dehaene &
 E. Brannon (Eds.), Space, time and number in the brain: Searching for the
 foundations of mathematical thought. Amsterdam, The Netherlands; New
 York, NY: Elsevier.
 Brown, T., & Katz, B. (2009). Change by design: How design thinking transforms
 organizations and inspires innovation. New York, NY: Harper Business.
-Brynjolfsson, E. (2012). Remarks at the June 2012 National Academy of
 Engineering symposium on Manufacturing, Design, and Innovation. In
 K. S. Whitefoot & S. Olson (Eds.), Making value: Integrating manufacturing,
 design, and innovation to thrive in the changing global economy. Wash ington,
@@ -9119,14 +9111,11 @@ DC: The National Academies Press.
 Brynjolfsson, E., & McAfee, A. (2011). Race against the machine: How the digital
 revolution is accelerating innovation, driving productivity, and irreversibly
 transforming employment and the economy. Lexington, MA: Digital Frontier
-Press (Kindle Edition). http://raceagainstthemachine.com/
+Press (Kindle Edition).
 Bürdek, B. E. (2005). Design: History, theory, and practice of product design.
 Boston, MA: Birkhäuser-Publishers for Architecture.
-Buxton, W. (2007). Sketching user experience: Getting the design right and the right
 design. San Francisco, CA: Morgan Kaufmann.
-Buxton, W. (2012). Multi-touch systems that I have known and loved.
-Retrieved February 13, 2013, from http://www.billbuxton.com/multitouchOverview.html
-Carelman, J. (1984). Catalogue d'objets introuvables: Et cependant indispensables
+Retrieved February 13, 2013, from
 aux personnes telles que acrobates, ajusteurs, amateurs d'art. Paris, France:
 Éditions Balland.
 Carver, C. S., & Scheier, M. (1998). On the self-regulation of behavior. Cambridge,
@@ -9140,140 +9129,117 @@ extraordinary products
 HarperCollins.
 Christensen, C. M., Cook, S., & Hal, T. (2006). What customers want from
 your products. Harvard Business School Newsletter: Working Knowledge.
-Retrieved February 2, 2013, from http://hbswk.hbs.edu/item/5170.html
-Coates, D. (2003). Watches tell more than time: Product design, information, and the
+Retrieved February 2, 2013, from
 quest for elegance. New York, NY: McGraw-Hill.
 Colum, P., & Ward, L. (1953). The Arabian nights: Tales of wonder and magnificence.
-New York, NY: Macmillan. (Also see http://www.bartleby.com/16/905.
+New York, NY: Macmillan. (Also see
 html for a similar rendition of 'Ali Baba and the Forty Thieves.)
 Cooper, A., Reimann, R., & Cronin, D. (2007). About face 3: The essentials of
 interaction design. Indianapolis, IN: Wiley.
 Cooper, W. E. (Ed.). (1963). Cognitive aspects of skilled typewriting. New York,
 NY: Springer-Verlag.
-Csikszentmihalyi, M. (1990). Flow: The psychology of optimal experience. New
 York, NY: Harper & Row.
-Csikszentmihalyi, M. (1997). Finding flow: The psychology of engagement with
 everyday life. New York, NY: Basic Books.
-Degani, A. (2004). Chapter 8: The grounding of the Royal Majesty. In A. Degani
 (Ed.), Taming HAL: Designing interfaces beyond 2001. New York, NY:
-Palgrave Macmillan. http://ti.arc.nasa.gov/m/profile/adegani/Ground
+Palgrave Macmillan.
 ing%20of%20the%20Royal%20Majesty.pdf
-Dekker, S. (2011). Patient safety:A human factors approach. Boca Raton, FL: CRC
 Press.
-Dekker, S. (2012). Just culture: Balancing safety and accountability. Farnham,
 Surrey, England; Burlington, VT: Ashgate.
-Dekker, S. (2013). Second victim: Error, guilt, trauma, and resilience. Boca Raton,
 FL: Taylor & Francis.
-Department of Transportation, National Highway Traffic Safety Administration. (2013). Federal motor vehicle safety standards: Minimum sound requirements for hybrid and electric vehicles. Retrieved from https://www
+Department of Transportation, National Highway Traffic Safety Administration. (2013). Federal motor vehicle safety standards: Minimum sound requirements for hybrid and electric vehicles. Retrieved from
 .federalregister.gov/articles/2013/01/14/2013-00359/federal-motor
 -vehicle-safety-standards-minimum-sound-requirements-for-hybrid
 -and-electric-vehicles-p-79
 Design Council. (2005). The "double-diamond" design process model. Retrieved
-February 9, 2013, from http://www.designcouncil.org.uk/designprocess
+February 9, 2013, from
 Dismukes, R. K. (2012). Prospective memory in workplace and everyday
 situations. Current Directions in Psychological Science 21(4), 215-220.
 Duke University Medical Center. (2013). Types of errors. Retrieved February
-13, 2013, from http://patientsafetyed.duhs.duke.edu/module_e/types
+13, 2013, from
 _errors.html
-Fischhoff, B. (1975). Hindsight ≠ foresight: The effect of outcome knowledge
 on judgment under uncertainty. Journal of Experimental Psychology: Human
-Perception and Performance, 104, 288-299. http://www.garfield.library.
+Perception and Performance, 104, 288-299.
 upenn.edu/classics1992/A1992HX83500001.pdf is a nice reflection on
 this paper by Baruch Fischhoff, in 1992. (The paper was declared a
 "citation classic.")
-Fischhoff, B. (2012). Judgment and decision making. Abingdon, England; New
 York, NY: Earthscan.
 Fischhoff, B., & Kadvany, J. D. (2011). Risk: A very short introduction. Oxford,
 England; New York, NY: Oxford University Press.
 Florêncio, D., Herley, C., & Coskun, B. (2007). Do strong web passwords
 accomplish anything? Paper presented at Proceedings of the 2nd
-USENIX workshop on hot topics in security, Boston, MA. http://www.
+USENIX workshop on hot topics in security, Boston, MA.
 usenix.org/event/hotsec07/tech/full_papers/florencio/florencio.pdf
-and also http://research.microsoft.com/pubs/74162/hotsec07.pdf
-Gaver, W. (1997). Auditory Interfaces. In M. Helander, T. K. Landauer, & P. V.
+and also
 Prabhu (Eds.), Handbook of human-computer interaction (2nd, completely rev.
 ed., pp. 1003-1041). Amsterdam, The Netherlands; New York, NY: Elsevier.
 Gaver, W. W. (1989). The SonicFinder: An interface that uses auditory icons.
-Human-Computer Interaction, 4(1), 67-94. http://www.informaworld.com
+Human-Computer Interaction, 4(1), 67-94.
 /10.1207/s15327051hci0401_3
-Gawande, A. (2009). The checklist manifesto: How to get things right. New York,
 NY: Metropolitan Books, Henry Holt and Company.
 Gibson, J. J. (1979). The ecological approach to visual perception. Boston, MA:
 Houghton Mifflin.
-Goffman, E. (1959). The presentation of self in everyday life. Garden City, NY:
 Doubleday.
-Goffman, E. (1974). Frame analysis: An essay on the organization of experience.
 New York, NY: Harper & Row.
 References 323
-Gore, A. (2011). Our choice: A plan to solve the climate crisis (ebook edition).
-Emmaus, PA: Push Pop Press, Rodale, and Melcher Media. http://
+Emmaus, PA: Push Pop Press, Rodale, and Melcher Media.
 pushpoppress.com/ourchoice/
 Greenberg, S., Carpendale, S., Marquardt, N., & Buxton, B. (2012). Sketching
 user experiences: The workbook. Waltham, MA: Morgan Kaufmann.
 Grossmann, I., Na, J., Varnum, M. E. W., Park, D. C., Kitayama, S., & Nisbett,
 R. E. (2010). Reasoning about social conflicts improves into old age.
-Proceedings of the National Academy of Sciences. http://www.pnas.org
+Proceedings of the National Academy of Sciences.
 /content/early/2010/03/23/1001715107.abstract
 Gygi, B., & Shafiro, V. (2010). From signal to substance and back: Insights from
 environmental sound research to auditory display design (Vol. 5954). Berlin
-& Heidelberg, Germany: Springer. http://link.springer.com/chapter/10
+& Heidelberg, Germany: Springer.
 .1007%2F978-3-642-12439-6_16?LI=true
-Hassenzahl, M. (2010). Experience design: Technology for all the right reasons. San
 Rafael, CA: Morgan & Claypool.
 Hollan, J. D., Hutchins, E., & Kirsh, D. (2000). Distributed cognition: A new
 foundation for human-computer interaction research. ACM Transactions
-Interaction in the New Millennium, 7(2), 174-196. http://hci.ucsd.edu/lab
+Interaction in the New Millennium, 7(2), 174-196.
 /hci_papers/JH1999-2.pdf
 Hollnagel, E., Woods, D. D., & Leveson, N. (Eds.). (2006). Resilience engineering:
 Concepts and precepts. Aldershot, England; Burlington, VT: Ashgate.
-http://www.loc.gov/catdir/toc/ecip0518/2005024896.html
+
 Holtzblatt, K., Wendell, J., & Wood, S. (2004). Rapid contextual design: A how-to
 guide to key techniques for user-centered design. San Francisco, CA: Morgan
 Kaufmann.
-Hurst, R. (1976). Pilot error: A professional study of contributory factors. London,
 England: Crosby Lockwood Staples.
 Hurst, R., & Hurst, L. R. (1982). Pilot error: The human factors (2nd edition).
 London, England; New York, NY: Granada.
 Hutchins, E., J., Hollan, J., & Norman, D. A. (1986). Direct manipulation
 interfaces. In D. A. Norman & S. W. Draper (Eds.), User centered system
-design; New perspectives on human-computer interaction (pp. 339-352).
+design; New perspectives on human-computer interaction.
 Mahwah, NJ: Lawrence Erlbaum Associates.
 Hyman, I. E., Boss, S. M., Wise, B. M., McKenzie, K. E., & Caggiano, J. M.
 (2010). Did you see the unicycling clown? Inattentional blindness while
 walking and talking on a cell phone. Applied Cognitive Psychology, 24(5),
-597-607. http://dx.doi.org/10.1002/acp.1638
+597-607.
 IDEO. (2013). Human-centered design toolkit. IDEO website. Retrieved
-February 9, 2013, from http://www.ideo.com/work/human-centered
+February 9, 2013, from
 -design-toolkit/
 Inspector General United States Department of Defense. (2013). Assessment
 of the USAF aircraft accident investigation board (AIB) report on the F-22A
 mishap of November 16, 2010. Alexandria, VA: The Department of Defense
-Office of the Deputy Inspector General for Policy and Oversight. http://
-www.dodig.mil/pubs/documents/DODIG-2013-041.pdf
+Office of the Deputy Inspector General for Policy and Oversight.
+
 Jacko, J. A. (2012). The human-computer interaction handbook: Fundamentals,
 evolving technologies, and emerging applications (3rd edition.). Boca Raton,
 FL: CRC Press.
 Jones, J. C. (1984). Essays in design. Chichester, England; New York, NY: Wiley.
 Jones, J. C. (1992). Design methods (2nd edition). New York, NY: Van Nostrand
 Reinhold.
-Kahneman, D. (2011). Thinking, fast and slow. New York, NY: Farrar, Straus and
 Giroux.
-Katz, B. (2014). Ecosystem of innovation: The history of Silicon Valley design.
 Cambridge, MA: MIT Press.
-Kay, N. (2013). Rerun the tape of history and QWERTY always wins. Research
 Policy.
-Kempton, W. (1986). Two theories of home heat control. Cognitive Science, 10,
 75-90.
-Kumar, V. (2013). 101 design methods: A structured approach for driving innovation
-in your organization. Hoboken, NJ: Wiley. http://www.101designmethods
+in your organization. Hoboken, NJ: Wiley.
 .com/
 Lee, J. D., & Kirlik, A. (2013). The Oxford handbook of cognitive engineering. New
 York: Oxford University Press.
-Leveson, N. (2012). Engineering a safer world. Cambridge, MA: MIT Press.
-http://mitpress.mit.edu/books/engineering-safer-world
-Leveson, N. G. (1995). Safeware: System safety and computers . Reading, MA:
+
+Leveson, N. G. (1995). Safeware: System safety and computers. Reading, MA:
 Addison-Wesley.
-Levitt, T. (1983). The marketing imagination. New York, NY; London, England:
 Free Press; Collier Macmillan.
 Lewis, K., & Herndon, B. (2011). Transactive memory systems: Current issues
 and future research directions. Organization Science, 22(5), 1254-1265.
@@ -9284,41 +9250,34 @@ bridge. Journal of Navigation, 55(1), 83-96.
 Mashey, J. R. (1976). Using a command language as a high-level programming
 language. Paper presented at Proceedings of the 2nd international conference
 on Software engineering, San Francisco, California, USA.
-Mehta, N. (1982). A flexible machine interface. M.S. Thesis, Department of
 Electrical Engineering, University of Toronto.
 Meisler, S. (1986, December 31). Short-lived coin is a dealer's delight. Los
 Angeles Times, 1-7.
-Moggridge, B. (2007). Designing interactions. Cambridge, MA: MIT Press. http://
-www.designinginteractions.com--Chapter 10 describes the methods of
-interaction design: http://www.designinginteractions.com/chapters/10
-Moggridge, B. (2010). Designing media. Cambridge, MA: MIT Press.
-Moon, Y. (2010). Different: Escaping the competitive herd. New York, NY: Crown
+interaction design:
 Publishers.
 NASA, A. S. R. S. (2013). NASA Aviation Safety Reporting System. Retrieved
-February 19, 2013, from http://asrs.arc.nasa.gov
+February 19, 2013, from
 References 325
 National Institute of Health. (2013). PubMed Health: Carpal tunnel syndrome.
-From http://www.ncbi.nlm.nih.gov/pubmedhealth/PMH0001469/
+From
 National Research Council Steering Committee on the Usability Security
 and Privacy of Computer Systems. (2010). Toward better usability, security,
 and privacy of information technology: Report of a workshop. The National
-Academies Press. http://www.nap.edu/openbook.php?record_id=12998
+Academies Press.
 National Transportation Safety Board. (1982). Aircraft accident report: Air Florida, Inc., Boeing 737-222, N62AF, collision with 14th Street Bridge near Washington National Airport (Executive Summary). NTSB Report No. AAR-82-08.
-http://www.ntsb.gov/investigations/summary/AAR8208.html
+
 National Transportation Safety Board. (1997). Marine accident report grounding
 of the Panamanian passenger ship ROYAL MAJESTY on Rose and Crown Shoal
 near Nantucket, Massachusetts June 10, 1995 (NTSB Report No. MAR-97-01,
 adopted on 4/2/1997): National Transportation Safety Board. Washington,
-DC. http://www.ntsb.gov/doclib/reports/1997/mar9701.pdf
 National Transportation Safety Board. (2013). NTSB Press Release: NTSB
 identifies origin of JAL Boeing 787 battery fire; design, certification and
 manufacturing processes come under scrutiny. Retrieved February 16,
-2013, from http://www.ntsb.gov/news/2013/130207.html
+2013, from
 Nickerson, R. S., & Adams, M. J. (1979). Long-term memory for a common
-object. Cognitive Psychology, 11(3), 287-307. http://www.sciencedirect
+object. Cognitive Psychology, 11(3), 287-307.
 .com/science/article/pii/0010028579900136
-Nielsen, J. (2013). Why you only need to test with 5 users. Nielsen Norman
-group website. Retrieved February 9, 2013, from http://www.nngroup
+group website. Retrieved February 9, 2013, from
 .com/articles/why-you-only-need-to-test-with-5-users/
 Nikkan Kogyo Shimbun, Ltd. (Ed.). (1988). Poka-yoke: Improving product quality
 by preventing defects. Cambridge, MA: Productivity Press.
@@ -9335,25 +9294,25 @@ Communications of the ACM, 26(4), 254-258.
 Norman, D. A. (1988). The psychology of everyday things. New York, NY: Basic
 York, NY: Basic Books] as The design of everyday things.)
 Norman, D. A. (1992). Coffee cups in the cockpit. In Turn signals are the
-facial expressions of automobiles (pp. 154-174). Cambridge, MA: Perseus
-Publishing. http://www.jnd.org/dn.mss/chapter_16_coffee_c.html
+facial expressions of automobiles. Cambridge, MA: Perseus
+Publishing.
 Norman, D. A. (1993). Things that make us smart. Cambridge, MA: Perseus
 Publishing.
 Norman, D. A. (1994). Defending human attributes in the age of the machine. New
-York, NY: Voyager. http://vimeo.com/18687931
+York, NY: Voyager.
 Norman, D. A. (2002). Emotion and design: Attractive things work better.
-Interactions Magazine, 9(4), 36-42. http://www.jnd.org/dn.mss/Emotion
+Interactions Magazine, 9(4), 36-42.
 -and-design.html
 Norman, D. A. (2004). Emotional design: Why we love (or hate) everyday things.
 New York, NY: Basic Books.
 Norman, D. A. (2007). The design of future things. New York, NY: Basic Books.
 Norman, D. A. (2009). When security gets in the way. Interactions, 16(6), 60-63.
-http://jnd.org/dn.mss/when_security_gets_in_the_way.html
+
 Norman, D. A. (2010). Living with complexity. Cambridge, MA: MIT Press.
 Norman, D. A. (2011a). The rise of the small. Essays in honor of the 100th anniversary
-of Steelcase. From http://100.steelcase.com/mind/don-norman/
+of Steelcase. From
 Norman, D. A. (2011b). Video: Conceptual models. Retrieved July 19, 2012,
-from http://www.interaction-design.org/tv/conceptual_models.html
+from
 Norman, D. A., & Bobrow, D. G. (1979). Descriptions: An intermediate stage in
 memory retrieval. Cognitive Psychology, 11, 107-123.
 Norman, D. A., & Draper, S. W. (1986). User centered system design: New perspectives
@@ -9361,29 +9320,27 @@ on human-computer interaction. Mahwah, NJ: Lawrence Erlbaum Associates.
 Norman, D. A., & Fisher, D. (1984). Why alphabetic keyboards are not easy to
 use: Keyboard layout doesn't much matter. Human Factors, 24, 509-519.
 Norman, D. A., & Ortony, A. (2006). Designers and users: Two perspectives on
-and practice in interaction design (pp. 91-103). Mahwah, NJ: Lawrence
+and practice in interaction design. Mahwah, NJ: Lawrence
 Erlbaum Associates.
 Norman, D. A., & Rumelhart, D. E. (1963). Studies of typing from the
 LNR Research Group. In W. E. Cooper (Ed.), Cognitive aspects of skilled
 typewriting. New York, NY: Springer-Verlag.
 Norman, D. A., & Verganti, R. (in press, 2014). Incremental and radical
 innovation: Design research versus technology and meaning change.
-Design Issues. http://www.jnd.org/dn.mss/incremental_and_radi.html
+Design Issues.
 Núñez, R., & Sweetser, E. (2006). With the future behind them: Convergent
 evidence from Aymara language and gesture in the crosslinguistic
 comparison of spatial construals of time. Cognitive Science, 30(3), 401-450.
 Ortony, A., Norman, D. A., & Revelle, W. (2005). The role of affect and protoaffect in effective functioning. In J.-M. Fellous & M. A. Arbib (Eds.), Who
-needs emotions? The brain meets the robot (pp. 173-202). New York, NY:
+needs emotions? The brain meets the robot. New York, NY:
 Oxford University Press.
 Oudiette, D., Antony, J. W., Creery, J. D., & Paller, K. A. (2013). The role of
 memory reactivation during wakefulness and sleep in determining
 which memories endure. Journal of Neuroscience, 33(15), 6672.
-Perrow, C. (1999). Normal accidents: Living with high-risk technologies. Princeton,
 NJ: Princeton University Press.
 Portigal, S., & Norvaisas, J. (2011). Elevator pitch. Interactions, 18(4, July), 14-16.
-http://interactions.acm.org/archive/view/july-august-2011/elevator-pitch1
+
 References 327
-Rasmussen, J. (1983). Skills, rules, and knowledge: Signals, signs, and symbols,
 and other distinctions in human performance models. IEEE Transactions
 on Systems, Man, and Cybernetics, SMC-13, 257-266.
 Rasmussen, J., Duncan, K., & Leplat, J. (1987). New technology and human error.
@@ -9395,7 +9352,6 @@ Rasmussen, J., Pejtersen, A. M., & Goodstein, L. P. (1994). Cognitive systems
 engineering. New York, NY: Wiley.
 Reason, J. T. (1979). Actions not as planned. In G. Underwood & R. Stevens
 (Eds.), Aspects of consciousness. London: Academic Press.
-Reason, J. (1990). The contribution of latent human failures to the breakdown
 of complex systems. Philosophical Transactions of the Royal Society of London.
 Series B, Biological Sciences 327(1241), 475-484.
 Reason, J. T. (1990). Human error. Cambridge, England; New York, NY:
@@ -9406,48 +9362,42 @@ Reason, J. T. (2008). The human contribution: Unsafe acts, accidents and heroic
 recoveries. Farnham, England; Burlington, VT: Ashgate.
 Roitsch, P. A., Babcock, G. L., & Edmunds, W. W. (undated). Human factors
 report on the Tenerife accident. Washington, DC: Air Line Pilots Association.
-http://www.skybrary.aero/bookshelf/books/35.pdf
+
 Romero, S. (2013, January 27). Frenzied scene as toll tops 200 in Brazil blaze. New
-York Times, from http://www.nytimes.com/2013/01/28/world/americas
-/brazil-nightclub-fire.html?_r=0 Also see: http://thelede.blogs.nytimes
+York Times, from
+/brazil-nightclub-fire.html?_r=0 Also see:
 .com/2013/01/27/fire-at-a-nightclub-in-southern-brazil/?ref=americas
 Ross, N., & Tweedie, N. (2012, April 28). Air France Flight 447: "Damn it,
-we're going to crash." The Telegraph, from http://www.telegraph.co.uk
+we're going to crash." The Telegraph, from
 /technology/9231855/Air-France-Flight-447-Damn-it-were-going-to
 -crash.html
 Rubin, D. C., & Kontis, T. C. (1983). A schema for common cents. Memory &
-Cognition, 11(4), 335-341. http://dx.doi.org/10.3758/BF03202446
+Cognition, 11(4), 335-341.
 Rubin, D. C., & Wallace, W. T. (1989). Rhyme and reason: Analyses of dual
 retrieval cues. Journal of Experimental Psychology: Learning, Memory, and
 Cognition, 15(4), 698-709.
 Rumelhart, D. E., & Norman, D. A. (1982). Simulating a skilled typist: A study
 of skilled cognitive-motor performance. Cognitive Science, 6, 1-36.
-Saffer, D. (2009). Designing gestural interfaces. Cambridge, MA: O'Reilly.
 Schacter, D. L. (2001). The seven sins of memory: How the mind forgets and
 remembers. Boston, MA: Houghton Mifflin.
 Schank, R. C., & Abelson, R. P. (1977). Scripts, plans, goals, and understanding:
 An inquiry into human knowledge structures. Hillsdale, NJ: L. Erlbaum
 Associates; distributed by the Halsted Press Division of John Wiley and
 Sons.
-Schieber, F. (2003). Human factors and aging: Identifying and compensating
 for age-related deficits in sensory and cognitive function. In N. Charness
-& K. W. Schaie (Eds.), Impact of technology on successful aging (pp. 42-84).
-New York, NY: Springer Publishing Company. http://sunburst.usd
+& K. W. Schaie (Eds.), Impact of technology on successful aging.
+New York, NY: Springer Publishing Company.
 .edu/~schieber/psyc423/pdf/human-factors.pdf
-Schneier, B. (2000). Secrets and lies: Digital security in a networked world. New
 York, NY: Wiley.
-Schwartz, B. (2005). The paradox of choice: Why more is less. New York, NY:
 HarperCollins.
 Seligman, M. E. P. (1992). Helplessness: On depression, development, and death.
 New York, NY: W. H. Freeman.
 Seligman, M. E. P., & Csikszentmihalyi, M. (2000). Positive psychology: An
 introduction. American Psychologist, 55(1), 5-14.
 Sharp, H., Rogers, Y., & Preece, J. (2007). Interaction design: Beyond humancomputer interaction (2nd edition). Hoboken, NJ: Wiley.
-Shingo, S. (1986). Zero quality control: Source inspection and the poka-yoke system.
 Stamford, CT: Productivity Press.
-Smith, P. (2007). Ask the pilot: A look back at the catastrophic chain of events
 that caused history's deadliest plane crash 30 years ago. Retrieved from
-http://www.salon.com/2007/04/06/askthepilot227/ on February 7, 2013.
+on February 7, 2013.
 Spanish Ministry of Transport and Communications. (1978). Report of a collision
 between PAA B-747 and KLM B-747 at Tenerife, March 27, 1977. Translation
 published in Aviation Week and Space Technology, November 20 and 27, 1987.
@@ -9459,40 +9409,38 @@ Strayer, D. L., Drews, F. A., & Crouch, D. J. (2006). A Comparison of the cell
 phone driver and the drunk driver. Human Factors: The Journal of the
 Human Factors and Ergonomics Society, 48(2), 381-391.
 Toyota Motor Europe Corporate Site. (2013). Toyota production system.
-Retrieved February 19, 2013, from http://www.toyota.eu/about/Pages
+Retrieved February 19, 2013, from
 /toyota_production_system.aspx
-Verganti, R. (2009). Design-driven innovation: Changing the rules of competition
 by radically innovating what things mean. Boston, MA: Harvard Business
-Press. http://www.designdriveninnovation.com/
-Verganti, R. (2010). User-centered innovation is not sustainable. Harvard
-Business Review Blogs (March 19, 2010). http://blogs.hbr.org/cs/2010/03
+Press.
+Business Review Blogs (March 19, 2010).
 /user-centered_innovation_is_no.html
 Vermeulen, J., Luyten, K., Hoven, E. V. D., & Coninx, K. (2013). Crossing the
 bridge over Norman's gulf of execution: Revealing feedforward's true
 identity. Paper presented at CHI 2013, Paris, France.
 Wegner, D. M. (1987). Transactive memory: A contemporary analysis of
 the group mind. In B. Mullen & G. R. Goethals (Eds.), Theories of group
-behavior (pp. 185-208). New York, NY: Springer-Verlag. http://www.wjh.
+behavior. New York, NY: Springer-Verlag.
 harvard.edu/~wegner/pdfs/Wegner Transactive Memory.pdf
 References 329
 Wegner, T. G., & Wegner, D. M. (1995). Transactive memory. In A. S. R.
 Manstead & M. Hewstone (Eds.), The Blackwell encyclopedia of social
-psychology (pp. 654-656). Oxford, England; Cambridge, MA: Blackwell.
+psychology. Oxford, England; Cambridge, MA: Blackwell.
 Whitehead, A. N. (1911). An introduction to mathematics. New York, NY: Henry
 Holt and Company
-Wiki of Science (2013). Error (human error). Retrieved from http://wikiof
+Wiki of Science (2013). Error (human error). Retrieved from
 science.wikidot.com/quasiscience:error on February 6, 2013.
 Wikipedia contributors. (2013a). Air Inter Flight 148. Wikipedia, The Free
-Encyclopedia. Retrieved February 13, 2103, from http://en.wikipedia.org
+Encyclopedia. Retrieved February 13, 2103, from
 /w/index.php?title=Air_Inter_Flight_148&oldid=534971641
 Wikipedia contributors. (2013b). Decimal time. Wikipedia, The Free Encyclopedia.
-Retrieved February 13, 2013, from http://en.wikipedia.org/w/index.php
+Retrieved February 13, 2013, from
 ?title=Decimal_time&oldid=501199184
 Wikipedia contributors. (2013c). Stigler's law of eponymy. Wikipedia, The
-Free Encyclopedia. Retrieved February 2, 2013, from http://en.wikipedia
+Free Encyclopedia. Retrieved February 2, 2013, from
 .org/w/index.php?title=Stigler%27s_law_of_eponymy&oldid=531524843
 Wikipedia contributors. (2013d). Telephonoscope. Wikipedia, The Free Encyclopedia.
-Retrieved February 8, 2013, from http://en.wikipedia.org/w/index.php
+Retrieved February 8, 2013, from
 ?title=Telephonoscope&oldid=535002147
 Winograd, E., & Soloway, R. M. (1986). On forgetting the locations of things
 stored in special places. Journal of Experimental Psychology: General, 115(4),
@@ -9500,10 +9448,10 @@ stored in special places. Journal of Experimental Psychology: General, 115(4),
 Woods, D. D., Dekker, S., Cook, R., Johannesen, L., & Sarter, N. (2010). Behind
 human error (2nd edition). Farnham, Surry, UK; Burlington, VT: Ashgate.
 Yasuoka, K., & Yasuoka, M. (2013). QWERTY people archive. Retrieved February
-8, 2013, from http://kanji.zinbun.kyoto-u.ac.jp/db-machine/~yasuoka
+8, 2013, from
 Zhai, S., & Kristensson, P. O. (2012). The word-gesture keyboard: Reimagining
-keyboard interaction. Communications of the ACM, 55(9), 91-101. http://
-www.shuminzhai.com/shapewriter-pubs.htm
+keyboard interaction. Communications of the ACM, 55(9), 91-101.
+
 Abelson, Bob, 129
 A/B testing, 224-225
 Accidents
